@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T00:00:00.000Z",
-  "version": "cb503f3d7838fdc0",
+  "generatedAt": "2026-11-29T00:00:00.000Z",
+  "version": "b61bac6f35c115e9",
   "source": {
     "id": "kcna",
     "name": "조선중앙통신"
@@ -8,15 +8,15 @@
   "section": "domestic",
   "page": 26,
   "pageSize": 5,
-  "totalItems": 4083,
+  "totalItems": 4082,
   "totalPages": 817,
   "articles": [
     {
-      "id": "news:kcna:d9af3d36bbaff4860d75939b",
-      "title": "2026년 11월 16일 신문개관",
-      "date": "2026-11-16",
-      "snippet": "(평양 11월 16일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/154be8b7ace498c44c45ca8390bc5399",
+      "id": "news:kcna:1d47c5209ae39e3d180a6ab9",
+      "title": "각 도양묘장들에서 올해 1억여그루의 나무모 생산",
+      "date": "2026-11-17",
+      "snippet": "(평양 11월 17일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/fd1322159ab190a3d595d48ca6fbbb85",
       "mediaType": "article",
       "categories": [
         "domestic"
@@ -25,25 +25,87 @@
         "domestic": 125
       },
       "featuredSections": [],
+      "hasImage": true,
+      "hasVideo": false,
+      "thumbnailUrl": "http://www.kcna.kp/photo/23d8225646ab33c5fab17c2d98e367c8d1c80f7dfa511d6328995c7bafe9674b",
+      "cachedThumbnailUrl": "/data/news/assets/kcna/27a70e8b6dbebb1fd1b6d4c8a96785e8bf9ec67d52725a5593864cab4f213bb6.jpg",
+      "detailUrl": "/news/document?id=news%3Akcna%3A1d47c5209ae39e3d180a6ab9"
+    },
+    {
+      "id": "news:kcna:d7bb48e6da14aa93be39d77a",
+      "title": "남포시에서 근 200개 단위에 태양빛발전체계 확립",
+      "date": "2026-11-17",
+      "snippet": "(평양 11월 17일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/c1621b78c798881455f72e6e73b8978f",
+      "mediaType": "article",
+      "categories": [
+        "domestic"
+      ],
+      "categoryOrders": {
+        "domestic": 126
+      },
+      "featuredSections": [],
       "hasImage": false,
       "hasVideo": false,
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3Ad9af3d36bbaff4860d75939b"
+      "detailUrl": "/news/document?id=news%3Akcna%3Ad7bb48e6da14aa93be39d77a"
     },
     {
-      "id": "news:kcna:0a0c0cc000de1901452d96e4",
-      "title": "흥성이는 꽃상점,꽃매대들",
+      "id": "news:kcna:4c6465bfaa37c67d0c314fcf",
+      "title": "주체혁명의 새시대에 수많은 어머니들이 영웅,사회주의애국공로자,공산주의어머니의 영예를 지니였다",
       "date": "2026-11-16",
       "snippet": "(평양 11월 16일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/bd10ca82451c95628daa81e51d16209b",
+      "url": "http://www.kcna.kp/kp/article/detail/216ce70a20c42e99ada0edc6cf345f74",
       "mediaType": "article",
       "categories": [
         "domestic",
         "social"
       ],
       "categoryOrders": {
-        "domestic": 126,
+        "domestic": 127,
+        "social": 13
+      },
+      "featuredSections": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "thumbnailUrl": "",
+      "cachedThumbnailUrl": "",
+      "detailUrl": "/news/document?id=news%3Akcna%3A4c6465bfaa37c67d0c314fcf"
+    },
+    {
+      "id": "news:kcna:962d3c0f184b8598c1c2888f",
+      "title": "황해남도에서 다음해 농사차비와 관련한 보여주기 진행",
+      "date": "2026-11-16",
+      "snippet": "(평양 11월 16일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/b35e7b1c5ce422e986e9b440632abdbb",
+      "mediaType": "article",
+      "categories": [
+        "domestic"
+      ],
+      "categoryOrders": {
+        "domestic": 128
+      },
+      "featuredSections": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "thumbnailUrl": "",
+      "cachedThumbnailUrl": "",
+      "detailUrl": "/news/document?id=news%3Akcna%3A962d3c0f184b8598c1c2888f"
+    },
+    {
+      "id": "news:kcna:52d7e2175ad91fc5f3a8a342",
+      "title": "모범적인 녀성들과 농업근로자들의 축하무대 진행",
+      "date": "2026-11-16",
+      "snippet": "(평양 11월 16일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/d8b34f64bbe83ac2f9e1d319909b77ea",
+      "mediaType": "article",
+      "categories": [
+        "domestic",
+        "social"
+      ],
+      "categoryOrders": {
+        "domestic": 129,
         "social": 14
       },
       "featuredSections": [],
@@ -51,73 +113,7 @@
       "hasVideo": false,
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3A0a0c0cc000de1901452d96e4"
-    },
-    {
-      "id": "news:kcna:c80a4a9857a7ef5a2187304a",
-      "title": "강원도 통천군 읍지구와 자산리,장진리,하수리에서 새집들이 진행",
-      "date": "2026-11-16",
-      "snippet": "(평양 11월 16일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/fb09ab310b5a992fac8d24b30f1ca6ef",
-      "mediaType": "article",
-      "categories": [
-        "important",
-        "domestic",
-        "social"
-      ],
-      "categoryOrders": {
-        "important": 11,
-        "domestic": 127,
-        "social": 15
-      },
-      "featuredSections": [],
-      "hasImage": true,
-      "hasVideo": false,
-      "thumbnailUrl": "http://www.kcna.kp/photo/23d8225646ab33c5fab17c2d98e367c8fb0747d5c64babaf08da5485734f4fbc",
-      "cachedThumbnailUrl": "/data/news/assets/kcna/0ebb3cdd67e6704ef12d9b8cdf3b7d181c682d24ecbf8cc294546ca869388b88.jpg",
-      "detailUrl": "/news/document?id=news%3Akcna%3Ac80a4a9857a7ef5a2187304a"
-    },
-    {
-      "id": "news:kcna:aa27a19d019b6de275978d7c",
-      "title": "어머니들의 삶을 값높이 빛내여주는 은혜로운 품",
-      "date": "2026-11-16",
-      "snippet": "(평양 11월 16일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/f78e51f0e12aa2cde2e992cab2c84608",
-      "mediaType": "article",
-      "categories": [
-        "domestic",
-        "social"
-      ],
-      "categoryOrders": {
-        "domestic": 128,
-        "social": 16
-      },
-      "featuredSections": [],
-      "hasImage": true,
-      "hasVideo": false,
-      "thumbnailUrl": "http://www.kcna.kp/photo/23d8225646ab33c5fab17c2d98e367c88c0ce132a5bfd38aa92416091a19f766",
-      "cachedThumbnailUrl": "/data/news/assets/kcna/84b6ab5a1ddffef65445d7f00595dd0593713a6920a88f8f902023dad281b492.jpg",
-      "detailUrl": "/news/document?id=news%3Akcna%3Aaa27a19d019b6de275978d7c"
-    },
-    {
-      "id": "news:kcna:977b61a1d52fa0ff922eedf3",
-      "title": "시,군당학교들에서 창립 80돐을 맞으며 다양한 정치문화사업 진행",
-      "date": "2026-11-15",
-      "snippet": "(평양 11월 15일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/36114d7f4a8c54d96f6b8c35d7edc8f9",
-      "mediaType": "article",
-      "categories": [
-        "domestic"
-      ],
-      "categoryOrders": {
-        "domestic": 129
-      },
-      "featuredSections": [],
-      "hasImage": false,
-      "hasVideo": false,
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3A977b61a1d52fa0ff922eedf3"
+      "detailUrl": "/news/document?id=news%3Akcna%3A52d7e2175ad91fc5f3a8a342"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T00:00:00.000Z",
-  "version": "cb503f3d7838fdc0",
+  "generatedAt": "2026-11-29T00:00:00.000Z",
+  "version": "b61bac6f35c115e9",
   "source": {
     "id": "kcna",
     "name": "조선중앙통신"
@@ -8,48 +8,30 @@
   "section": "domestic",
   "page": 817,
   "pageSize": 5,
-  "totalItems": 4083,
+  "totalItems": 4082,
   "totalPages": 817,
   "articles": [
     {
-      "id": "news:kcna:af16f022dd2a76d212bb6fba",
-      "title": "함경남도항공구락부 준공",
-      "date": "2025-11-29",
-      "snippet": "(평양 11월 29일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/9932c258792efef7eecfbcaaa5420578",
+      "id": "news:kcna:b71445e9302b4e4f64b1cdc0",
+      "title": "강원도 문천시 새솔농장과 천내군 로운농장에서 살림집입사모임 진행",
+      "date": "2025-11-30",
+      "snippet": "(평양 11월 30일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/61cfb0bcc6ebb168f5cef70a7208f6f2",
       "mediaType": "article",
       "categories": [
-        "domestic"
+        "domestic",
+        "social"
       ],
       "categoryOrders": {
-        "domestic": 4081
+        "domestic": 4081,
+        "social": 627
       },
       "featuredSections": [],
-      "hasImage": false,
+      "hasImage": true,
       "hasVideo": false,
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3Aaf16f022dd2a76d212bb6fba"
-    },
-    {
-      "id": "news:kcna:d84bb786e4349a92fb039ced",
-      "title": "평양학생신발공장,평양학생교복공장 준공식 진행",
-      "date": "2025-11-29",
-      "snippet": "(평양 11월 29일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/34f17104d0c884c4b0c46ffcfb00325f",
-      "mediaType": "article",
-      "categories": [
-        "domestic"
-      ],
-      "categoryOrders": {
-        "domestic": 4082
-      },
-      "featuredSections": [],
-      "hasImage": false,
-      "hasVideo": false,
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3Ad84bb786e4349a92fb039ced"
+      "thumbnailUrl": "http://www.kcna.kp/photo/5b64441f4a73584b2be991e3fbab7eac13f3310191c5d3faeff38d69e834e0c2",
+      "cachedThumbnailUrl": "/data/news/assets/kcna/f26a03d6f5a96525c444733f748ef7f6395760f8d86140237ea477c9d0462a32.jpg",
+      "detailUrl": "/news/document?id=news%3Akcna%3Ab71445e9302b4e4f64b1cdc0"
     },
     {
       "id": "news:kcna:b830c5619aa25ad4f0a6ef60",
@@ -62,7 +44,7 @@
         "domestic"
       ],
       "categoryOrders": {
-        "domestic": 2785
+        "domestic": 2793
       },
       "featuredSections": [],
       "hasImage": false,

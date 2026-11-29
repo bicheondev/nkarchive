@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T00:00:00.000Z",
-  "version": "cb503f3d7838fdc0",
+  "generatedAt": "2026-11-29T00:00:00.000Z",
+  "version": "b61bac6f35c115e9",
   "source": {
     "id": "kcna",
     "name": "조선중앙통신"
@@ -26,12 +26,11 @@
       "categoryOrders": {
         "important": 0,
         "document": 0,
-        "domestic": 1
+        "domestic": 9
       },
       "featuredSections": [
         "important",
-        "document",
-        "domestic"
+        "document"
       ],
       "hasImage": false,
       "hasVideo": false,
@@ -52,11 +51,10 @@
       ],
       "categoryOrders": {
         "important": 1,
-        "domestic": 2
+        "domestic": 10
       },
       "featuredSections": [
-        "important",
-        "domestic"
+        "important"
       ],
       "hasImage": true,
       "hasVideo": false,
@@ -78,12 +76,11 @@
       ],
       "categoryOrders": {
         "important": 2,
-        "international": 0,
+        "international": 5,
         "foreign": 2
       },
       "featuredSections": [
         "important",
-        "international",
         "foreign"
       ],
       "hasImage": false,
@@ -107,7 +104,7 @@
       "categoryOrders": {
         "important": 3,
         "foreign": 3,
-        "domestic": 5
+        "domestic": 13
       },
       "featuredSections": [
         "important",
@@ -134,7 +131,7 @@
       "categoryOrders": {
         "important": 4,
         "foreign": 5,
-        "domestic": 7
+        "domestic": 15
       },
       "featuredSections": [
         "important",
