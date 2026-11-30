@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T00:00:00.000Z",
-  "version": "fd8a92708d1f21eb",
+  "generatedAt": "2026-11-30T00:00:00.000Z",
+  "version": "c60a49f5873b9fa2",
   "source": {
     "id": "kcna",
     "name": "조선중앙통신"
@@ -8,9 +8,35 @@
   "section": "important",
   "page": 2,
   "pageSize": 5,
-  "totalItems": 539,
+  "totalItems": 540,
   "totalPages": 108,
   "articles": [
+    {
+      "id": "news:kcna:efdac5bc14d2327ac4c95aa9",
+      "title": "조선민주주의인민공화국정부와 로씨야련방정부사이의 무역경제 및 과학기술협조위원회 제13차회의 진행",
+      "date": "2026-11-28",
+      "snippet": "(평양 11월 28일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/a8942811d4a394b6f8b77e6cbb214c60",
+      "mediaType": "article",
+      "categories": [
+        "important",
+        "foreign",
+        "domestic"
+      ],
+      "categoryOrders": {
+        "important": 5,
+        "foreign": 6,
+        "domestic": 30
+      },
+      "featuredSections": [
+        "important"
+      ],
+      "hasImage": true,
+      "hasVideo": false,
+      "thumbnailUrl": "http://www.kcna.kp/photo/23d8225646ab33c5fab17c2d98e367c81096d60b23656cd9e957636d71667e24",
+      "cachedThumbnailUrl": "/data/news/assets/kcna/36823964b38532b71aa3b71024ebde9e777536704da49b66ad4a9b4990f6f4bf.jpg",
+      "detailUrl": "/news/document?id=news%3Akcna%3Aefdac5bc14d2327ac4c95aa9"
+    },
     {
       "id": "news:kcna:add0989ae6c961ec80239878",
       "title": "조선로동당 제7차 세포비서대회 진행",
@@ -23,12 +49,10 @@
         "domestic"
       ],
       "categoryOrders": {
-        "important": 5,
-        "domestic": 36
+        "important": 6,
+        "domestic": 51
       },
-      "featuredSections": [
-        "important"
-      ],
+      "featuredSections": [],
       "hasImage": true,
       "hasVideo": false,
       "thumbnailUrl": "http://www.kcna.kp/photo/23d8225646ab33c5fab17c2d98e367c8b03a3cf394516cb7b33cc9119e8beb96",
@@ -48,9 +72,9 @@
         "domestic"
       ],
       "categoryOrders": {
-        "important": 6,
-        "foreign": 11,
-        "domestic": 46
+        "important": 7,
+        "foreign": 12,
+        "domestic": 61
       },
       "featuredSections": [],
       "hasImage": false,
@@ -73,10 +97,10 @@
         "domestic"
       ],
       "categoryOrders": {
-        "important": 7,
+        "important": 8,
         "document": 1,
-        "foreign": 12,
-        "domestic": 59
+        "foreign": 13,
+        "domestic": 74
       },
       "featuredSections": [
         "document"
@@ -99,8 +123,8 @@
         "domestic"
       ],
       "categoryOrders": {
-        "important": 8,
-        "domestic": 65
+        "important": 9,
+        "domestic": 80
       },
       "featuredSections": [],
       "hasImage": true,
@@ -108,28 +132,6 @@
       "thumbnailUrl": "http://www.kcna.kp/photo/23d8225646ab33c5fab17c2d98e367c8bc98af26063d93fabf12c4316e531acb",
       "cachedThumbnailUrl": "/data/news/assets/kcna/c4c4ee3e05d5b312cfa76710b175808ddc28e79135c02d36b78548ffabff7ccd.jpg",
       "detailUrl": "/news/document?id=news%3Akcna%3A4ec03dd63cfd39e5136ff7e7"
-    },
-    {
-      "id": "news:kcna:4c766263cfc85e343a3ed2dd",
-      "title": "조선로동당 제7차 세포비서대회가 소집된다",
-      "date": "2026-11-19",
-      "snippet": "(평양 11월 19일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/a3901744de3dd90201a8691531d2d31c",
-      "mediaType": "article",
-      "categories": [
-        "important",
-        "domestic"
-      ],
-      "categoryOrders": {
-        "important": 9,
-        "domestic": 106
-      },
-      "featuredSections": [],
-      "hasImage": false,
-      "hasVideo": false,
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3A4c766263cfc85e343a3ed2dd"
     }
   ]
 }

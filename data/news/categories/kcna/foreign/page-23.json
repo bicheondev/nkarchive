@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T00:00:00.000Z",
-  "version": "fd8a92708d1f21eb",
+  "generatedAt": "2026-11-30T00:00:00.000Z",
+  "version": "c60a49f5873b9fa2",
   "source": {
     "id": "kcna",
     "name": "조선중앙통신"
@@ -8,9 +8,31 @@
   "section": "foreign",
   "page": 23,
   "pageSize": 5,
-  "totalItems": 735,
-  "totalPages": 147,
+  "totalItems": 736,
+  "totalPages": 148,
   "articles": [
+    {
+      "id": "news:kcna:5c2874b3e7d556e68bfd2c46",
+      "title": "로씨야에 갔던 정보산업성대표단 귀국",
+      "date": "2026-10-17",
+      "snippet": "(평양 10월 17일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/40747d4680c59c651eb3bedd1d371c95",
+      "mediaType": "article",
+      "categories": [
+        "foreign",
+        "domestic"
+      ],
+      "categoryOrders": {
+        "foreign": 110,
+        "domestic": 497
+      },
+      "featuredSections": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "thumbnailUrl": "",
+      "cachedThumbnailUrl": "",
+      "detailUrl": "/news/document?id=news%3Akcna%3A5c2874b3e7d556e68bfd2c46"
+    },
     {
       "id": "news:kcna:0640f15dcf943f93569bbd65",
       "title": "조로정부간 무역경제 및 과학기술협조위원회 체신 및 정보기술,수자발전분과위원회 제3차회의 진행",
@@ -23,8 +45,8 @@
         "foreign"
       ],
       "categoryOrders": {
-        "international": 307,
-        "foreign": 110
+        "international": 320,
+        "foreign": 111
       },
       "featuredSections": [],
       "hasImage": false,
@@ -46,9 +68,9 @@
         "domestic"
       ],
       "categoryOrders": {
-        "important": 66,
-        "foreign": 111,
-        "domestic": 497
+        "important": 67,
+        "foreign": 112,
+        "domestic": 512
       },
       "featuredSections": [],
       "hasImage": true,
@@ -69,8 +91,8 @@
         "domestic"
       ],
       "categoryOrders": {
-        "foreign": 112,
-        "domestic": 498
+        "foreign": 113,
+        "domestic": 513
       },
       "featuredSections": [],
       "hasImage": false,
@@ -91,8 +113,8 @@
         "domestic"
       ],
       "categoryOrders": {
-        "foreign": 113,
-        "domestic": 511
+        "foreign": 114,
+        "domestic": 526
       },
       "featuredSections": [],
       "hasImage": true,
@@ -100,28 +122,6 @@
       "thumbnailUrl": "http://www.kcna.kp/photo/0e055e1f78d2513958769c999314b2dae6edd8ad82904000289e0ebcd678c550",
       "cachedThumbnailUrl": "/data/news/assets/kcna/51f22db82194eb7a3e8f866260fa754a9bfd796150797cda2638c49b3df5c050.jpg",
       "detailUrl": "/news/document?id=news%3Akcna%3A2f47318d61525ef0634c1038"
-    },
-    {
-      "id": "news:kcna:8947c3843d5ac1a8aaaa4b3c",
-      "title": "조선로동당창건 81돐에 즈음하여 여러 나라에서 토론회 진행",
-      "date": "2026-10-14",
-      "snippet": "(평양 10월 14일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/031420bf8a18027c4ac47fbf2ca04391",
-      "mediaType": "article",
-      "categories": [
-        "international",
-        "foreign"
-      ],
-      "categoryOrders": {
-        "international": 332,
-        "foreign": 114
-      },
-      "featuredSections": [],
-      "hasImage": false,
-      "hasVideo": false,
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3A8947c3843d5ac1a8aaaa4b3c"
     }
   ]
 }

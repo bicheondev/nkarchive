@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T00:00:00.000Z",
-  "version": "fd8a92708d1f21eb",
+  "generatedAt": "2026-11-30T00:00:00.000Z",
+  "version": "c60a49f5873b9fa2",
   "source": {
     "id": "kcna",
     "name": "조선중앙통신"
@@ -8,9 +8,33 @@
   "section": "foreign",
   "page": 40,
   "pageSize": 5,
-  "totalItems": 735,
-  "totalPages": 147,
+  "totalItems": 736,
+  "totalPages": 148,
   "articles": [
+    {
+      "id": "news:kcna:dc6702065ccfc1cbfa592931",
+      "title": "조선민주주의인민공화국 국방성대표단 제13차 베이징향산연단에 참가",
+      "date": "2026-09-18",
+      "snippet": "(평양 9월 18일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/350cc99404bbcfddfda949dc1456b870",
+      "mediaType": "article",
+      "categories": [
+        "important",
+        "international",
+        "foreign"
+      ],
+      "categoryOrders": {
+        "important": 118,
+        "international": 562,
+        "foreign": 195
+      },
+      "featuredSections": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "thumbnailUrl": "",
+      "cachedThumbnailUrl": "",
+      "detailUrl": "/news/document?id=news%3Akcna%3Adc6702065ccfc1cbfa592931"
+    },
     {
       "id": "news:kcna:175ca12efd2fdd5f092af812",
       "title": "김여정 조선로동당 중앙위원회 부장 담화 발표",
@@ -25,10 +49,10 @@
         "domestic"
       ],
       "categoryOrders": {
-        "important": 118,
+        "important": 119,
         "document": 34,
-        "foreign": 195,
-        "domestic": 854
+        "foreign": 196,
+        "domestic": 869
       },
       "featuredSections": [],
       "hasImage": false,
@@ -49,8 +73,8 @@
         "foreign"
       ],
       "categoryOrders": {
-        "international": 557,
-        "foreign": 196
+        "international": 570,
+        "foreign": 197
       },
       "featuredSections": [],
       "hasImage": false,
@@ -71,8 +95,8 @@
         "foreign"
       ],
       "categoryOrders": {
-        "international": 558,
-        "foreign": 197
+        "international": 571,
+        "foreign": 198
       },
       "featuredSections": [],
       "hasImage": false,
@@ -95,10 +119,10 @@
         "domestic"
       ],
       "categoryOrders": {
-        "important": 119,
+        "important": 120,
         "document": 35,
-        "foreign": 198,
-        "domestic": 869
+        "foreign": 199,
+        "domestic": 884
       },
       "featuredSections": [],
       "hasImage": false,
@@ -106,32 +130,6 @@
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
       "detailUrl": "/news/document?id=news%3Akcna%3A0c16eee63390d75ec43b1b4c"
-    },
-    {
-      "id": "news:kcna:1e4086b104b23f6d051571bc",
-      "title": "조선민주주의인민공화국 국방성 대변인 립장발표",
-      "date": "2026-09-16",
-      "snippet": "(평양 9월 16일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/fff9677a383dda97a91f0b46456e1bea",
-      "mediaType": "article",
-      "categories": [
-        "important",
-        "document",
-        "foreign",
-        "domestic"
-      ],
-      "categoryOrders": {
-        "important": 120,
-        "document": 36,
-        "foreign": 199,
-        "domestic": 873
-      },
-      "featuredSections": [],
-      "hasImage": false,
-      "hasVideo": false,
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3A1e4086b104b23f6d051571bc"
     }
   ]
 }

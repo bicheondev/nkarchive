@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T00:00:00.000Z",
-  "version": "fd8a92708d1f21eb",
+  "generatedAt": "2026-11-30T00:00:00.000Z",
+  "version": "c60a49f5873b9fa2",
   "source": {
     "id": "kcna",
     "name": "조선중앙통신"
@@ -8,9 +8,31 @@
   "section": "foreign",
   "page": 7,
   "pageSize": 5,
-  "totalItems": 735,
-  "totalPages": 147,
+  "totalItems": 736,
+  "totalPages": 148,
   "articles": [
+    {
+      "id": "news:kcna:167cad511dd20ee2977edb2e",
+      "title": "조선라오스정부간 경제,무역,과학기술협조공동위원회 제4차회의를 위한 부문별회담 진행",
+      "date": "2026-11-19",
+      "snippet": "(평양 11월 19일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/73965bc3b81ba0c1f5801f5fcf6ca852",
+      "mediaType": "article",
+      "categories": [
+        "foreign",
+        "domestic"
+      ],
+      "categoryOrders": {
+        "foreign": 30,
+        "domestic": 124
+      },
+      "featuredSections": [],
+      "hasImage": true,
+      "hasVideo": false,
+      "thumbnailUrl": "http://www.kcna.kp/photo/23d8225646ab33c5fab17c2d98e367c87c58b57e96499837da2595c4274815f7",
+      "cachedThumbnailUrl": "/data/news/assets/kcna/e8ff02d755dd54214e84cab9388c3e934a1c281f277faa86995d688c6056b93d.jpg",
+      "detailUrl": "/news/document?id=news%3Akcna%3A167cad511dd20ee2977edb2e"
+    },
     {
       "id": "news:kcna:ba885c77f86e667da6e02e9e",
       "title": "조선로동당 중앙위원회 비서 조용원동지가 로씨야련방 대통령 울라지미르 울라지미로비치 뿌찐동지와 만났다",
@@ -23,8 +45,8 @@
         "foreign"
       ],
       "categoryOrders": {
-        "international": 65,
-        "foreign": 30
+        "international": 78,
+        "foreign": 31
       },
       "featuredSections": [],
       "hasImage": true,
@@ -45,8 +67,8 @@
         "domestic"
       ],
       "categoryOrders": {
-        "foreign": 31,
-        "domestic": 115
+        "foreign": 32,
+        "domestic": 130
       },
       "featuredSections": [],
       "hasImage": true,
@@ -67,8 +89,8 @@
         "domestic"
       ],
       "categoryOrders": {
-        "foreign": 32,
-        "domestic": 116
+        "foreign": 33,
+        "domestic": 131
       },
       "featuredSections": [],
       "hasImage": true,
@@ -89,29 +111,7 @@
         "foreign"
       ],
       "categoryOrders": {
-        "international": 75,
-        "foreign": 33
-      },
-      "featuredSections": [],
-      "hasImage": false,
-      "hasVideo": false,
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3Aa7a364d5f87efcb26aca8770"
-    },
-    {
-      "id": "news:kcna:1c64c52532f371cd5ce978f0",
-      "title": "조선로동당 중앙위원회 비서 조용원동지가 전로씨야정당 《통일로씨야》 위원장과 상봉",
-      "date": "2026-11-17",
-      "snippet": "(평양 11월 17일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/b6c974523d0eddb254a55cb1c53bcd61",
-      "mediaType": "article",
-      "categories": [
-        "international",
-        "foreign"
-      ],
-      "categoryOrders": {
-        "international": 76,
+        "international": 88,
         "foreign": 34
       },
       "featuredSections": [],
@@ -119,7 +119,7 @@
       "hasVideo": false,
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3A1c64c52532f371cd5ce978f0"
+      "detailUrl": "/news/document?id=news%3Akcna%3Aa7a364d5f87efcb26aca8770"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T00:00:00.000Z",
-  "version": "fd8a92708d1f21eb",
+  "generatedAt": "2026-11-30T00:00:00.000Z",
+  "version": "c60a49f5873b9fa2",
   "source": {
     "id": "kcna",
     "name": "조선중앙통신"
@@ -8,9 +8,31 @@
   "section": "foreign",
   "page": 10,
   "pageSize": 5,
-  "totalItems": 735,
-  "totalPages": 147,
+  "totalItems": 736,
+  "totalPages": 148,
   "articles": [
+    {
+      "id": "news:kcna:0bbd01346851bb947d6b4fb4",
+      "title": "조선로동당대표단 중화인민공화국 공식방문을 마치고 귀국",
+      "date": "2026-11-08",
+      "snippet": "(평양 11월 8일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/4da514c83ae00e34d553fb0776a63322",
+      "mediaType": "article",
+      "categories": [
+        "foreign",
+        "domestic"
+      ],
+      "categoryOrders": {
+        "foreign": 45,
+        "domestic": 235
+      },
+      "featuredSections": [],
+      "hasImage": true,
+      "hasVideo": false,
+      "thumbnailUrl": "http://www.kcna.kp/photo/23d8225646ab33c5fab17c2d98e367c81f35c852c28165e1be7dcf827383ee54",
+      "cachedThumbnailUrl": "/data/news/assets/kcna/fb8f4cd63254b04da48b570e79fa10f68fffbe79c8dfde7c31a2c504de2ed3bb.jpg",
+      "detailUrl": "/news/document?id=news%3Akcna%3A0bbd01346851bb947d6b4fb4"
+    },
     {
       "id": "news:kcna:0c0a8fe561f16a1f6d17b9cf",
       "title": "조선로동당대표단 중국공산당 중앙당학교 참관",
@@ -23,8 +45,8 @@
         "foreign"
       ],
       "categoryOrders": {
-        "international": 135,
-        "foreign": 45
+        "international": 148,
+        "foreign": 46
       },
       "featuredSections": [],
       "hasImage": false,
@@ -46,9 +68,9 @@
         "foreign"
       ],
       "categoryOrders": {
-        "important": 24,
-        "international": 142,
-        "foreign": 46
+        "important": 25,
+        "international": 155,
+        "foreign": 47
       },
       "featuredSections": [],
       "hasImage": false,
@@ -70,9 +92,9 @@
         "foreign"
       ],
       "categoryOrders": {
-        "important": 25,
-        "international": 143,
-        "foreign": 47
+        "important": 26,
+        "international": 156,
+        "foreign": 48
       },
       "featuredSections": [],
       "hasImage": false,
@@ -94,9 +116,9 @@
         "foreign"
       ],
       "categoryOrders": {
-        "important": 27,
-        "international": 151,
-        "foreign": 48
+        "important": 28,
+        "international": 164,
+        "foreign": 49
       },
       "featuredSections": [],
       "hasImage": false,
@@ -104,32 +126,6 @@
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
       "detailUrl": "/news/document?id=news%3Akcna%3A52df915f2ec9889f870d13c5"
-    },
-    {
-      "id": "news:kcna:6124b4d1e0fc36e00dc50de3",
-      "title": "조선민주주의인민공화국 외무성 대변인대답",
-      "date": "2026-11-06",
-      "snippet": "(평양 11월 6일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/d0e6716adf3415873338abee35b4e0f7",
-      "mediaType": "article",
-      "categories": [
-        "important",
-        "document",
-        "foreign",
-        "domestic"
-      ],
-      "categoryOrders": {
-        "important": 28,
-        "document": 6,
-        "foreign": 49,
-        "domestic": 245
-      },
-      "featuredSections": [],
-      "hasImage": false,
-      "hasVideo": false,
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3A6124b4d1e0fc36e00dc50de3"
     }
   ]
 }

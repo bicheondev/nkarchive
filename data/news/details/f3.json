@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T00:00:00.000Z",
-  "version": "fd8a92708d1f21eb",
+  "generatedAt": "2026-11-30T00:00:00.000Z",
+  "version": "c60a49f5873b9fa2",
   "shard": "f3",
   "articles": {
     "news:kcna:b9c23c233fe624436b7b7802": {
@@ -17,7 +17,7 @@
         "international"
       ],
       "categoryOrders": {
-        "international": 201
+        "international": 214
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -40,8 +40,8 @@
         "domestic"
       ],
       "categoryOrders": {
-        "foreign": 100,
-        "domestic": 447
+        "foreign": 101,
+        "domestic": 462
       },
       "featuredSections": [],
       "thumbnailUrl": "http://www.kcna.kp/photo/0e055e1f78d2513958769c999314b2dad4a671d822059353739296b8cf4a4e0e",
@@ -136,7 +136,7 @@
         "international"
       ],
       "categoryOrders": {
-        "international": 428
+        "international": 441
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -325,7 +325,7 @@
         "international"
       ],
       "categoryOrders": {
-        "international": 508
+        "international": 521
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -347,7 +347,7 @@
         "international"
       ],
       "categoryOrders": {
-        "international": 1146
+        "international": 1159
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -369,7 +369,7 @@
         "domestic"
       ],
       "categoryOrders": {
-        "domestic": 1792
+        "domestic": 1807
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -391,7 +391,7 @@
         "international"
       ],
       "categoryOrders": {
-        "international": 1331
+        "international": 1344
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -413,7 +413,7 @@
         "international"
       ],
       "categoryOrders": {
-        "international": 1484
+        "international": 1497
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -436,8 +436,8 @@
         "social"
       ],
       "categoryOrders": {
-        "domestic": 2538,
-        "social": 296
+        "domestic": 2553,
+        "social": 298
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -459,7 +459,7 @@
         "international"
       ],
       "categoryOrders": {
-        "international": 1716
+        "international": 1729
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -483,9 +483,9 @@
         "domestic"
       ],
       "categoryOrders": {
-        "important": 353,
-        "foreign": 539,
-        "domestic": 2754
+        "important": 354,
+        "foreign": 540,
+        "domestic": 2769
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -507,7 +507,7 @@
         "domestic"
       ],
       "categoryOrders": {
-        "domestic": 3109
+        "domestic": 3124
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -529,7 +529,7 @@
         "domestic"
       ],
       "categoryOrders": {
-        "domestic": 3366
+        "domestic": 3381
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -677,6 +677,28 @@
       ],
       "videos": []
     },
+    "news:rodong-sinmun:2c73c9764fc2a5eb1ae0ad9b": {
+      "id": "news:rodong-sinmun:2c73c9764fc2a5eb1ae0ad9b",
+      "title": "유럽이 썩어가기 시작하였다고 비난",
+      "date": "2026-11-30",
+      "snippet": "유럽이 썩어가기 시작하였다고 비난",
+      "body": "유럽이 썩어가기 시작하였다고 비난\n\n로씨야외무상 쎄르게이 라브로브가 26일 한 모임에서 서방의 신식민주의정책을 비난하였다.\n\n그는 잠재적인 동료인 이웃의 리익을 고려하기를 거부하는것은 다름아닌 서방이 지금까지 실시해오고있는 교만한 신식민주의정책의 발현이라고 하면서 이러한 정책의 대표적인 표현이 유럽은 《꽃피는 정원》이고 그 주위는 《쟝글》이라고 한 유럽동맹 외교 및 안보정책담당 고위대표의 발언이라고 주장하였다.이전에는 이 《정원》에서 꽃들이 피여났다 해도 아무 꽃이든 시들어 썩기마련이라고 하면서 그는 유럽은 자기의 교만한 신식민주의정책으로 하여 썩어가기 시작하였다고 야유하였다.\n\n【조선중앙통신】",
+      "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMS0zMC0wMzlAMkAyQEAwQDI1QA==",
+      "mediaType": "article",
+      "sourceId": "rodong-sinmun",
+      "sourceName": "로동신문",
+      "categories": [
+        "important"
+      ],
+      "categoryOrders": {
+        "important": 24
+      },
+      "featuredSections": [],
+      "thumbnailUrl": "",
+      "cachedThumbnailUrl": "",
+      "images": [],
+      "videos": []
+    },
     "news:rodong-sinmun:285a01df28fae088a567e14a": {
       "id": "news:rodong-sinmun:285a01df28fae088a567e14a",
       "title": "평남탄전에 련일 뜨겁게 와닿는 자애로운 손길\n탄광지역 철거세대들의 생활안정과 자녀교육을 위한 당과 국가의 은정깊은 조치와 적극적인 대책들이 취해지고있다",
@@ -697,6 +719,47 @@
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
       "images": [],
+      "videos": []
+    },
+    "news:rodong-sinmun:32c188aae73754b19396d8a0": {
+      "id": "news:rodong-sinmun:32c188aae73754b19396d8a0",
+      "title": "경애하는 김정은동지께서\n2026년 설맞이공연에 출연하는 학생소년들을 만나시고 축복의 기념사진을 찍으시였다",
+      "date": "2026-01-02",
+      "snippet": "경애하는 김정은동지께서",
+      "body": "경애하는 김정은동지께서\n\n2026년 설맞이공연에 출연하는 학생소년들을 만나시고 축복의 기념사진을 찍으시였다\n\n우리의 희망이고 꿈인 어린이들의 밝은 웃음을 우리식 사회주의의 영상으로 떠올리시는 자애로운 어버이의 숭고한 세계를 전하며 새해의 첫날에 은혜로운 사랑의 화폭이 펼쳐졌다.\n\n경애하는 아버지 김정은원수님께서 1월 1일 2026년 설맞이공연에 출연하는 학생소년들을 만나시고 따뜻이 축복해주시였다.\n\n촬영장소는 이 세상 제일 행복한 설날에 꿈결에도 달려가 안기고싶은 아버지원수님을 몸가까이 뵙게 된 학생소년들의 무한한 감격과 환희로 세차게 설레이였다.\n\n아버지원수님께서 도착하시자 온 나라 학생소년들의 다함없는 고마움과 새해에 드리는 축원의 마음을 담아 소년단원들이 향기그윽한 꽃다발을 삼가 올리였다.\n\n원수님께서는 열광의 환호에 손저어 답례하시며 새해를 맞는 온 나라 학생소년들에게 따뜻한 인사를 보내시였다.\n\n아버지원수님께서는 금메달로 조국의 영예를 빛내이고 학습과 조직생활, 좋은일하기운동에서 모범을 보인 소년단원들을 만나주시였다.\n\n원수님께서는 꿈을 꾸어도 조선을 떨칠 꿈을 꾸고 공부를 해도 내 나라를 더 크게 일떠세울 산지식을 배우며 지혜롭고 담차게 성장해가는 학생소년들의 밝은 앞날을 축복해주시였다.\n\n아버지원수님께서는 사회주의조국을 제일로 사랑하고 으뜸가게 떨쳐갈 교대자, 후비대들의 대바르고 씩씩한 모습과 활기찬 발구름소리야말로 조선의 약동하는 힘이고 도도한 기상이라고 하시면서 설맞이공연출연자들이 웅대한 포부와 계승의 의지, 움터나는 리상과 나래치는 열정을 마음껏 노래하기를 축원하시며 그들을 사랑의 한품에 안으시고 뜻깊은 기념사진을 찍어주시였다.\n\n경애하는 김정은원수님께서는 사회주의조국을 방문한 재일조선학생소년예술단 주요성원들도 만나주시고 총련의 새세대들을 애국위업의 바통을 이어나갈 역군들로 훌륭히 키우라고 당부하시였다.\n\n본사정치보도반",
+      "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0wMS0wMi0wMTNAMUAxM0BAMEAxODJA==",
+      "mediaType": "article",
+      "sourceId": "rodong-sinmun",
+      "sourceName": "로동신문",
+      "categories": [
+        "leadership"
+      ],
+      "categoryOrders": {
+        "leadership": 76
+      },
+      "featuredSections": [],
+      "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8wMS8wMi8xLzIwMjYtMDEtMDItMDEzLzIwMjYtMDEtMDItMDE3LmpwZw==",
+      "cachedThumbnailUrl": "",
+      "images": [
+        {
+          "id": "news:rodong-sinmun:32c188aae73754b19396d8a0:image:d56ffa23c96852f8002d049da812ad06454896dbec781a82818a1ec8d2b775fa",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8wMS8wMi8xLzIwMjYtMDEtMDItMDEzLzIwMjYtMDEtMDItMDE3LmpwZw==",
+          "cachedUrl": "",
+          "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8wMS8wMi8xLzIwMjYtMDEtMDItMDEzLzIwMjYtMDEtMDItMDE3LmpwZw==",
+          "cachedThumbnailUrl": "",
+          "refererUrl": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0wMS0wMi0wMTNAMUAxM0BAMEAxODJA==",
+          "displayOrder": 0
+        },
+        {
+          "id": "news:rodong-sinmun:32c188aae73754b19396d8a0:image:e303a121fcedefa3ffa33d45ca34402f9d8dfa8d96227d6d9d7494dd0af9ca15",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8wMS8wMi8xLzIwMjYtMDEtMDItMDEzLzIwMjYtMDEtMDItMDE4LmpwZw==",
+          "cachedUrl": "",
+          "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8wMS8wMi8xLzIwMjYtMDEtMDItMDEzLzIwMjYtMDEtMDItMDE4LmpwZw==",
+          "cachedThumbnailUrl": "",
+          "refererUrl": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0wMS0wMi0wMTNAMUAxM0BAMEAxODJA==",
+          "displayOrder": 1
+        }
+      ],
       "videos": []
     }
   }

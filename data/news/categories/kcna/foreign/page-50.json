@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T00:00:00.000Z",
-  "version": "fd8a92708d1f21eb",
+  "generatedAt": "2026-11-30T00:00:00.000Z",
+  "version": "c60a49f5873b9fa2",
   "source": {
     "id": "kcna",
     "name": "조선중앙통신"
@@ -8,9 +8,35 @@
   "section": "foreign",
   "page": 50,
   "pageSize": 5,
-  "totalItems": 735,
-  "totalPages": 147,
+  "totalItems": 736,
+  "totalPages": 148,
   "articles": [
+    {
+      "id": "news:kcna:6e368eeae06e58ebe4175ace",
+      "title": "조선민주주의인민공화국 김성기 국방상 담화 발표",
+      "date": "2026-09-07",
+      "snippet": "(평양 9월 7일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/5f2dc85d82f69094ca7047d748489161",
+      "mediaType": "article",
+      "categories": [
+        "important",
+        "document",
+        "foreign",
+        "domestic"
+      ],
+      "categoryOrders": {
+        "important": 165,
+        "document": 37,
+        "foreign": 245,
+        "domestic": 997
+      },
+      "featuredSections": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "thumbnailUrl": "",
+      "cachedThumbnailUrl": "",
+      "detailUrl": "/news/document?id=news%3Akcna%3A6e368eeae06e58ebe4175ace"
+    },
     {
       "id": "news:kcna:bf7364fc221b2c2cfaf09405",
       "title": "캄보쟈국왕과 대왕후가 우리 나라 대사관에 대형꽃바구니들을 보내여왔다",
@@ -23,8 +49,8 @@
         "foreign"
       ],
       "categoryOrders": {
-        "international": 673,
-        "foreign": 245
+        "international": 686,
+        "foreign": 246
       },
       "featuredSections": [],
       "hasImage": false,
@@ -45,8 +71,8 @@
         "domestic"
       ],
       "categoryOrders": {
-        "foreign": 246,
-        "domestic": 1004
+        "foreign": 247,
+        "domestic": 1019
       },
       "featuredSections": [],
       "hasImage": true,
@@ -68,9 +94,9 @@
         "domestic"
       ],
       "categoryOrders": {
-        "important": 165,
-        "foreign": 247,
-        "domestic": 1007
+        "important": 166,
+        "foreign": 248,
+        "domestic": 1022
       },
       "featuredSections": [],
       "hasImage": true,
@@ -91,8 +117,8 @@
         "domestic"
       ],
       "categoryOrders": {
-        "foreign": 248,
-        "domestic": 1029
+        "foreign": 249,
+        "domestic": 1044
       },
       "featuredSections": [],
       "hasImage": false,
@@ -100,30 +126,6 @@
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
       "detailUrl": "/news/document?id=news%3Akcna%3A2d5d69ef7845147035f50ee4"
-    },
-    {
-      "id": "news:kcna:e388afa89b41207ada333e98",
-      "title": "경애하는 김정은동지께 에짚트아랍공화국 대통령이 축전을 보내여왔다",
-      "date": "2026-09-03",
-      "snippet": "(평양 9월 3일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/3e427c41268b45813b395ee14e21bf2e",
-      "mediaType": "article",
-      "categories": [
-        "important",
-        "international",
-        "foreign"
-      ],
-      "categoryOrders": {
-        "important": 166,
-        "international": 701,
-        "foreign": 249
-      },
-      "featuredSections": [],
-      "hasImage": false,
-      "hasVideo": false,
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3Ae388afa89b41207ada333e98"
     }
   ]
 }

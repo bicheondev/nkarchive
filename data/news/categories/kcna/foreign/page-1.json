@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T00:00:00.000Z",
-  "version": "fd8a92708d1f21eb",
+  "generatedAt": "2026-11-30T00:00:00.000Z",
+  "version": "c60a49f5873b9fa2",
   "source": {
     "id": "kcna",
     "name": "조선중앙통신"
@@ -8,9 +8,37 @@
   "section": "foreign",
   "page": 1,
   "pageSize": 5,
-  "totalItems": 735,
-  "totalPages": 147,
+  "totalItems": 736,
+  "totalPages": 148,
   "articles": [
+    {
+      "id": "news:kcna:dd2c5c4d438669355e9c28eb",
+      "title": "조선로동당 총비서,조선민주주의인민공화국 국무위원장 김정은동지께서 중화인민공화국을 방문하시게 된다",
+      "date": "2026-11-30",
+      "snippet": "(평양 11월 30일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/13b0b803c5f1100ca7f0b4090ca1e0a5",
+      "mediaType": "article",
+      "categories": [
+        "important",
+        "foreign",
+        "domestic"
+      ],
+      "categoryOrders": {
+        "important": 0,
+        "foreign": 0,
+        "domestic": 4
+      },
+      "featuredSections": [
+        "important",
+        "foreign",
+        "domestic"
+      ],
+      "hasImage": false,
+      "hasVideo": false,
+      "thumbnailUrl": "",
+      "cachedThumbnailUrl": "",
+      "detailUrl": "/news/document?id=news%3Akcna%3Add2c5c4d438669355e9c28eb"
+    },
     {
       "id": "news:kcna:5f389812146806443012c5d1",
       "title": "로씨야련방정부대표단 귀국",
@@ -23,8 +51,8 @@
         "domestic"
       ],
       "categoryOrders": {
-        "foreign": 0,
-        "domestic": 11
+        "foreign": 1,
+        "domestic": 26
       },
       "featuredSections": [
         "foreign"
@@ -47,8 +75,8 @@
         "domestic"
       ],
       "categoryOrders": {
-        "foreign": 1,
-        "domestic": 12
+        "foreign": 2,
+        "domestic": 27
       },
       "featuredSections": [
         "foreign"
@@ -72,9 +100,9 @@
         "foreign"
       ],
       "categoryOrders": {
-        "important": 2,
-        "international": 5,
-        "foreign": 2
+        "important": 3,
+        "international": 18,
+        "foreign": 3
       },
       "featuredSections": [
         "important",
@@ -99,9 +127,9 @@
         "domestic"
       ],
       "categoryOrders": {
-        "important": 3,
-        "foreign": 3,
-        "domestic": 13
+        "important": 4,
+        "foreign": 4,
+        "domestic": 28
       },
       "featuredSections": [
         "important",
@@ -112,30 +140,6 @@
       "thumbnailUrl": "http://www.kcna.kp/photo/23d8225646ab33c5fab17c2d98e367c89bf019409a9c0373a69fc112ee5bfe84",
       "cachedThumbnailUrl": "/data/news/assets/kcna/3871e2f3a08a38fe7b0621b4bb8b15489acc7b0633a80c8bca208182601b4efb.jpg",
       "detailUrl": "/news/document?id=news%3Akcna%3Ade37f25581d63b65a58f6f71"
-    },
-    {
-      "id": "news:kcna:e94138394792a406f6f6f955",
-      "title": "로씨야에 갔던 평양시인민위원회대표단 귀국",
-      "date": "2026-11-28",
-      "snippet": "(평양 11월 28일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/fd9824eb4ffb9ae1dd472e1b606e7a19",
-      "mediaType": "article",
-      "categories": [
-        "foreign",
-        "domestic"
-      ],
-      "categoryOrders": {
-        "foreign": 4,
-        "domestic": 14
-      },
-      "featuredSections": [
-        "foreign"
-      ],
-      "hasImage": false,
-      "hasVideo": false,
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3Ae94138394792a406f6f6f955"
     }
   ]
 }

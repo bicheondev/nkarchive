@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T00:00:00.000Z",
-  "version": "fd8a92708d1f21eb",
+  "generatedAt": "2026-11-30T00:00:00.000Z",
+  "version": "c60a49f5873b9fa2",
   "source": {
     "id": "rodong-sinmun",
     "name": "로동신문"
@@ -8,9 +8,31 @@
   "section": "photo",
   "page": 1,
   "pageSize": 5,
-  "totalItems": 56,
+  "totalItems": 57,
   "totalPages": 12,
   "articles": [
+    {
+      "id": "news:rodong-sinmun:c582415f09b2af8a73eb69e3",
+      "title": "칠보산의 가을",
+      "date": "2026-11-30",
+      "snippet": "칠보산의 가을",
+      "url": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMS8zMC8yMS8yMDI2LTExLTMwLTAwMS8yMDI2LTExLTMwLTA3OS5qcGc==",
+      "mediaType": "article",
+      "categories": [
+        "photo"
+      ],
+      "categoryOrders": {
+        "photo": 0
+      },
+      "featuredSections": [
+        "photo"
+      ],
+      "hasImage": true,
+      "hasVideo": false,
+      "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMS8zMC8yMS8yMDI2LTExLTMwLTAwMS8yMDI2LTExLTMwLTA3OS5qcGc==",
+      "cachedThumbnailUrl": "",
+      "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Ac582415f09b2af8a73eb69e3"
+    },
     {
       "id": "news:rodong-sinmun:dd4dd8b470c7724787074532",
       "title": "동해명승 총석정",
@@ -22,7 +44,7 @@
         "photo"
       ],
       "categoryOrders": {
-        "photo": 0
+        "photo": 1
       },
       "featuredSections": [
         "photo"
@@ -44,7 +66,7 @@
         "photo"
       ],
       "categoryOrders": {
-        "photo": 1
+        "photo": 2
       },
       "featuredSections": [
         "photo"
@@ -66,7 +88,7 @@
         "photo"
       ],
       "categoryOrders": {
-        "photo": 2
+        "photo": 3
       },
       "featuredSections": [
         "photo"
@@ -88,7 +110,7 @@
         "photo"
       ],
       "categoryOrders": {
-        "photo": 3
+        "photo": 4
       },
       "featuredSections": [
         "photo"
@@ -98,28 +120,6 @@
       "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMC8wOC8yMS8yMDI2LTEwLTA4LTAxNC8yMDI2LTEwLTA4LTAwMS5qcGc==",
       "cachedThumbnailUrl": "",
       "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Ab4ca0130af0cb85f6019c38c"
-    },
-    {
-      "id": "news:rodong-sinmun:509712626f449b6ac256a69e",
-      "title": "대성산의 력사유적",
-      "date": "2026-09-25",
-      "snippet": "대성산의 력사유적",
-      "url": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8wOS8yNS8yMS8yMDI2LTA5LTI1LTAxMi8yMDI2LTA5LTI1LTAzMS5qcGc==",
-      "mediaType": "article",
-      "categories": [
-        "photo"
-      ],
-      "categoryOrders": {
-        "photo": 4
-      },
-      "featuredSections": [
-        "photo"
-      ],
-      "hasImage": true,
-      "hasVideo": false,
-      "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8wOS8yNS8yMS8yMDI2LTA5LTI1LTAxMi8yMDI2LTA5LTI1LTAzMS5qcGc==",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A509712626f449b6ac256a69e"
     }
   ]
 }

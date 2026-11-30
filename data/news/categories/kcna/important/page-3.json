@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T00:00:00.000Z",
-  "version": "fd8a92708d1f21eb",
+  "generatedAt": "2026-11-30T00:00:00.000Z",
+  "version": "c60a49f5873b9fa2",
   "source": {
     "id": "kcna",
     "name": "조선중앙통신"
@@ -8,9 +8,31 @@
   "section": "important",
   "page": 3,
   "pageSize": 5,
-  "totalItems": 539,
+  "totalItems": 540,
   "totalPages": 108,
   "articles": [
+    {
+      "id": "news:kcna:4c766263cfc85e343a3ed2dd",
+      "title": "조선로동당 제7차 세포비서대회가 소집된다",
+      "date": "2026-11-19",
+      "snippet": "(평양 11월 19일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/a3901744de3dd90201a8691531d2d31c",
+      "mediaType": "article",
+      "categories": [
+        "important",
+        "domestic"
+      ],
+      "categoryOrders": {
+        "important": 10,
+        "domestic": 121
+      },
+      "featuredSections": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "thumbnailUrl": "",
+      "cachedThumbnailUrl": "",
+      "detailUrl": "/news/document?id=news%3Akcna%3A4c766263cfc85e343a3ed2dd"
+    },
     {
       "id": "news:kcna:ae8672129fcaaa7422d7bd3c",
       "title": "조선민주주의인민공화국 당 및 정부대표단 로씨야련방에 대한 방문을 마치고 귀국",
@@ -24,9 +46,9 @@
         "domestic"
       ],
       "categoryOrders": {
-        "important": 10,
-        "foreign": 26,
-        "domestic": 107
+        "important": 11,
+        "foreign": 27,
+        "domestic": 122
       },
       "featuredSections": [],
       "hasImage": true,
@@ -48,9 +70,9 @@
         "social"
       ],
       "categoryOrders": {
-        "important": 11,
-        "domestic": 135,
-        "social": 17
+        "important": 12,
+        "domestic": 150,
+        "social": 19
       },
       "featuredSections": [],
       "hasImage": true,
@@ -71,8 +93,8 @@
         "international"
       ],
       "categoryOrders": {
-        "important": 12,
-        "international": 90
+        "important": 13,
+        "international": 103
       },
       "featuredSections": [],
       "hasImage": false,
@@ -94,9 +116,9 @@
         "foreign"
       ],
       "categoryOrders": {
-        "important": 13,
-        "international": 91,
-        "foreign": 36
+        "important": 14,
+        "international": 104,
+        "foreign": 37
       },
       "featuredSections": [],
       "hasImage": false,
@@ -104,30 +126,6 @@
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
       "detailUrl": "/news/document?id=news%3Akcna%3A24edb91eb5d06be29291eb58"
-    },
-    {
-      "id": "news:kcna:88371f1a6aa8708bcab91c19",
-      "title": "조선민주주의인민공화국 당 및 정부대표단 로씨야련방을 방문하기 위하여 평양 출발",
-      "date": "2026-11-15",
-      "snippet": "(평양 11월 15일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/1e899cc8cbf2f35aed689389e48134a7",
-      "mediaType": "article",
-      "categories": [
-        "important",
-        "foreign",
-        "domestic"
-      ],
-      "categoryOrders": {
-        "important": 14,
-        "foreign": 37,
-        "domestic": 142
-      },
-      "featuredSections": [],
-      "hasImage": true,
-      "hasVideo": false,
-      "thumbnailUrl": "http://www.kcna.kp/photo/23d8225646ab33c5fab17c2d98e367c860dbd19848d9f72474ad2fbbb54f5808",
-      "cachedThumbnailUrl": "/data/news/assets/kcna/dc833b91190113583523c872806693c1892206716c75b5bb4ea815107cff0849.jpg",
-      "detailUrl": "/news/document?id=news%3Akcna%3A88371f1a6aa8708bcab91c19"
     }
   ]
 }

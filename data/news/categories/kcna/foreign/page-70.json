@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T00:00:00.000Z",
-  "version": "fd8a92708d1f21eb",
+  "generatedAt": "2026-11-30T00:00:00.000Z",
+  "version": "c60a49f5873b9fa2",
   "source": {
     "id": "kcna",
     "name": "조선중앙통신"
@@ -8,9 +8,31 @@
   "section": "foreign",
   "page": 70,
   "pageSize": 5,
-  "totalItems": 735,
-  "totalPages": 147,
+  "totalItems": 736,
+  "totalPages": 148,
   "articles": [
+    {
+      "id": "news:kcna:ec31e0e14c043cad760b94b6",
+      "title": "우리 나라 외무상 중화인민공화국 외교부장에게 축전",
+      "date": "2026-07-12",
+      "snippet": "(평양 7월 12일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/3c49d6d78a421481880fe543da9b944d",
+      "mediaType": "article",
+      "categories": [
+        "foreign",
+        "domestic"
+      ],
+      "categoryOrders": {
+        "foreign": 345,
+        "domestic": 1641
+      },
+      "featuredSections": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "thumbnailUrl": "",
+      "cachedThumbnailUrl": "",
+      "detailUrl": "/news/document?id=news%3Akcna%3Aec31e0e14c043cad760b94b6"
+    },
     {
       "id": "news:kcna:4974197e62121cd162a06476",
       "title": "우리 나라 외무상에게 중화인민공화국 외교부장이 축전",
@@ -23,8 +45,8 @@
         "foreign"
       ],
       "categoryOrders": {
-        "international": 1077,
-        "foreign": 345
+        "international": 1090,
+        "foreign": 346
       },
       "featuredSections": [],
       "hasImage": false,
@@ -45,8 +67,8 @@
         "foreign"
       ],
       "categoryOrders": {
-        "international": 1085,
-        "foreign": 346
+        "international": 1098,
+        "foreign": 347
       },
       "featuredSections": [],
       "hasImage": false,
@@ -69,10 +91,10 @@
         "domestic"
       ],
       "categoryOrders": {
-        "important": 230,
+        "important": 231,
         "document": 48,
-        "foreign": 347,
-        "domestic": 1636
+        "foreign": 348,
+        "domestic": 1651
       },
       "featuredSections": [],
       "hasImage": false,
@@ -94,9 +116,9 @@
         "domestic"
       ],
       "categoryOrders": {
-        "important": 231,
-        "foreign": 348,
-        "domestic": 1637
+        "important": 232,
+        "foreign": 349,
+        "domestic": 1652
       },
       "featuredSections": [],
       "hasImage": false,
@@ -104,30 +126,6 @@
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
       "detailUrl": "/news/document?id=news%3Akcna%3Aedcda6deb3cabb8725864bba"
-    },
-    {
-      "id": "news:kcna:d41f2c7ebc03a7d8bfff3a39",
-      "title": "경애하는 김정은동지께 중국공산당 중앙위원회 총서기,중화인민공화국 주석 습근평동지가 축전을 보내여왔다",
-      "date": "2026-07-11",
-      "snippet": "(평양 7월 11일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/2f0b119efee795bf633861fbf212fdda",
-      "mediaType": "article",
-      "categories": [
-        "important",
-        "international",
-        "foreign"
-      ],
-      "categoryOrders": {
-        "important": 232,
-        "international": 1086,
-        "foreign": 349
-      },
-      "featuredSections": [],
-      "hasImage": false,
-      "hasVideo": false,
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3Ad41f2c7ebc03a7d8bfff3a39"
     }
   ]
 }

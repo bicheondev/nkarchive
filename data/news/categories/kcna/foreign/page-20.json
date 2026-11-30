@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T00:00:00.000Z",
-  "version": "fd8a92708d1f21eb",
+  "generatedAt": "2026-11-30T00:00:00.000Z",
+  "version": "c60a49f5873b9fa2",
   "source": {
     "id": "kcna",
     "name": "조선중앙통신"
@@ -8,9 +8,31 @@
   "section": "foreign",
   "page": 20,
   "pageSize": 5,
-  "totalItems": 735,
-  "totalPages": 147,
+  "totalItems": 736,
+  "totalPages": 148,
   "articles": [
+    {
+      "id": "news:kcna:bffe12b925245c2d28265494",
+      "title": "로씨야련방 교육성대표단 귀국",
+      "date": "2026-10-21",
+      "snippet": "(평양 10월 21일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/d345875da707f51aa5fdf06fd3f3ba9a",
+      "mediaType": "article",
+      "categories": [
+        "foreign",
+        "domestic"
+      ],
+      "categoryOrders": {
+        "foreign": 95,
+        "domestic": 449
+      },
+      "featuredSections": [],
+      "hasImage": true,
+      "hasVideo": false,
+      "thumbnailUrl": "http://www.kcna.kp/photo/0e055e1f78d2513958769c999314b2dade7f2b4549744dc138b95c605dfc392d",
+      "cachedThumbnailUrl": "/data/news/assets/kcna/b1f99fc601b9fbf3837a1a5cf53970499fb72c16421044cf16f50911c376f0b0.jpg",
+      "detailUrl": "/news/document?id=news%3Akcna%3Abffe12b925245c2d28265494"
+    },
     {
       "id": "news:kcna:b978c1d3098f03c68dcd546a",
       "title": "조선인강제련행피해자,유가족협회 대변인 담화 발표",
@@ -25,10 +47,10 @@
         "domestic"
       ],
       "categoryOrders": {
-        "important": 56,
+        "important": 57,
         "document": 18,
-        "foreign": 95,
-        "domestic": 437
+        "foreign": 96,
+        "domestic": 452
       },
       "featuredSections": [],
       "hasImage": false,
@@ -49,8 +71,8 @@
         "foreign"
       ],
       "categoryOrders": {
-        "international": 277,
-        "foreign": 96
+        "international": 290,
+        "foreign": 97
       },
       "featuredSections": [],
       "hasImage": false,
@@ -72,9 +94,9 @@
         "domestic"
       ],
       "categoryOrders": {
-        "important": 57,
-        "foreign": 97,
-        "domestic": 440
+        "important": 58,
+        "foreign": 98,
+        "domestic": 455
       },
       "featuredSections": [],
       "hasImage": false,
@@ -96,9 +118,9 @@
         "foreign"
       ],
       "categoryOrders": {
-        "important": 58,
-        "international": 284,
-        "foreign": 98
+        "important": 59,
+        "international": 297,
+        "foreign": 99
       },
       "featuredSections": [],
       "hasImage": false,
@@ -106,28 +128,6 @@
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
       "detailUrl": "/news/document?id=news%3Akcna%3A64c1c7bae67c2a921d81a78a"
-    },
-    {
-      "id": "news:kcna:22a7171f83d9fbce554cce2e",
-      "title": "조선민주주의인민공화국 교육상과 로씨야련방 교육상사이의 회담 진행",
-      "date": "2026-10-20",
-      "snippet": "(평양 10월 20일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/76f822c8918d5a0142d3a8564082bf4f",
-      "mediaType": "article",
-      "categories": [
-        "foreign",
-        "domestic"
-      ],
-      "categoryOrders": {
-        "foreign": 99,
-        "domestic": 446
-      },
-      "featuredSections": [],
-      "hasImage": true,
-      "hasVideo": false,
-      "thumbnailUrl": "http://www.kcna.kp/photo/0e055e1f78d2513958769c999314b2da60d69a44f7312bb174e2a4926b1c6ede",
-      "cachedThumbnailUrl": "/data/news/assets/kcna/7db38745387877d5192cd6ccfd099c60eff5e3e8018a3b4532c71b75590208f7.jpg",
-      "detailUrl": "/news/document?id=news%3Akcna%3A22a7171f83d9fbce554cce2e"
     }
   ]
 }
