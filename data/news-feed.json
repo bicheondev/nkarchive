@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T00:00:00.000Z",
-  "version": "c60a49f5873b9fa2",
+  "generatedAt": "2026-12-01T00:00:00.000Z",
+  "version": "0ac8c1c5be59320a",
   "sources": {
     "kcna": {
       "id": "kcna",
@@ -1216,12 +1216,12 @@
     "rodong-sinmun": {
       "id": "rodong-sinmun",
       "name": "로동신문",
-      "totalItems": 890,
+      "totalItems": 909,
       "categoryCounts": {
-        "leadership": 186,
-        "important": 30,
+        "leadership": 187,
+        "important": 45,
         "photo": 57,
-        "anecdote": 327,
+        "anecdote": 330,
         "video": 8,
         "memory": 50,
         "domestic": 227,
@@ -1229,11 +1229,11 @@
       },
       "articles": [
         {
-          "id": "news:rodong-sinmun:09d7276d4ac7dfa97eab88b4",
-          "title": "조선로동당 총비서, 조선민주주의인민공화국 국무위원장 김정은동지께서\n중화인민공화국을 방문하시게 된다",
-          "date": "2026-11-30",
-          "snippet": "조선로동당 총비서, 조선민주주의인민공화국 국무위원장 김정은동지께서",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMS0zMC0wMTZAMkAxQEAwQDFA==",
+          "id": "news:rodong-sinmun:406920cd14e42f4e3179683e",
+          "title": "우리 당의 제일사명",
+          "date": "2026-12-01",
+          "snippet": "우리 당의 제일사명",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wMS0wMTRAMkAxQEAwQDFA==",
           "mediaType": "article",
           "categories": [
             "important"
@@ -1248,14 +1248,36 @@
           "hasVideo": false,
           "thumbnailUrl": "",
           "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A09d7276d4ac7dfa97eab88b4"
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A406920cd14e42f4e3179683e"
         },
         {
-          "id": "news:rodong-sinmun:97e9dba3cf0f629079be9809",
-          "title": "경애하는 김정은동지께서\n항공절에 즈음하여 조선인민군 근위 제1공군사단 비행기지를 방문하시였다",
-          "date": "2026-11-30",
-          "snippet": "경애하는 김정은동지께서",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMS0zMC0wMTRAMUAxQEAwQDFA==",
+          "id": "news:rodong-sinmun:bef2473398301dfad0488b8e",
+          "title": "천만의 가슴을 격동시키는 위민헌신의 려정\n경애하는 총비서동지께서 이어가신 지난 11월의 거룩한 혁명령도자욱을 되새기며",
+          "date": "2026-12-01",
+          "snippet": "천만의 가슴을 격동시키는 위민헌신의 려정",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wMS0wMTdAM0AxQEAwQDFA==",
+          "mediaType": "article",
+          "categories": [
+            "anecdote"
+          ],
+          "categoryOrders": {
+            "anecdote": 0
+          },
+          "featuredSections": [
+            "anecdote"
+          ],
+          "hasImage": false,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Abef2473398301dfad0488b8e"
+        },
+        {
+          "id": "news:rodong-sinmun:d364a6584c90bdbb185b3996",
+          "title": "조선로동당 총비서, 조선민주주의인민공화국 국무위원장 김정은동지께서\n중화인민공화국을 방문하시기 위해 출발",
+          "date": "2026-12-01",
+          "snippet": "조선로동당 총비서, 조선민주주의인민공화국 국무위원장 김정은동지께서",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wMS0wMTNAMUAxQEAwQDFA==",
           "mediaType": "article",
           "categories": [
             "leadership"
@@ -1268,9 +1290,163 @@
           ],
           "hasImage": true,
           "hasVideo": false,
-          "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMS8zMC8xLzIwMjYtMTEtMzAtMDE0LzIwMjYtMTEtMzAtMDQwLmpwZw==",
+          "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8wMS8xLzIwMjYtMTItMDEtMDEzLzIwMjYtMTItMDEtMDAyLmpwZw==",
           "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A97e9dba3cf0f629079be9809"
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Ad364a6584c90bdbb185b3996"
+        },
+        {
+          "id": "news:rodong-sinmun:9055a5de45abeca25a044fc7",
+          "title": "자력갱생의 강자들을 키우시는 길에서\n거듭 안겨주신 값높은 평가",
+          "date": "2026-12-01",
+          "snippet": "자력갱생의 강자들을 키우시는 길에서",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wMS0wMTlAM0AxQEAwQDJA==",
+          "mediaType": "article",
+          "categories": [
+            "anecdote"
+          ],
+          "categoryOrders": {
+            "anecdote": 1
+          },
+          "featuredSections": [
+            "anecdote"
+          ],
+          "hasImage": false,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A9055a5de45abeca25a044fc7"
+        },
+        {
+          "id": "news:rodong-sinmun:be7f39cd52164871d2c79225",
+          "title": "당의 크나큰 믿음에 완벽한 실천으로 보답할 기세 충천하다\n경애하는 총비서동지의 현지말씀을 높이 받들고 함남의 일군들과\n근로자들이 지역발전에 이바지할 대상건설성과 계속 확대",
+          "date": "2026-12-01",
+          "snippet": "당의 크나큰 믿음에 완벽한 실천으로 보답할 기세 충천하다",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wMS0wMTVAMkAxQEAwQDJA==",
+          "mediaType": "article",
+          "categories": [
+            "important"
+          ],
+          "categoryOrders": {
+            "important": 1
+          },
+          "featuredSections": [
+            "important"
+          ],
+          "hasImage": false,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Abe7f39cd52164871d2c79225"
+        },
+        {
+          "id": "news:rodong-sinmun:7c6d88873cffe7f8c70eca4a",
+          "title": "추우면 추울세라, 더우면 더울세라",
+          "date": "2026-12-01",
+          "snippet": "추우면 추울세라, 더우면 더울세라",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wMS0wMjFAM0AxQEAwQDNA==",
+          "mediaType": "article",
+          "categories": [
+            "anecdote"
+          ],
+          "categoryOrders": {
+            "anecdote": 2
+          },
+          "featuredSections": [
+            "anecdote"
+          ],
+          "hasImage": false,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A7c6d88873cffe7f8c70eca4a"
+        },
+        {
+          "id": "news:rodong-sinmun:d79086b1fda9af4c1143fd7d",
+          "title": "당결정관철의 전구들에서 현지보도조가 보내온 소식\n석탄전선에 보내줄 압축기생산에서 혁신\n룡성기계련합기업소에서",
+          "date": "2026-12-01",
+          "snippet": "당결정관철의 전구들에서 현지보도조가 보내온 소식",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wMS0wMTZAMkAxQEAwQDNA==",
+          "mediaType": "article",
+          "categories": [
+            "important"
+          ],
+          "categoryOrders": {
+            "important": 2
+          },
+          "featuredSections": [
+            "important"
+          ],
+          "hasImage": false,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Ad79086b1fda9af4c1143fd7d"
+        },
+        {
+          "id": "news:rodong-sinmun:ab1f0b2b2a789230c98b07e6",
+          "title": "천만의 가슴을 격동시키는 위민헌신의 려정\n경애하는 총비서동지께서 이어가신 지난 11월의 거룩한 혁명령도자욱을 되새기며",
+          "date": "2026-12-01",
+          "snippet": "천만의 가슴을 격동시키는 위민헌신의 려정",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wMS0wMTdAMkAxQEAwQDRA==",
+          "mediaType": "article",
+          "categories": [
+            "important"
+          ],
+          "categoryOrders": {
+            "important": 3
+          },
+          "featuredSections": [
+            "important"
+          ],
+          "hasImage": false,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Aab1f0b2b2a789230c98b07e6"
+        },
+        {
+          "id": "news:rodong-sinmun:1a40f141373a0b291181af81",
+          "title": "박태성 내각총리 여러 부문 사업 현지료해",
+          "date": "2026-12-01",
+          "snippet": "박태성 내각총리 여러 부문 사업 현지료해",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wMS0wMThAMkAxQEAwQDVA==",
+          "mediaType": "article",
+          "categories": [
+            "important"
+          ],
+          "categoryOrders": {
+            "important": 4
+          },
+          "featuredSections": [
+            "important"
+          ],
+          "hasImage": true,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/26b1697a968834f0b5c52bfb28e010bcbe7926581b4d6984fb74140fe06edfd5.jpg",
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A1a40f141373a0b291181af81"
+        },
+        {
+          "id": "news:rodong-sinmun:f04be434733e12cf6230a194",
+          "title": "자력갱생의 강자들을 키우시는 길에서\n거듭 안겨주신 값높은 평가",
+          "date": "2026-12-01",
+          "snippet": "자력갱생의 강자들을 키우시는 길에서",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wMS0wMTlAMkAxQEAwQDZA==",
+          "mediaType": "article",
+          "categories": [
+            "important"
+          ],
+          "categoryOrders": {
+            "important": 5
+          },
+          "featuredSections": [
+            "important"
+          ],
+          "hasImage": false,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Af04be434733e12cf6230a194"
         },
         {
           "id": "news:rodong-sinmun:c582415f09b2af8a73eb69e3",
@@ -1295,11 +1471,11 @@
           "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Ac582415f09b2af8a73eb69e3"
         },
         {
-          "id": "news:rodong-sinmun:8f8f7746910920386fd21705",
-          "title": "경애하는 김정은동지께서\n조선민주주의인민공화국 미싸일총국산하 무기체계학원을 현지지도하시였다",
+          "id": "news:rodong-sinmun:2e5e564fb737b75432300fa1",
+          "title": "경애하는 김정은동지께서\n항공절에 즈음하여 조선인민군 근위 제1공군사단 비행기지를 방문하시였다",
           "date": "2026-11-30",
           "snippet": "경애하는 김정은동지께서",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMS0zMC0wMTVAMUAxQEAwQDJA==",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMS0zMC0wMTRAMUAxQEAwQDJA==",
           "mediaType": "article",
           "categories": [
             "leadership"
@@ -1312,141 +1488,31 @@
           ],
           "hasImage": true,
           "hasVideo": false,
+          "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMS8zMC8xLzIwMjYtMTEtMzAtMDE0LzIwMjYtMTEtMzAtMDQwLmpwZw==",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A2e5e564fb737b75432300fa1"
+        },
+        {
+          "id": "news:rodong-sinmun:7c10da91d166e6559dcdf84e",
+          "title": "경애하는 김정은동지께서\n조선민주주의인민공화국 미싸일총국산하 무기체계학원을 현지지도하시였다",
+          "date": "2026-11-30",
+          "snippet": "경애하는 김정은동지께서",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMS0zMC0wMTVAMUAxQEAwQDNA==",
+          "mediaType": "article",
+          "categories": [
+            "leadership"
+          ],
+          "categoryOrders": {
+            "leadership": 2
+          },
+          "featuredSections": [
+            "leadership"
+          ],
+          "hasImage": true,
+          "hasVideo": false,
           "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMS8zMC8xLzIwMjYtMTEtMzAtMDE1LzIwMjYtMTEtMzAtMDcwLmpwZw==",
           "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A8f8f7746910920386fd21705"
-        },
-        {
-          "id": "news:rodong-sinmun:fb9ec3cf49d8126e5c80b261",
-          "title": "조선민주주의인민공화국 최고인민회의 상임위원회 결정\n제52호 2026년 11월 29일\n조선민주주의인민공화국 최고인민회의를 소집함에 대하여",
-          "date": "2026-11-30",
-          "snippet": "조선민주주의인민공화국 최고인민회의 상임위원회 결정",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMS0zMC0wMTdAMkAxQEAwQDJA==",
-          "mediaType": "article",
-          "categories": [
-            "important"
-          ],
-          "categoryOrders": {
-            "important": 1
-          },
-          "featuredSections": [
-            "important"
-          ],
-          "hasImage": false,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Afb9ec3cf49d8126e5c80b261"
-        },
-        {
-          "id": "news:rodong-sinmun:794a849275af20d10b265e6f",
-          "title": "조선민주주의인민공화국 최고인민회의소집에 대한 공시",
-          "date": "2026-11-30",
-          "snippet": "조선민주주의인민공화국 최고인민회의소집에 대한 공시",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMS0zMC0wMThAMkAxQEAwQDNA==",
-          "mediaType": "article",
-          "categories": [
-            "important"
-          ],
-          "categoryOrders": {
-            "important": 2
-          },
-          "featuredSections": [
-            "important"
-          ],
-          "hasImage": false,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A794a849275af20d10b265e6f"
-        },
-        {
-          "id": "news:rodong-sinmun:a8f4cba3c21607ccf5a90635",
-          "title": "조선로동당 제7차 세포비서대회 참가자들의 맹세문채택모임 진행",
-          "date": "2026-11-30",
-          "snippet": "조선로동당 제7차 세포비서대회 참가자들의 맹세문채택모임 진행",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMS0zMC0wMTlAMkAxQEAwQDRA==",
-          "mediaType": "article",
-          "categories": [
-            "important"
-          ],
-          "categoryOrders": {
-            "important": 3
-          },
-          "featuredSections": [
-            "important"
-          ],
-          "hasImage": true,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/2c5b51172987e9a803e02402a6d9209e5b7ad63aa392a45758903042bbc4056e.jpg",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Aa8f4cba3c21607ccf5a90635"
-        },
-        {
-          "id": "news:rodong-sinmun:78974b0eb7d65fd54fb15546",
-          "title": "조선로동당 제7차 세포비서대회 참가자들을 위한 강습 진행",
-          "date": "2026-11-30",
-          "snippet": "조선로동당 제7차 세포비서대회 참가자들을 위한 강습 진행",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMS0zMC0wMjBAMkAxQEAwQDVA==",
-          "mediaType": "article",
-          "categories": [
-            "important"
-          ],
-          "categoryOrders": {
-            "important": 4
-          },
-          "featuredSections": [
-            "important"
-          ],
-          "hasImage": true,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/64e16aa475b337875b8b8ece02f961c6d5b6d515f70eba24a74c9f1d3d966b36.jpg",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A78974b0eb7d65fd54fb15546"
-        },
-        {
-          "id": "news:rodong-sinmun:b08d966e4f4d451a7289d665",
-          "title": "조선민주주의인민공화국 최고인민회의 상임위원회 정령\n제206호 2026년 11월 12일\n사회주의법무생활을 강화하는데서 모범적인 단위들에\n모범준법단위칭호를 수여함에 대하여",
-          "date": "2026-11-30",
-          "snippet": "조선민주주의인민공화국 최고인민회의 상임위원회 정령",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMS0zMC0wMjFAMkAxQEAwQDZA==",
-          "mediaType": "article",
-          "categories": [
-            "important"
-          ],
-          "categoryOrders": {
-            "important": 5
-          },
-          "featuredSections": [
-            "important"
-          ],
-          "hasImage": false,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Ab08d966e4f4d451a7289d665"
-        },
-        {
-          "id": "news:rodong-sinmun:503e19e192c46c90d20957a1",
-          "title": "인민을 매혹시키는 위인의 세계\n전쟁로병가족휴양에 깃든 사연",
-          "date": "2026-11-29",
-          "snippet": "인민을 매혹시키는 위인의 세계",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMS0yOS0wMThAM0AxQEAwQDFA==",
-          "mediaType": "article",
-          "categories": [
-            "anecdote"
-          ],
-          "categoryOrders": {
-            "anecdote": 0
-          },
-          "featuredSections": [
-            "anecdote"
-          ],
-          "hasImage": false,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A503e19e192c46c90d20957a1"
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A7c10da91d166e6559dcdf84e"
         },
         {
           "id": "news:rodong-sinmun:768a38096915ecf9e37f665d",
@@ -1471,17 +1537,17 @@
           "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A768a38096915ecf9e37f665d"
         },
         {
-          "id": "news:rodong-sinmun:55a02c80125d7a38824bda2d",
-          "title": "나라의 교육발전을 위한 길에서\n아홉번이나 지도해주신 설계안",
+          "id": "news:rodong-sinmun:60f0d87d37d65feb874ed073",
+          "title": "인민을 매혹시키는 위인의 세계\n전쟁로병가족휴양에 깃든 사연",
           "date": "2026-11-29",
-          "snippet": "나라의 교육발전을 위한 길에서",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMS0yOS0wMTlAM0AxQEAwQDJA==",
+          "snippet": "인민을 매혹시키는 위인의 세계",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMS0yOS0wMThAM0AxQEAwQDRA==",
           "mediaType": "article",
           "categories": [
             "anecdote"
           ],
           "categoryOrders": {
-            "anecdote": 1
+            "anecdote": 3
           },
           "featuredSections": [
             "anecdote"
@@ -1490,7 +1556,29 @@
           "hasVideo": false,
           "thumbnailUrl": "",
           "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A55a02c80125d7a38824bda2d"
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A60f0d87d37d65feb874ed073"
+        },
+        {
+          "id": "news:rodong-sinmun:981522f77d8418adde2eb2dd",
+          "title": "나라의 교육발전을 위한 길에서\n아홉번이나 지도해주신 설계안",
+          "date": "2026-11-29",
+          "snippet": "나라의 교육발전을 위한 길에서",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMS0yOS0wMTlAM0AxQEAwQDVA==",
+          "mediaType": "article",
+          "categories": [
+            "anecdote"
+          ],
+          "categoryOrders": {
+            "anecdote": 4
+          },
+          "featuredSections": [
+            "anecdote"
+          ],
+          "hasImage": false,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A981522f77d8418adde2eb2dd"
         },
         {
           "id": "news:rodong-sinmun:21189a35610893cfc52001a8",
@@ -1537,33 +1625,11 @@
           "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Add4dd8b470c7724787074532"
         },
         {
-          "id": "news:rodong-sinmun:04f527a6495252f42e601ad0",
+          "id": "news:rodong-sinmun:5f8022269922bc797ceabb28",
           "title": "경애하는 김정은동지께서\n조선로동당 제7차 세포비서대회 참가자들을 만나시고 기념사진을 찍으시였다",
           "date": "2026-11-27",
           "snippet": "경애하는 김정은동지께서",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMS0yNy0wNDlAMUAxQEAwQDNA==",
-          "mediaType": "article",
-          "categories": [
-            "leadership"
-          ],
-          "categoryOrders": {
-            "leadership": 2
-          },
-          "featuredSections": [
-            "leadership"
-          ],
-          "hasImage": true,
-          "hasVideo": false,
-          "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMS8yNy8xLzIwMjYtMTEtMjctMDQ5LzIwMjYtMTEtMjctMDEzLmpwZw==",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A04f527a6495252f42e601ad0"
-        },
-        {
-          "id": "news:rodong-sinmun:88d5c5570e9b927aad022698",
-          "title": "경애하는 김정은동지께서\n우리 나라를 방문한 로씨야예술인들의 공연을 관람하시였다",
-          "date": "2026-11-27",
-          "snippet": "경애하는 김정은동지께서",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMS0yNy0wNTBAMUAxQEAwQDRA==",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMS0yNy0wNDlAMUAxQEAwQDRA==",
           "mediaType": "article",
           "categories": [
             "leadership"
@@ -1576,16 +1642,16 @@
           ],
           "hasImage": true,
           "hasVideo": false,
-          "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMS8yNy8xLzIwMjYtMTEtMjctMDUwLzIwMjYtMTEtMjctMDE0LmpwZw==",
+          "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMS8yNy8xLzIwMjYtMTEtMjctMDQ5LzIwMjYtMTEtMjctMDEzLmpwZw==",
           "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A88d5c5570e9b927aad022698"
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A5f8022269922bc797ceabb28"
         },
         {
-          "id": "news:rodong-sinmun:765df2e69f956704bd88251a",
-          "title": "경애하는 김정은동지께서\n핵물질생산 및 핵무기연구부문 사업을 현지에서 지도하시였다",
-          "date": "2026-11-26",
+          "id": "news:rodong-sinmun:f18d687c277be4819165e1f8",
+          "title": "경애하는 김정은동지께서\n우리 나라를 방문한 로씨야예술인들의 공연을 관람하시였다",
+          "date": "2026-11-27",
           "snippet": "경애하는 김정은동지께서",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMS0yNi0wMTNAMUAxQEAwQDVA==",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMS0yNy0wNTBAMUAxQEAwQDVA==",
           "mediaType": "article",
           "categories": [
             "leadership"
@@ -1598,16 +1664,16 @@
           ],
           "hasImage": true,
           "hasVideo": false,
-          "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMS8yNi8xLzIwMjYtMTEtMjYtMDEzLzIwMjYtMTEtMjYtMDEwLmpwZw==",
+          "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMS8yNy8xLzIwMjYtMTEtMjctMDUwLzIwMjYtMTEtMjctMDE0LmpwZw==",
           "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A765df2e69f956704bd88251a"
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Af18d687c277be4819165e1f8"
         },
         {
-          "id": "news:rodong-sinmun:d16b98f90499c30e672740cf",
-          "title": "경애하는 김정은동지께서\n조선로동당 제7차 세포비서대회 참가자들에게 강령적인 서한을 보내시였다",
+          "id": "news:rodong-sinmun:90f4ff8b09cde647c2f4d209",
+          "title": "경애하는 김정은동지께서\n핵물질생산 및 핵무기연구부문 사업을 현지에서 지도하시였다",
           "date": "2026-11-26",
           "snippet": "경애하는 김정은동지께서",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMS0yNi0wMTRAMUAxQEAwQDZA==",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMS0yNi0wMTNAMUAxQEAwQDZA==",
           "mediaType": "article",
           "categories": [
             "leadership"
@@ -1618,33 +1684,11 @@
           "featuredSections": [
             "leadership"
           ],
-          "hasImage": false,
+          "hasImage": true,
           "hasVideo": false,
-          "thumbnailUrl": "",
+          "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMS8yNi8xLzIwMjYtMTEtMjYtMDEzLzIwMjYtMTEtMjYtMDEwLmpwZw==",
           "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Ad16b98f90499c30e672740cf"
-        },
-        {
-          "id": "news:rodong-sinmun:03453d69547a2ad499f9d71d",
-          "title": "지극한 사랑, 사려깊은 손길\n세심히 관심하신 문제",
-          "date": "2026-11-25",
-          "snippet": "지극한 사랑, 사려깊은 손길",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMS0yNS0wMTlAM0AxQEAwQDNA==",
-          "mediaType": "article",
-          "categories": [
-            "anecdote"
-          ],
-          "categoryOrders": {
-            "anecdote": 2
-          },
-          "featuredSections": [
-            "anecdote"
-          ],
-          "hasImage": false,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A03453d69547a2ad499f9d71d"
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A90f4ff8b09cde647c2f4d209"
         },
         {
           "id": "news:rodong-sinmun:51ef78807bee5b965484e812",
@@ -1689,50 +1733,6 @@
           "thumbnailUrl": "",
           "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/974de03944d89bdc63dc657577a840cd681123c0e340ff72b7981060b2c9e641.jpg",
           "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A8c288579c961f169f284b00f"
-        },
-        {
-          "id": "news:rodong-sinmun:b36333e116ef22a1b050fde7",
-          "title": "당세포강화의 려정우에 빛나는 거룩한 자욱",
-          "date": "2026-11-24",
-          "snippet": "당세포강화의 려정우에 빛나는 거룩한 자욱",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMS0yNC0wMTdAM0AxQEAwQDRA==",
-          "mediaType": "article",
-          "categories": [
-            "anecdote"
-          ],
-          "categoryOrders": {
-            "anecdote": 3
-          },
-          "featuredSections": [
-            "anecdote"
-          ],
-          "hasImage": false,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Ab36333e116ef22a1b050fde7"
-        },
-        {
-          "id": "news:rodong-sinmun:085f1c0eddf14c71d0af6101",
-          "title": "인민의 행복을 꽃피우시려\n작고도 큰 공장",
-          "date": "2026-11-24",
-          "snippet": "인민의 행복을 꽃피우시려",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMS0yNC0wMjBAM0AxQEAwQDVA==",
-          "mediaType": "article",
-          "categories": [
-            "anecdote"
-          ],
-          "categoryOrders": {
-            "anecdote": 4
-          },
-          "featuredSections": [
-            "anecdote"
-          ],
-          "hasImage": false,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A085f1c0eddf14c71d0af6101"
         },
         {
           "id": "news:rodong-sinmun:30fff625589f9a6437be115e",
