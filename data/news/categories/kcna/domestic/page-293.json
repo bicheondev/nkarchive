@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T00:00:00.000Z",
-  "version": "0ac8c1c5be59320a",
+  "generatedAt": "2026-12-02T00:00:00.000Z",
+  "version": "4d754e214b2c2009",
   "source": {
     "id": "kcna",
     "name": "조선중앙통신"
@@ -8,35 +8,37 @@
   "section": "domestic",
   "page": 293,
   "pageSize": 5,
-  "totalItems": 4086,
-  "totalPages": 818,
+  "totalItems": 4085,
+  "totalPages": 817,
   "articles": [
     {
-      "id": "news:kcna:5c746b86b22ca42328e98700",
-      "title": "각지 농촌들에서 풀베기에 력량을 집중",
-      "date": "2026-07-26",
-      "snippet": "(평양 7월 26일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/cd478455365d21ee34c94b5923c8bd70",
+      "id": "news:kcna:5845e8da5dd862465a6fe062",
+      "title": "각지에 있는 렬사들의 동상과 렬사릉,인민군렬사추모탑,렬사묘들에 꽃송이 진정",
+      "date": "2026-07-28",
+      "snippet": "(평양 7월 28일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/652697693490f9e300dfe6cfb7e73557",
       "mediaType": "article",
       "categories": [
-        "domestic"
+        "domestic",
+        "social"
       ],
       "categoryOrders": {
-        "domestic": 1460
+        "domestic": 1460,
+        "social": 204
       },
       "featuredSections": [],
-      "hasImage": false,
+      "hasImage": true,
       "hasVideo": false,
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3A5c746b86b22ca42328e98700"
+      "thumbnailUrl": "http://www.kcna.kp/photo/4e76407b0d88fc42c3d608de29caa77d4920df2bff0aa8526d120843ae76940b",
+      "cachedThumbnailUrl": "/data/news/assets/kcna/2556e3a83c4b612f549866191b0dec73ba2bd842bdcf5faec2c5c43938066315.jpg",
+      "detailUrl": "/news/document?id=news%3Akcna%3A5845e8da5dd862465a6fe062"
     },
     {
-      "id": "news:kcna:b080123cf4da60c56c3cb67b",
-      "title": "유평,창골,고산진,향하혁명사적지를 각지의 일군들과 근로자들,인민군장병들,청소년학생들 련일 참관",
-      "date": "2026-07-26",
-      "snippet": "(평양 7월 26일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/fb366d674961c4e7a8e951db320d2003",
+      "id": "news:kcna:95dcaa1d293d9ce054593d80",
+      "title": "2026년 7월 28일 신문개관",
+      "date": "2026-07-28",
+      "snippet": "(평양 7월 28일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/1049c155c3e970bed7d5d0aa87cefc81",
       "mediaType": "article",
       "categories": [
         "domestic"
@@ -49,73 +51,67 @@
       "hasVideo": false,
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3Ab080123cf4da60c56c3cb67b"
+      "detailUrl": "/news/document?id=news%3Akcna%3A95dcaa1d293d9ce054593d80"
     },
     {
-      "id": "news:kcna:aa9f32487a89fcba579d535c",
-      "title": "경애하는 김정은동지께서 전승절에 즈음하여 전국의 전쟁로병들에게 선물을 보내시였다",
-      "date": "2026-07-26",
-      "snippet": "(평양 7월 26일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/23b2d6725d6a3e8e2e689626ea4caf25",
+      "id": "news:kcna:a36f3a30b7ad4aead3bab82b",
+      "title": "전승 73돐경축 조국해방전쟁시기 상징종대들의 기념행진의식에서 한 조선민주주의인민공화국 국방상 노광철동지의 연설",
+      "date": "2026-07-28",
+      "snippet": "(평양 7월 28일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/3f5231095ff1a46197a91724eac0239c",
       "mediaType": "article",
       "categories": [
-        "important",
         "domestic"
       ],
       "categoryOrders": {
-        "important": 204,
         "domestic": 1462
+      },
+      "featuredSections": [],
+      "hasImage": true,
+      "hasVideo": false,
+      "thumbnailUrl": "http://www.kcna.kp/photo/4e76407b0d88fc42c3d608de29caa77d80134e95c4c2d453a58a88b8a9ec026a",
+      "cachedThumbnailUrl": "/data/news/assets/kcna/9b5ec65190d6d6b24988568ee71e2db9bcc6215099bbdf732ab2372c32a57d03.jpg",
+      "detailUrl": "/news/document?id=news%3Akcna%3Aa36f3a30b7ad4aead3bab82b"
+    },
+    {
+      "id": "news:kcna:654559ea4e79fb6d7a10d140",
+      "title": "위대한 수령 김일성동지와 위대한 령도자 김정일동지의 동상에 일군들과 근로자들,인민군장병들,청소년학생들 꽃바구니 진정",
+      "date": "2026-07-28",
+      "snippet": "(평양 7월 28일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/78cc0966c13ff6cc0e3209a9c1d12a55",
+      "mediaType": "article",
+      "categories": [
+        "domestic"
+      ],
+      "categoryOrders": {
+        "domestic": 1463
+      },
+      "featuredSections": [],
+      "hasImage": true,
+      "hasVideo": false,
+      "thumbnailUrl": "http://www.kcna.kp/photo/4e76407b0d88fc42c3d608de29caa77dad04127b1ca5ffba8fc9fccb72d6e1fb",
+      "cachedThumbnailUrl": "/data/news/assets/kcna/4f475c8599641aa6a88adae3435e470fa65e4ba09d42bf14d5fc96f6a1fd2ef9.jpg",
+      "detailUrl": "/news/document?id=news%3Akcna%3A654559ea4e79fb6d7a10d140"
+    },
+    {
+      "id": "news:kcna:6568dadb0d728e254faf0059",
+      "title": "우리 나라의 자연치료관광자원",
+      "date": "2026-07-28",
+      "snippet": "(평양 7월 28일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/00930f138a39d9f82a32e5905e7ce2c1",
+      "mediaType": "article",
+      "categories": [
+        "domestic"
+      ],
+      "categoryOrders": {
+        "domestic": 1464
       },
       "featuredSections": [],
       "hasImage": false,
       "hasVideo": false,
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3Aaa9f32487a89fcba579d535c"
-    },
-    {
-      "id": "news:kcna:e2227f4793d1470684b5e4d0",
-      "title": "조국해방전쟁승리 73돐 경축행사에 초대된 전쟁로병들과 전시공로자들 평양 도착",
-      "date": "2026-07-26",
-      "snippet": "(평양 7월 26일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/7f4668696b42d7719f6e99a7f3216087",
-      "mediaType": "article",
-      "categories": [
-        "important",
-        "domestic"
-      ],
-      "categoryOrders": {
-        "important": 205,
-        "domestic": 1463
-      },
-      "featuredSections": [],
-      "hasImage": true,
-      "hasVideo": false,
-      "thumbnailUrl": "http://www.kcna.kp/photo/4e76407b0d88fc42c3d608de29caa77d04331c189617714322eae48b979704d4",
-      "cachedThumbnailUrl": "/data/news/assets/kcna/3d28a8197edd0ec7016ddcd41390f1cefe48a87f8406013ed0e7c3d2e4648c1e.jpg",
-      "detailUrl": "/news/document?id=news%3Akcna%3Ae2227f4793d1470684b5e4d0"
-    },
-    {
-      "id": "news:kcna:6ba699007cff596bc673bc5d",
-      "title": "위대한 수령 김일성동지와 위대한 령도자 김정일동지의 동상에 외국의 인사,재중동포들이 꽃바구니를 보내여왔다",
-      "date": "2026-07-26",
-      "snippet": "(평양 7월 26일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/03127a2760955c50b881cd127e5b807a",
-      "mediaType": "article",
-      "categories": [
-        "foreign",
-        "domestic"
-      ],
-      "categoryOrders": {
-        "foreign": 304,
-        "domestic": 1464
-      },
-      "featuredSections": [],
-      "hasImage": true,
-      "hasVideo": false,
-      "thumbnailUrl": "http://www.kcna.kp/photo/4e76407b0d88fc42c3d608de29caa77d8c5a8b6084a7f142f65d4fcb0402456d",
-      "cachedThumbnailUrl": "/data/news/assets/kcna/4c7c7683da3f751afd46f5bc014c0eeda559ba3dc5f439f00401c1e2408da73a.jpg",
-      "detailUrl": "/news/document?id=news%3Akcna%3A6ba699007cff596bc673bc5d"
+      "detailUrl": "/news/document?id=news%3Akcna%3A6568dadb0d728e254faf0059"
     }
   ]
 }
