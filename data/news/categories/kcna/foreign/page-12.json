@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T00:00:00.000Z",
-  "version": "4d754e214b2c2009",
+  "generatedAt": "2026-12-04T00:00:00.000Z",
+  "version": "6f21e2b832e6612f",
   "source": {
     "id": "kcna",
     "name": "조선중앙통신"
@@ -8,9 +8,59 @@
   "section": "foreign",
   "page": 12,
   "pageSize": 5,
-  "totalItems": 736,
-  "totalPages": 148,
+  "totalItems": 735,
+  "totalPages": 147,
   "articles": [
+    {
+      "id": "news:kcna:52df915f2ec9889f870d13c5",
+      "title": "조선로동당대표단 단장이 중국공산당 중앙외사사업위원회 판공실 주임을 만났다",
+      "date": "2026-11-06",
+      "snippet": "(평양 11월 6일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/cb5446ea0c9eda3e9dd68b2c36dd5e14",
+      "mediaType": "article",
+      "categories": [
+        "important",
+        "international",
+        "foreign"
+      ],
+      "categoryOrders": {
+        "important": 31,
+        "international": 188,
+        "foreign": 55
+      },
+      "featuredSections": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "thumbnailUrl": "",
+      "cachedThumbnailUrl": "",
+      "detailUrl": "/news/document?id=news%3Akcna%3A52df915f2ec9889f870d13c5"
+    },
+    {
+      "id": "news:kcna:6124b4d1e0fc36e00dc50de3",
+      "title": "조선민주주의인민공화국 외무성 대변인대답",
+      "date": "2026-11-06",
+      "snippet": "(평양 11월 6일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/d0e6716adf3415873338abee35b4e0f7",
+      "mediaType": "article",
+      "categories": [
+        "important",
+        "document",
+        "foreign",
+        "domestic"
+      ],
+      "categoryOrders": {
+        "important": 32,
+        "document": 6,
+        "foreign": 56,
+        "domestic": 299
+      },
+      "featuredSections": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "thumbnailUrl": "",
+      "cachedThumbnailUrl": "",
+      "detailUrl": "/news/document?id=news%3Akcna%3A6124b4d1e0fc36e00dc50de3"
+    },
     {
       "id": "news:kcna:185c255a2d11d173f8a41007",
       "title": "유엔주재 조선민주주의인민공화국 상임대표부 공보문 발표",
@@ -27,8 +77,8 @@
       "categoryOrders": {
         "important": 34,
         "document": 7,
-        "foreign": 55,
-        "domestic": 290
+        "foreign": 57,
+        "domestic": 308
       },
       "featuredSections": [],
       "hasImage": false,
@@ -49,8 +99,8 @@
         "domestic"
       ],
       "categoryOrders": {
-        "foreign": 56,
-        "domestic": 294
+        "foreign": 58,
+        "domestic": 312
       },
       "featuredSections": [],
       "hasImage": true,
@@ -73,8 +123,8 @@
       ],
       "categoryOrders": {
         "important": 37,
-        "foreign": 57,
-        "domestic": 304
+        "foreign": 59,
+        "domestic": 322
       },
       "featuredSections": [],
       "hasImage": false,
@@ -82,54 +132,6 @@
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
       "detailUrl": "/news/document?id=news%3Akcna%3A95d2bae9a9471a78eff3e0a2"
-    },
-    {
-      "id": "news:kcna:0a2593bdddd442eeab1c12c9",
-      "title": "김여정 조선로동당 중앙위원회 부장 담화 발표",
-      "date": "2026-11-04",
-      "snippet": "(평양 11월 4일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/547d4372853b197db4d1c73810d70768",
-      "mediaType": "article",
-      "categories": [
-        "important",
-        "document",
-        "foreign",
-        "domestic"
-      ],
-      "categoryOrders": {
-        "important": 38,
-        "document": 8,
-        "foreign": 58,
-        "domestic": 305
-      },
-      "featuredSections": [],
-      "hasImage": false,
-      "hasVideo": false,
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3A0a2593bdddd442eeab1c12c9"
-    },
-    {
-      "id": "news:kcna:f89746547903185cb408e736",
-      "title": "조선로동당대표단 베이징 도착",
-      "date": "2026-11-04",
-      "snippet": "(평양 11월 4일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/6e9478b59841e0627a301531bae51949",
-      "mediaType": "article",
-      "categories": [
-        "international",
-        "foreign"
-      ],
-      "categoryOrders": {
-        "international": 191,
-        "foreign": 59
-      },
-      "featuredSections": [],
-      "hasImage": false,
-      "hasVideo": false,
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3Af89746547903185cb408e736"
     }
   ]
 }

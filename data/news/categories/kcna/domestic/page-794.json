@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T00:00:00.000Z",
-  "version": "4d754e214b2c2009",
+  "generatedAt": "2026-12-04T00:00:00.000Z",
+  "version": "6f21e2b832e6612f",
   "source": {
     "id": "kcna",
     "name": "조선중앙통신"
@@ -8,35 +8,15 @@
   "section": "domestic",
   "page": 794,
   "pageSize": 5,
-  "totalItems": 4085,
-  "totalPages": 817,
+  "totalItems": 4076,
+  "totalPages": 816,
   "articles": [
     {
-      "id": "news:kcna:d1e9a6d02ea90ecfbb121f60",
-      "title": "2025년 12월 13일 신문개관",
-      "date": "2025-12-13",
-      "snippet": "(평양 12월 13일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/d9d84838f1a9c9c49df7a2611187ad73",
-      "mediaType": "article",
-      "categories": [
-        "domestic"
-      ],
-      "categoryOrders": {
-        "domestic": 3966
-      },
-      "featuredSections": [],
-      "hasImage": false,
-      "hasVideo": false,
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3Ad1e9a6d02ea90ecfbb121f60"
-    },
-    {
-      "id": "news:kcna:7501fd4086bfafba9d729843",
-      "title": "위대한 수령 김일성동지와 위대한 령도자 김정일동지의 동상에 우리 나라 주재 국제기구대표부들 꽃바구니 진정",
-      "date": "2025-12-13",
-      "snippet": "(평양 12월 13일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/1109c483bfad4421d71e2f6ada9d0528",
+      "id": "news:kcna:b2e813cb5d749fa52aa579a4",
+      "title": "위대한 수령 김일성동지와 위대한 령도자 김정일동지의 동상에 외국의 인사,해외연고자가족들이 꽃바구니를 보내여왔다",
+      "date": "2025-12-16",
+      "snippet": "(평양 12월 16일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/76c8d354fcee68aac8cf28b8ae62eae0",
       "mediaType": "article",
       "categories": [
         "foreign",
@@ -44,65 +24,81 @@
       ],
       "categoryOrders": {
         "foreign": 724,
+        "domestic": 3966
+      },
+      "featuredSections": [],
+      "hasImage": true,
+      "hasVideo": false,
+      "thumbnailUrl": "http://www.kcna.kp/photo/57d1fcf0d651f003370e11ea355807ffe011a93566e29127b6426f2f8bac1dfa",
+      "cachedThumbnailUrl": "/data/news/assets/kcna/df49558bda6913191d6cc17ddee1aae5816340cc99d07beaa688ff5cf43abdc8.jpg",
+      "detailUrl": "/news/document?id=news%3Akcna%3Ab2e813cb5d749fa52aa579a4"
+    },
+    {
+      "id": "news:kcna:3e19b2d0226cc42a5600ed90",
+      "title": "인민행렬차와 더불어 빛나는 고귀한 한생",
+      "date": "2025-12-15",
+      "snippet": "(평양 12월 15일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/da789b97d02748a5717351cdd38033a0",
+      "mediaType": "article",
+      "categories": [
+        "domestic"
+      ],
+      "categoryOrders": {
         "domestic": 3967
-      },
-      "featuredSections": [],
-      "hasImage": true,
-      "hasVideo": false,
-      "thumbnailUrl": "http://www.kcna.kp/photo/cd831d3586377ad9a28261b44e9908f515f494d50d5d0109bedea7de613cb245",
-      "cachedThumbnailUrl": "/data/news/assets/kcna/75a6b99dc90ad3184a00bb2ba69386be63d3096a4eb9dd33b9fafd899dfbfb4a.jpg",
-      "detailUrl": "/news/document?id=news%3Akcna%3A7501fd4086bfafba9d729843"
-    },
-    {
-      "id": "news:kcna:04484895122110b5651de95f",
-      "title": "황해북도 곡산군과 강원도 법동군의 여러 농장마을에 문화주택들이 일떠섰다",
-      "date": "2025-12-13",
-      "snippet": "(평양 12월 13일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/2b011c9669a38b8d49ffee42a4b8496c",
-      "mediaType": "article",
-      "categories": [
-        "domestic",
-        "social"
-      ],
-      "categoryOrders": {
-        "domestic": 3968,
-        "social": 602
-      },
-      "featuredSections": [],
-      "hasImage": true,
-      "hasVideo": false,
-      "thumbnailUrl": "http://www.kcna.kp/photo/cd831d3586377ad9a28261b44e9908f55c35a8c1d18a74325d7c5f5e453cc494",
-      "cachedThumbnailUrl": "/data/news/assets/kcna/bd0147aa08c857c83732db70dce9fe476204f11afe11bf1f3921de53dbeffd82.jpg",
-      "detailUrl": "/news/document?id=news%3Akcna%3A04484895122110b5651de95f"
-    },
-    {
-      "id": "news:kcna:0a223a7078fb2fffbdfdd22a",
-      "title": "황해남도에 건설기계화려단이 새로 꾸려졌다",
-      "date": "2025-12-13",
-      "snippet": "(평양 12월 13일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/6b1e159b1fca608c0c28836373664377",
-      "mediaType": "article",
-      "categories": [
-        "domestic",
-        "social"
-      ],
-      "categoryOrders": {
-        "domestic": 3969,
-        "social": 603
       },
       "featuredSections": [],
       "hasImage": false,
       "hasVideo": false,
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3A0a223a7078fb2fffbdfdd22a"
+      "detailUrl": "/news/document?id=news%3Akcna%3A3e19b2d0226cc42a5600ed90"
     },
     {
-      "id": "news:kcna:6ab41549c7cba8de82c609e3",
-      "title": "선봉화력발전소에서 전력생산계통의 기술개건과 현대화공사 결속",
-      "date": "2025-12-13",
-      "snippet": "(평양 12월 13일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/28729cf70ce9c2af076dd3b0d26d669c",
+      "id": "news:kcna:e07dda703a5838959a50119a",
+      "title": "국토환경보호부문에서 이룩한 올해의 성과",
+      "date": "2025-12-15",
+      "snippet": "(평양 12월 15일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/4378c61c841f72137a43c9e27a790a8e",
+      "mediaType": "article",
+      "categories": [
+        "domestic"
+      ],
+      "categoryOrders": {
+        "domestic": 3968
+      },
+      "featuredSections": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "thumbnailUrl": "",
+      "cachedThumbnailUrl": "",
+      "detailUrl": "/news/document?id=news%3Akcna%3Ae07dda703a5838959a50119a"
+    },
+    {
+      "id": "news:kcna:ec4b680d3ddbb73e0ab44371",
+      "title": "《로동신문》 당 제9차대회를 승리와 영광의 대회로 맞이할데 대해 강조",
+      "date": "2025-12-15",
+      "snippet": "(평양 12월 15일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/f21b6c16cc0a45ca0d53ff15306f6fbb",
+      "mediaType": "article",
+      "categories": [
+        "domestic"
+      ],
+      "categoryOrders": {
+        "domestic": 3969
+      },
+      "featuredSections": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "thumbnailUrl": "",
+      "cachedThumbnailUrl": "",
+      "detailUrl": "/news/document?id=news%3Akcna%3Aec4b680d3ddbb73e0ab44371"
+    },
+    {
+      "id": "news:kcna:b3055f750d65faa066cbb606",
+      "title": "2025년 12월 15일 《로동신문》개관",
+      "date": "2025-12-15",
+      "snippet": "(평양 12월 15일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/5244a4c8d39d26704f1115affdd84e90",
       "mediaType": "article",
       "categories": [
         "domestic"
@@ -115,7 +111,7 @@
       "hasVideo": false,
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3A6ab41549c7cba8de82c609e3"
+      "detailUrl": "/news/document?id=news%3Akcna%3Ab3055f750d65faa066cbb606"
     }
   ]
 }

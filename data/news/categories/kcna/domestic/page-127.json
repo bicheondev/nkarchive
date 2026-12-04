@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T00:00:00.000Z",
-  "version": "4d754e214b2c2009",
+  "generatedAt": "2026-12-04T00:00:00.000Z",
+  "version": "6f21e2b832e6612f",
   "source": {
     "id": "kcna",
     "name": "조선중앙통신"
@@ -8,15 +8,35 @@
   "section": "domestic",
   "page": 127,
   "pageSize": 5,
-  "totalItems": 4085,
-  "totalPages": 817,
+  "totalItems": 4076,
+  "totalPages": 816,
   "articles": [
     {
-      "id": "news:kcna:bace0296b70dc043949fdd00",
-      "title": "김여정 조선로동당 중앙위원회 부장 조선중앙통신사를 통해 또다시 서면립장을 발표",
-      "date": "2026-10-09",
-      "snippet": "(평양 10월 9일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/b3b8ba164bdad1eafd8cfaa709aa25ad",
+      "id": "news:kcna:189d46058c94c0350ca29ed5",
+      "title": "원림부문의 과학자들 식물물기날기억제제 개발",
+      "date": "2026-10-10",
+      "snippet": "(평양 10월 10일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/a0caf20dda6283099dbf592273c67690",
+      "mediaType": "article",
+      "categories": [
+        "domestic"
+      ],
+      "categoryOrders": {
+        "domestic": 630
+      },
+      "featuredSections": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "thumbnailUrl": "",
+      "cachedThumbnailUrl": "",
+      "detailUrl": "/news/document?id=news%3Akcna%3A189d46058c94c0350ca29ed5"
+    },
+    {
+      "id": "news:kcna:b7f036e34d015e25758eb143",
+      "title": "조선민주주의인민공화국 외무성 대변인 담화 발표",
+      "date": "2026-10-10",
+      "snippet": "(평양 10월 10일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/ed0e9aece7b4f6dce7fd1dc1dd644910",
       "mediaType": "article",
       "categories": [
         "important",
@@ -25,29 +45,9 @@
         "domestic"
       ],
       "categoryOrders": {
-        "important": 87,
-        "document": 22,
-        "foreign": 140,
-        "domestic": 630
-      },
-      "featuredSections": [],
-      "hasImage": false,
-      "hasVideo": false,
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3Abace0296b70dc043949fdd00"
-    },
-    {
-      "id": "news:kcna:f32cca754ab408981663b2fb",
-      "title": "《인민경제 부문별,직종별기능공경기대회-2026》 미장공경기 진행",
-      "date": "2026-10-08",
-      "snippet": "(평양 10월 8일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/1428f68d4538065d1b929d9e2754245f",
-      "mediaType": "article",
-      "categories": [
-        "domestic"
-      ],
-      "categoryOrders": {
+        "important": 83,
+        "document": 21,
+        "foreign": 136,
         "domestic": 631
       },
       "featuredSections": [],
@@ -55,65 +55,59 @@
       "hasVideo": false,
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3Af32cca754ab408981663b2fb"
+      "detailUrl": "/news/document?id=news%3Akcna%3Ab7f036e34d015e25758eb143"
     },
     {
-      "id": "news:kcna:33f29274fa85c04761df7827",
-      "title": "함경남도 고원군의 백살장수자가 은정어린 생일상을 받아안았다",
-      "date": "2026-10-08",
-      "snippet": "(평양 10월 8일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/535b2b90648e1dc77c774ff2c052c62e",
+      "id": "news:kcna:a8ae4c6e9ee5fbc84e8b9206",
+      "title": "고무산세멘트공장에서 20만산대발파 진행",
+      "date": "2026-10-09",
+      "snippet": "(평양 10월 9일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/908916b93512218fd4eb6d70f76cb85f",
       "mediaType": "article",
       "categories": [
-        "domestic",
-        "social"
-      ],
-      "categoryOrders": {
-        "domestic": 632,
-        "social": 88
-      },
-      "featuredSections": [],
-      "hasImage": false,
-      "hasVideo": false,
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3A33f29274fa85c04761df7827"
-    },
-    {
-      "id": "news:kcna:c19dae01eaad0d75022844ce",
-      "title": "조선로동당창건 81돐 농근맹일군들과 농업근로자들의 경축모임 진행",
-      "date": "2026-10-08",
-      "snippet": "(평양 10월 8일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/6cb6a33d3bd349f58431fee38975c044",
-      "mediaType": "article",
-      "categories": [
-        "domestic",
-        "social"
-      ],
-      "categoryOrders": {
-        "domestic": 633,
-        "social": 89
-      },
-      "featuredSections": [],
-      "hasImage": false,
-      "hasVideo": false,
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3Ac19dae01eaad0d75022844ce"
-    },
-    {
-      "id": "news:kcna:4122afa05b0ffda3a5de5744",
-      "title": "로씨야에 가는 정보산업성대표단 출발",
-      "date": "2026-10-08",
-      "snippet": "(평양 10월 8일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/d5baa4605a678711f133198771c3caa0",
-      "mediaType": "article",
-      "categories": [
-        "foreign",
         "domestic"
       ],
       "categoryOrders": {
-        "foreign": 142,
+        "domestic": 632
+      },
+      "featuredSections": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "thumbnailUrl": "",
+      "cachedThumbnailUrl": "",
+      "detailUrl": "/news/document?id=news%3Akcna%3Aa8ae4c6e9ee5fbc84e8b9206"
+    },
+    {
+      "id": "news:kcna:5a2b04621bfac7bbe8f3bbea",
+      "title": "조선로동당창건 81돐경축 직총중앙로동자예술선전대와 독창,독주경연입선자들의 종합공연 진행",
+      "date": "2026-10-09",
+      "snippet": "(평양 10월 9일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/5ae1bd8ee365ee295b28e1b21efc7e4b",
+      "mediaType": "article",
+      "categories": [
+        "domestic"
+      ],
+      "categoryOrders": {
+        "domestic": 633
+      },
+      "featuredSections": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "thumbnailUrl": "",
+      "cachedThumbnailUrl": "",
+      "detailUrl": "/news/document?id=news%3Akcna%3A5a2b04621bfac7bbe8f3bbea"
+    },
+    {
+      "id": "news:kcna:12c29112a321be1230e2b682",
+      "title": "조선로동당창건 81돐경축 녀맹중앙예술선전대공연 진행",
+      "date": "2026-10-09",
+      "snippet": "(평양 10월 9일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/6d4b86a96c121cc7569f0459d3f72ce0",
+      "mediaType": "article",
+      "categories": [
+        "domestic"
+      ],
+      "categoryOrders": {
         "domestic": 634
       },
       "featuredSections": [],
@@ -121,7 +115,7 @@
       "hasVideo": false,
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3A4122afa05b0ffda3a5de5744"
+      "detailUrl": "/news/document?id=news%3Akcna%3A12c29112a321be1230e2b682"
     }
   ]
 }

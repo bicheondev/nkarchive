@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T00:00:00.000Z",
-  "version": "4d754e214b2c2009",
+  "generatedAt": "2026-12-04T00:00:00.000Z",
+  "version": "6f21e2b832e6612f",
   "source": {
     "id": "kcna",
     "name": "조선중앙통신"
@@ -8,15 +8,15 @@
   "section": "domestic",
   "page": 100,
   "pageSize": 5,
-  "totalItems": 4085,
-  "totalPages": 817,
+  "totalItems": 4076,
+  "totalPages": 816,
   "articles": [
     {
-      "id": "news:kcna:fc0666e1f7ee29e03a575439",
-      "title": "평양시에서 학교,유치원들의 교육조건과 환경을 일신하기 위한 사업 추진",
-      "date": "2026-10-19",
-      "snippet": "(평양 10월 19일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/8da961dc8c7ee882dcdc4a3cf5eb7a75",
+      "id": "news:kcna:a028cb27b68515ff81abc845",
+      "title": "2026년 10월 20일 신문개관",
+      "date": "2026-10-20",
+      "snippet": "(평양 10월 20일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/6a959017b08f6a4d5b8b4e8f148969bc",
       "mediaType": "article",
       "categories": [
         "domestic"
@@ -25,18 +25,18 @@
         "domestic": 495
       },
       "featuredSections": [],
-      "hasImage": true,
+      "hasImage": false,
       "hasVideo": false,
-      "thumbnailUrl": "http://www.kcna.kp/photo/0e055e1f78d2513958769c999314b2dad25c097899c36efb9c220c480ee9ed29",
-      "cachedThumbnailUrl": "/data/news/assets/kcna/a7090ba0f08d7d9d74f9b40153246345c3de68a83df729b602d7493d6a2e9542.jpg",
-      "detailUrl": "/news/document?id=news%3Akcna%3Afc0666e1f7ee29e03a575439"
+      "thumbnailUrl": "",
+      "cachedThumbnailUrl": "",
+      "detailUrl": "/news/document?id=news%3Akcna%3Aa028cb27b68515ff81abc845"
     },
     {
-      "id": "news:kcna:3f45710430b5531f96846c5e",
-      "title": "무산광산련합기업소에서 철정광생산 1.3배 장성",
-      "date": "2026-10-18",
-      "snippet": "(평양 10월 18일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/7c70b9694cf862cce5966ac17e1861e9",
+      "id": "news:kcna:8d32b1151dc836e7c486355c",
+      "title": "조선민주주의인민공화국 적십자회대회 진행",
+      "date": "2026-10-20",
+      "snippet": "(평양 10월 20일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/514fe3eabfc460447833cbae809f6787",
       "mediaType": "article",
       "categories": [
         "domestic"
@@ -49,54 +49,58 @@
       "hasVideo": false,
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3A3f45710430b5531f96846c5e"
+      "detailUrl": "/news/document?id=news%3Akcna%3A8d32b1151dc836e7c486355c"
     },
     {
-      "id": "news:kcna:b52328409e6887def64bd89f",
-      "title": "각지에서 《ᄐ.ᄃ》결성 100돐을 기념하여 다양한 정치문화사업 진행",
-      "date": "2026-10-18",
-      "snippet": "(평양 10월 18일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/b81e1950d2ad1ceff18809db0e59a618",
+      "id": "news:kcna:d1792dd6773c13d3354cb211",
+      "title": "박태성 내각총리 여러 부문 사업 현지료해",
+      "date": "2026-10-20",
+      "snippet": "(평양 10월 20일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/945fb13fc2f3d384db7d6ef87b18ea60",
       "mediaType": "article",
       "categories": [
+        "important",
         "domestic"
       ],
       "categoryOrders": {
+        "important": 63,
         "domestic": 497
+      },
+      "featuredSections": [],
+      "hasImage": true,
+      "hasVideo": false,
+      "thumbnailUrl": "http://www.kcna.kp/photo/0e055e1f78d2513958769c999314b2daaef89e9871a007ef5863d649952513b5",
+      "cachedThumbnailUrl": "/data/news/assets/kcna/833220d3369825e202bd080bedba4e2adfae7cbfbe93df899d8c77aea775d554.jpg",
+      "detailUrl": "/news/document?id=news%3Akcna%3Ad1792dd6773c13d3354cb211"
+    },
+    {
+      "id": "news:kcna:e8fb97a88136958bf34b2b74",
+      "title": "함경북도에서 령도업적교양을 틀어쥐고 대중의 투쟁기세 고무",
+      "date": "2026-10-20",
+      "snippet": "(평양 10월 20일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/bbaa8b1719295e6e5300ea849edf121d",
+      "mediaType": "article",
+      "categories": [
+        "domestic",
+        "social"
+      ],
+      "categoryOrders": {
+        "domestic": 498,
+        "social": 71
       },
       "featuredSections": [],
       "hasImage": false,
       "hasVideo": false,
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3Ab52328409e6887def64bd89f"
+      "detailUrl": "/news/document?id=news%3Akcna%3Ae8fb97a88136958bf34b2b74"
     },
     {
-      "id": "news:kcna:6e339948776b0f7e15baf6c3",
-      "title": "타도제국주의동맹결성 100돐에 즈음하여 대성산혁명렬사릉에 화환 진정",
-      "date": "2026-10-18",
-      "snippet": "(평양 10월 18일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/5e8540f4f906c802da2b98f879df50f9",
-      "mediaType": "article",
-      "categories": [
-        "domestic"
-      ],
-      "categoryOrders": {
-        "domestic": 498
-      },
-      "featuredSections": [],
-      "hasImage": true,
-      "hasVideo": false,
-      "thumbnailUrl": "http://www.kcna.kp/photo/0e055e1f78d2513958769c999314b2dae14754dd5fe6b471d24576d564d26eb0",
-      "cachedThumbnailUrl": "/data/news/assets/kcna/7115150fe43f5d59c549902dde0a3fa96776cfe531bfd08ee2951a7f76ed9a9f.jpg",
-      "detailUrl": "/news/document?id=news%3Akcna%3A6e339948776b0f7e15baf6c3"
-    },
-    {
-      "id": "news:kcna:de739942dd0c5d5a2d8affad",
-      "title": "타도제국주의동맹결성 100돐에 즈음하여 조선로동당 중앙위원회 일군들 조선혁명박물관 참관",
-      "date": "2026-10-18",
-      "snippet": "(평양 10월 18일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/f437d247d0f19128e71b4bc60ae4ba76",
+      "id": "news:kcna:e91c967c13b5ab2029c7357b",
+      "title": "각지의 의료일군들 석탄공업부문에 대한 현장의료봉사활동 활발",
+      "date": "2026-10-20",
+      "snippet": "(평양 10월 20일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/468f424846491887aebc91ee759c4e8c",
       "mediaType": "article",
       "categories": [
         "domestic"
@@ -105,11 +109,11 @@
         "domestic": 499
       },
       "featuredSections": [],
-      "hasImage": true,
+      "hasImage": false,
       "hasVideo": false,
-      "thumbnailUrl": "http://www.kcna.kp/photo/0e055e1f78d2513958769c999314b2da4e0d73152b5a695c477994523ebdf939",
+      "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3Ade739942dd0c5d5a2d8affad"
+      "detailUrl": "/news/document?id=news%3Akcna%3Ae91c967c13b5ab2029c7357b"
     }
   ]
 }

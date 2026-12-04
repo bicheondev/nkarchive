@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T00:00:00.000Z",
-  "version": "4d754e214b2c2009",
+  "generatedAt": "2026-12-04T00:00:00.000Z",
+  "version": "6f21e2b832e6612f",
   "source": {
     "id": "kcna",
     "name": "조선중앙통신"
@@ -8,9 +8,29 @@
   "section": "anecdote",
   "page": 2,
   "pageSize": 5,
-  "totalItems": 104,
+  "totalItems": 105,
   "totalPages": 21,
   "articles": [
+    {
+      "id": "news:kcna:1885c5e4202835d5677d8c86",
+      "title": "어머니날에 찾으신 사연",
+      "date": "2026-11-16",
+      "snippet": "2016년 11월 16일 경애하는 김정은동지께서는 5월27일수산사업소를 현지지도하시였다.",
+      "url": "http://www.kcna.kp/kp/article/detail/02d93dddc0e8357c6fd0faa2f31d6b20",
+      "mediaType": "article",
+      "categories": [
+        "anecdote"
+      ],
+      "categoryOrders": {
+        "anecdote": 5
+      },
+      "featuredSections": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "thumbnailUrl": "",
+      "cachedThumbnailUrl": "",
+      "detailUrl": "/news/document?id=news%3Akcna%3A1885c5e4202835d5677d8c86"
+    },
     {
       "id": "news:kcna:fb5f33df713a27a9141cc09c",
       "title": "몸소 풀어주신 려객운수문제",
@@ -22,7 +42,7 @@
         "anecdote"
       ],
       "categoryOrders": {
-        "anecdote": 5
+        "anecdote": 6
       },
       "featuredSections": [],
       "hasImage": false,
@@ -42,7 +62,7 @@
         "anecdote"
       ],
       "categoryOrders": {
-        "anecdote": 6
+        "anecdote": 7
       },
       "featuredSections": [],
       "hasImage": false,
@@ -62,7 +82,7 @@
         "anecdote"
       ],
       "categoryOrders": {
-        "anecdote": 7
+        "anecdote": 8
       },
       "featuredSections": [],
       "hasImage": false,
@@ -82,26 +102,6 @@
         "anecdote"
       ],
       "categoryOrders": {
-        "anecdote": 8
-      },
-      "featuredSections": [],
-      "hasImage": false,
-      "hasVideo": false,
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3Ab02df2cf9b0d968277f72955"
-    },
-    {
-      "id": "news:kcna:38f45bd0c551a1c6a5772371",
-      "title": "깊은 밤 두차례나 건설장을 찾으신 사연",
-      "date": "2026-11-01",
-      "snippet": "2013년 10월 어느날 깊은 밤 경애하는 김정은동지께서는 마감단계에서 추진되고있는 미림승마구락부건설장을 찾으시였다.",
-      "url": "http://www.kcna.kp/kp/article/detail/e23090cca9dd9bb701fc70f3bcd9d563",
-      "mediaType": "article",
-      "categories": [
-        "anecdote"
-      ],
-      "categoryOrders": {
         "anecdote": 9
       },
       "featuredSections": [],
@@ -109,7 +109,7 @@
       "hasVideo": false,
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3A38f45bd0c551a1c6a5772371"
+      "detailUrl": "/news/document?id=news%3Akcna%3Ab02df2cf9b0d968277f72955"
     }
   ]
 }

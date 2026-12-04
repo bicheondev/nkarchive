@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T00:00:00.000Z",
-  "version": "4d754e214b2c2009",
+  "generatedAt": "2026-12-04T00:00:00.000Z",
+  "version": "6f21e2b832e6612f",
   "source": {
     "id": "kcna",
     "name": "조선중앙통신"
@@ -8,15 +8,15 @@
   "section": "domestic",
   "page": 50,
   "pageSize": 5,
-  "totalItems": 4085,
-  "totalPages": 817,
+  "totalItems": 4076,
+  "totalPages": 816,
   "articles": [
     {
-      "id": "news:kcna:c11bfcc3d84a7a02453bc1cd",
-      "title": "조선로동당은 창당의 표대도 위대하고 계승도 위대한 혁명적당이라고 《로동신문》 강조",
-      "date": "2026-11-09",
-      "snippet": "(평양 11월 9일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/c3dd540a826ad347c20ae583bf577678",
+      "id": "news:kcna:6672e8161a1c96d91d6cb46c",
+      "title": "문평제련소에서 매일 높은 생산실적 기록",
+      "date": "2026-11-10",
+      "snippet": "(평양 11월 10일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/9bb466a85a1543a9e60749847e9194fc",
       "mediaType": "article",
       "categories": [
         "domestic"
@@ -29,34 +29,40 @@
       "hasVideo": false,
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3Ac11bfcc3d84a7a02453bc1cd"
+      "detailUrl": "/news/document?id=news%3Akcna%3A6672e8161a1c96d91d6cb46c"
     },
     {
-      "id": "news:kcna:050c24134b232d96d3be40d8",
-      "title": "2026년 11월 9일 《로동신문》개관",
-      "date": "2026-11-09",
-      "snippet": "(평양 11월 9일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/c9a9c11afcb794708a0c2b6df3812ba4",
+      "id": "news:kcna:2ecc016a25cb6e6981f3db74",
+      "title": "김여정 조선로동당 중앙위원회 부장 유엔사무총장의 무책임한 태도에 유감 표시",
+      "date": "2026-11-10",
+      "snippet": "(평양 11월 10일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/8266b4e2f905411cf2c9dadec641d24b",
       "mediaType": "article",
       "categories": [
+        "important",
+        "document",
         "domestic"
       ],
       "categoryOrders": {
+        "important": 23,
+        "document": 5,
         "domestic": 246
       },
-      "featuredSections": [],
+      "featuredSections": [
+        "document"
+      ],
       "hasImage": false,
       "hasVideo": false,
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3A050c24134b232d96d3be40d8"
+      "detailUrl": "/news/document?id=news%3Akcna%3A2ecc016a25cb6e6981f3db74"
     },
     {
-      "id": "news:kcna:874c015d50451091f76ae049",
-      "title": "김일성종합대학 과학교육사업에서 새로운 전환을 이룩하기 위하여 분발",
-      "date": "2026-11-09",
-      "snippet": "(평양 11월 9일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/6e4e39b5f8bdd4c1a8164971bb644489",
+      "id": "news:kcna:2ff26bf752d1b44081fd9b96",
+      "title": "2026년 11월 10일 신문개관",
+      "date": "2026-11-10",
+      "snippet": "(평양 11월 10일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/6d48aacf098e0b6a3c6d471e9bf377b2",
       "mediaType": "article",
       "categories": [
         "domestic"
@@ -69,19 +75,23 @@
       "hasVideo": false,
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3A874c015d50451091f76ae049"
+      "detailUrl": "/news/document?id=news%3Akcna%3A2ff26bf752d1b44081fd9b96"
     },
     {
-      "id": "news:kcna:54981d1643c37aa185aa97d1",
-      "title": "성천군량곡관리소에서 능력이 큰 밀가공공정 새로 확립",
-      "date": "2026-11-09",
-      "snippet": "(평양 11월 9일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/92e6c6dc3ef917ec48b46691393bed6c",
+      "id": "news:kcna:59939c62228540758746c2b8",
+      "title": "경애하는 김정은동지께서 라오스인민혁명당 중앙위원회 총비서,라오스인민민주주의공화국 주석에게 꽃바구니를 보내시였다",
+      "date": "2026-11-10",
+      "snippet": "(평양 11월 10일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/a3acea517f0e7690215482c15127c347",
       "mediaType": "article",
       "categories": [
+        "important",
+        "foreign",
         "domestic"
       ],
       "categoryOrders": {
+        "important": 24,
+        "foreign": 48,
         "domestic": 248
       },
       "featuredSections": [],
@@ -89,27 +99,29 @@
       "hasVideo": false,
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3A54981d1643c37aa185aa97d1"
+      "detailUrl": "/news/document?id=news%3Akcna%3A59939c62228540758746c2b8"
     },
     {
-      "id": "news:kcna:b673dee5fa749a8be618e751",
-      "title": "조선농업근로자동맹 제10차대회 참가자들을 위한 강습 진행",
-      "date": "2026-11-08",
-      "snippet": "(평양 11월 8일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/0a62e9cffcd520e6970d70746d1ec9b4",
+      "id": "news:kcna:e3dd096b93d8feedf7ca79e3",
+      "title": "조선민주주의인민공화국 국방과학연구기관들이 신형어뢰무기체계시험 진행",
+      "date": "2026-11-10",
+      "snippet": "(평양 11월 10일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/6e2148cf03892a2f68e0b9ee25ecf19a",
       "mediaType": "article",
       "categories": [
+        "important",
         "domestic"
       ],
       "categoryOrders": {
+        "important": 25,
         "domestic": 249
       },
       "featuredSections": [],
-      "hasImage": true,
+      "hasImage": false,
       "hasVideo": false,
-      "thumbnailUrl": "http://www.kcna.kp/photo/23d8225646ab33c5fab17c2d98e367c8c1d41ad1c79fee2131a1e70bf84a385d",
-      "cachedThumbnailUrl": "/data/news/assets/kcna/e511dd9c3af511e98378cecb28affd59dabe8988407b635fd02483dd55fa13a3.jpg",
-      "detailUrl": "/news/document?id=news%3Akcna%3Ab673dee5fa749a8be618e751"
+      "thumbnailUrl": "",
+      "cachedThumbnailUrl": "",
+      "detailUrl": "/news/document?id=news%3Akcna%3Ae3dd096b93d8feedf7ca79e3"
     }
   ]
 }

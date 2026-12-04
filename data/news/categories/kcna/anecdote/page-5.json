@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T00:00:00.000Z",
-  "version": "4d754e214b2c2009",
+  "generatedAt": "2026-12-04T00:00:00.000Z",
+  "version": "6f21e2b832e6612f",
   "source": {
     "id": "kcna",
     "name": "조선중앙통신"
@@ -8,9 +8,29 @@
   "section": "anecdote",
   "page": 5,
   "pageSize": 5,
-  "totalItems": 104,
+  "totalItems": 105,
   "totalPages": 21,
   "articles": [
+    {
+      "id": "news:kcna:d4bc0eeb3d29ef9f67bd0dc5",
+      "title": "위화도에 펼쳐진 감격의 화폭",
+      "date": "2026-10-01",
+      "snippet": "2026년 1월 어느날 경애하는 아버지 김정은원수님께서 타신 전용렬차가 조국의 서북변 한끝으로 들어섰다.",
+      "url": "http://www.kcna.kp/kp/article/detail/e857151979c71e8500ad1efc9fb722e8",
+      "mediaType": "article",
+      "categories": [
+        "anecdote"
+      ],
+      "categoryOrders": {
+        "anecdote": 20
+      },
+      "featuredSections": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "thumbnailUrl": "",
+      "cachedThumbnailUrl": "",
+      "detailUrl": "/news/document?id=news%3Akcna%3Ad4bc0eeb3d29ef9f67bd0dc5"
+    },
     {
       "id": "news:kcna:bb32617c7ed2e23838d1cf14",
       "title": "휘황한 설계도",
@@ -22,7 +42,7 @@
         "anecdote"
       ],
       "categoryOrders": {
-        "anecdote": 20
+        "anecdote": 21
       },
       "featuredSections": [],
       "hasImage": false,
@@ -42,7 +62,7 @@
         "anecdote"
       ],
       "categoryOrders": {
-        "anecdote": 21
+        "anecdote": 22
       },
       "featuredSections": [],
       "hasImage": false,
@@ -62,7 +82,7 @@
         "anecdote"
       ],
       "categoryOrders": {
-        "anecdote": 22
+        "anecdote": 23
       },
       "featuredSections": [],
       "hasImage": false,
@@ -82,26 +102,6 @@
         "anecdote"
       ],
       "categoryOrders": {
-        "anecdote": 23
-      },
-      "featuredSections": [],
-      "hasImage": false,
-      "hasVideo": false,
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3A46e4c2382f3e8fc005d1d4f1"
-    },
-    {
-      "id": "news:kcna:7e63a24527222abc207533a5",
-      "title": "정답게 불러주신 《봄향기》지배인",
-      "date": "2026-09-10",
-      "snippet": "2021년 9월 8일이였다.",
-      "url": "http://www.kcna.kp/kp/article/detail/ce5fdac232cf298ad826270726748f50",
-      "mediaType": "article",
-      "categories": [
-        "anecdote"
-      ],
-      "categoryOrders": {
         "anecdote": 24
       },
       "featuredSections": [],
@@ -109,7 +109,7 @@
       "hasVideo": false,
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3A7e63a24527222abc207533a5"
+      "detailUrl": "/news/document?id=news%3Akcna%3A46e4c2382f3e8fc005d1d4f1"
     }
   ]
 }

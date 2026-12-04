@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T00:00:00.000Z",
-  "version": "4d754e214b2c2009",
+  "generatedAt": "2026-12-04T00:00:00.000Z",
+  "version": "6f21e2b832e6612f",
   "source": {
     "id": "kcna",
     "name": "조선중앙통신"
@@ -8,9 +8,53 @@
   "section": "foreign",
   "page": 23,
   "pageSize": 5,
-  "totalItems": 736,
-  "totalPages": 148,
+  "totalItems": 735,
+  "totalPages": 147,
   "articles": [
+    {
+      "id": "news:kcna:33fc95932e6d0ab1d67502fe",
+      "title": "로씨야련방 교육성대표단 도착",
+      "date": "2026-10-20",
+      "snippet": "(평양 10월 20일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/dcfcaec8c2fd70c46518c3570a2b1d04",
+      "mediaType": "article",
+      "categories": [
+        "foreign",
+        "domestic"
+      ],
+      "categoryOrders": {
+        "foreign": 110,
+        "domestic": 504
+      },
+      "featuredSections": [],
+      "hasImage": true,
+      "hasVideo": false,
+      "thumbnailUrl": "http://www.kcna.kp/photo/0e055e1f78d2513958769c999314b2da493718f8e6d3b556273278a59ff60e2f",
+      "cachedThumbnailUrl": "/data/news/assets/kcna/08375cbb18d94441213bc1f6df0ffaa011918d77b553dc9fcb09fb22a6ae0782.jpg",
+      "detailUrl": "/news/document?id=news%3Akcna%3A33fc95932e6d0ab1d67502fe"
+    },
+    {
+      "id": "news:kcna:8fb35a95ead1de8f57d27eae",
+      "title": "력사를 통해 본 천년숙적 일본의 죄악--《대동아공영권》의 옛꿈을 이루어보려는 전범국의 변함없는 야망",
+      "date": "2026-10-20",
+      "snippet": "(평양 10월 20일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/fc7263b1b6daf200ec443fc2395f1862",
+      "mediaType": "article",
+      "categories": [
+        "international",
+        "foreign"
+      ],
+      "categoryOrders": {
+        "international": 322,
+        "foreign": 111
+      },
+      "featuredSections": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "thumbnailUrl": "",
+      "cachedThumbnailUrl": "",
+      "detailUrl": "/news/document?id=news%3Akcna%3A8fb35a95ead1de8f57d27eae"
+    },
     {
       "id": "news:kcna:821a7ab5f570602953ae308d",
       "title": "김여정 조선로동당 중앙위원회 부장 담화 발표",
@@ -27,8 +71,8 @@
       "categoryOrders": {
         "important": 64,
         "document": 19,
-        "foreign": 110,
-        "domestic": 488
+        "foreign": 112,
+        "domestic": 506
       },
       "featuredSections": [],
       "hasImage": false,
@@ -49,8 +93,8 @@
         "foreign"
       ],
       "categoryOrders": {
-        "international": 316,
-        "foreign": 111
+        "international": 328,
+        "foreign": 113
       },
       "featuredSections": [],
       "hasImage": false,
@@ -71,50 +115,6 @@
         "domestic"
       ],
       "categoryOrders": {
-        "foreign": 112,
-        "domestic": 500
-      },
-      "featuredSections": [],
-      "hasImage": false,
-      "hasVideo": false,
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3Ac8b3df6d668fa2bb7e5ffbbf"
-    },
-    {
-      "id": "news:kcna:9160114050fa7739beb709e4",
-      "title": "조선로동당창건 81돐에 즈음하여 여러 나라의 각계인사들 우리 나라 대표부들을 축하방문",
-      "date": "2026-10-17",
-      "snippet": "(평양 10월 17일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/6c1df6a2f72740ec0016880192ca839e",
-      "mediaType": "article",
-      "categories": [
-        "international",
-        "foreign"
-      ],
-      "categoryOrders": {
-        "international": 331,
-        "foreign": 113
-      },
-      "featuredSections": [],
-      "hasImage": false,
-      "hasVideo": false,
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3A9160114050fa7739beb709e4"
-    },
-    {
-      "id": "news:kcna:5c2874b3e7d556e68bfd2c46",
-      "title": "로씨야에 갔던 정보산업성대표단 귀국",
-      "date": "2026-10-17",
-      "snippet": "(평양 10월 17일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/40747d4680c59c651eb3bedd1d371c95",
-      "mediaType": "article",
-      "categories": [
-        "foreign",
-        "domestic"
-      ],
-      "categoryOrders": {
         "foreign": 114,
         "domestic": 518
       },
@@ -123,7 +123,7 @@
       "hasVideo": false,
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3A5c2874b3e7d556e68bfd2c46"
+      "detailUrl": "/news/document?id=news%3Akcna%3Ac8b3df6d668fa2bb7e5ffbbf"
     }
   ]
 }

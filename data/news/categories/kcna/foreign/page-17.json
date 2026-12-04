@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T00:00:00.000Z",
-  "version": "4d754e214b2c2009",
+  "generatedAt": "2026-12-04T00:00:00.000Z",
+  "version": "6f21e2b832e6612f",
   "source": {
     "id": "kcna",
     "name": "조선중앙통신"
@@ -8,9 +8,53 @@
   "section": "foreign",
   "page": 17,
   "pageSize": 5,
-  "totalItems": 736,
-  "totalPages": 148,
+  "totalItems": 735,
+  "totalPages": 147,
   "articles": [
+    {
+      "id": "news:kcna:89c9c91420cf0dbc73fd7d29",
+      "title": "스위스련방 외무상일행 도착",
+      "date": "2026-10-30",
+      "snippet": "(평양 10월 30일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/b98f569ca70ad15a45e248d4c6d11159",
+      "mediaType": "article",
+      "categories": [
+        "foreign",
+        "domestic"
+      ],
+      "categoryOrders": {
+        "foreign": 80,
+        "domestic": 392
+      },
+      "featuredSections": [],
+      "hasImage": true,
+      "hasVideo": false,
+      "thumbnailUrl": "http://www.kcna.kp/photo/0e055e1f78d2513958769c999314b2dae2768a94e3bf4ab2718d1872c3a5d437",
+      "cachedThumbnailUrl": "/data/news/assets/kcna/ed1ed9fb52c3f773f22e711e1704a1942a7280f516fe037443a6668362545349.jpg",
+      "detailUrl": "/news/document?id=news%3Akcna%3A89c9c91420cf0dbc73fd7d29"
+    },
+    {
+      "id": "news:kcna:c3cfb38e93ddd6da0a56a655",
+      "title": "우리 나라 외무상 체스꼬공화국 부수상 겸 외무상에게 축전",
+      "date": "2026-10-30",
+      "snippet": "(평양 10월 30일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/ce321eaa1f1f33c0c93b5eba56495a8b",
+      "mediaType": "article",
+      "categories": [
+        "foreign",
+        "domestic"
+      ],
+      "categoryOrders": {
+        "foreign": 81,
+        "domestic": 393
+      },
+      "featuredSections": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "thumbnailUrl": "",
+      "cachedThumbnailUrl": "",
+      "detailUrl": "/news/document?id=news%3Akcna%3Ac3cfb38e93ddd6da0a56a655"
+    },
     {
       "id": "news:kcna:05e111b67f8d3642ae983c92",
       "title": "조선로동당창건 81돐,《ᄐ.ᄃ》결성 100돐에 즈음하여 로씨야에서 다채로운 행사 진행",
@@ -23,8 +67,8 @@
         "foreign"
       ],
       "categoryOrders": {
-        "international": 250,
-        "foreign": 80
+        "international": 262,
+        "foreign": 82
       },
       "featuredSections": [],
       "hasImage": false,
@@ -45,8 +89,8 @@
         "foreign"
       ],
       "categoryOrders": {
-        "international": 251,
-        "foreign": 81
+        "international": 263,
+        "foreign": 83
       },
       "featuredSections": [],
       "hasImage": false,
@@ -69,8 +113,8 @@
       ],
       "categoryOrders": {
         "important": 53,
-        "foreign": 82,
-        "domestic": 400
+        "foreign": 84,
+        "domestic": 418
       },
       "featuredSections": [],
       "hasImage": false,
@@ -78,52 +122,6 @@
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
       "detailUrl": "/news/document?id=news%3Akcna%3A02a3dfb2549c1cb33130430c"
-    },
-    {
-      "id": "news:kcna:3d1c6e5c992216d863f471cb",
-      "title": "중국퇴역군인사업부대표단 귀국",
-      "date": "2026-10-27",
-      "snippet": "(평양 10월 27일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/0f35e1ddcdd8f30f08eb4e0b05da7038",
-      "mediaType": "article",
-      "categories": [
-        "foreign",
-        "domestic"
-      ],
-      "categoryOrders": {
-        "foreign": 83,
-        "domestic": 403
-      },
-      "featuredSections": [],
-      "hasImage": false,
-      "hasVideo": false,
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3A3d1c6e5c992216d863f471cb"
-    },
-    {
-      "id": "news:kcna:57e381fc93f68df8ea5f3385",
-      "title": "유엔주재 우리 나라 상임대표가 유엔안전보장리사회 의장에게 편지를 보내였다",
-      "date": "2026-10-26",
-      "snippet": "(평양 10월 26일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/54fcbc26799ef869c39690c7330b29e3",
-      "mediaType": "article",
-      "categories": [
-        "important",
-        "international",
-        "foreign"
-      ],
-      "categoryOrders": {
-        "important": 54,
-        "international": 265,
-        "foreign": 84
-      },
-      "featuredSections": [],
-      "hasImage": false,
-      "hasVideo": false,
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3A57e381fc93f68df8ea5f3385"
     }
   ]
 }
