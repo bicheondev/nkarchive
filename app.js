@@ -2440,7 +2440,7 @@ async function loadFontOrder() {
 
 async function loadPreparedWebFonts() {
   try {
-    const response = await fetch(assetUrl("webfonts/font_manifest.json"), { cache: "no-store" });
+    const response = await fetch(fontPreviewAssetUrl("webfonts/font_manifest.json"), { cache: "no-store" });
     if (!response.ok) return new Map();
 
     const manifest = await response.json();
@@ -2463,7 +2463,7 @@ async function loadPreparedWebFonts() {
 
 async function loadPreviewWebFonts() {
   try {
-    const response = await fetch(assetUrl("webfonts-preview/preview_manifest.json"), { cache: "no-store" });
+    const response = await fetch(fontPreviewAssetUrl("webfonts-preview/preview_manifest.json"), { cache: "no-store" });
     if (!response.ok) return new Map();
 
     const manifest = await response.json();
@@ -2472,7 +2472,7 @@ async function loadPreviewWebFonts() {
     return new Map(
       Object.entries(manifest.previews)
         .filter(([, preview]) => preview && typeof preview.url === "string")
-        .map(([family, preview]) => [family, { ...preview, url: assetUrl(preview.url) }]),
+        .map(([family, preview]) => [family, { ...preview, url: fontPreviewAssetUrl(preview.url) }]),
     );
   } catch {
     return new Map();
@@ -2837,13 +2837,13 @@ function fontFaceSource(font, variant) {
 function fullFontFaceSource(font) {
   const formats = preparedWebFonts.get(font.cssFamily);
   if (formats?.has("woff2")) {
-    return `url("${encodeFontUrl(assetUrl(`webfonts/${font.cssFamily}.woff2`))}") format("woff2")`;
+    return `url("${encodeFontUrl(fontPreviewAssetUrl(`webfonts/${font.cssFamily}.woff2`))}") format("woff2")`;
   }
   if (formats?.has("ttf")) {
-    return `url("${encodeFontUrl(assetUrl(`webfonts/${font.cssFamily}.ttf`))}") format("truetype")`;
+    return `url("${encodeFontUrl(fontPreviewAssetUrl(`webfonts/${font.cssFamily}.ttf`))}") format("truetype")`;
   }
 
-  return `url("${encodeFontUrl(assetUrl(font.path))}") format("${fontFormat(font.path)}")`;
+  return `url("${encodeFontUrl(fontPreviewAssetUrl(font.path))}") format("${fontFormat(font.path)}")`;
 }
 
 function fontFormat(path) {
@@ -2908,6 +2908,15 @@ function encodeFontUrl(value) {
 function assetUrl(path) {
   if (/^https?:\/\//i.test(path)) return path;
   return `${R2_ASSET_BASE_URL}/${path.replace(/^\/+/, "")}`;
+}
+
+function fontPreviewAssetUrl(path) {
+  const remoteUrl = assetUrl(path);
+  if (["127.0.0.1", "localhost", "[::1]"].includes(location.hostname)
+      && remoteUrl.startsWith(`${R2_ASSET_BASE_URL}/`)) {
+    return `/local-font-assets/${remoteUrl.slice(R2_ASSET_BASE_URL.length + 1)}`;
+  }
+  return remoteUrl;
 }
 
 function exposeDebugHelpers() {
