@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T00:00:00.000Z",
-  "version": "6f21e2b832e6612f",
+  "generatedAt": "2026-12-06T00:00:00.000Z",
+  "version": "462f1d16da8ea7bc",
   "source": {
     "id": "rodong-sinmun",
     "name": "로동신문"
@@ -8,15 +8,15 @@
   "section": "important",
   "page": 8,
   "pageSize": 5,
-  "totalItems": 36,
+  "totalItems": 38,
   "totalPages": 8,
   "articles": [
     {
-      "id": "news:rodong-sinmun:ec1799b48fe194b7e61f1ea6",
-      "title": "밤에 아픔이 보다 심해지는 리유 [6면]",
-      "date": "2026-12-04",
-      "snippet": "상식",
-      "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wNC0wNTFAMkAzQEAwQDM2QA==",
+      "id": "news:rodong-sinmun:1404d3182a7d9948084ce388",
+      "title": "열파경보",
+      "date": "2026-12-06",
+      "snippet": "열파경보",
+      "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wNi0wNDdAMkAzQEAwQDM2QA==",
       "mediaType": "article",
       "categories": [
         "important"
@@ -29,7 +29,47 @@
       "hasVideo": false,
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Aec1799b48fe194b7e61f1ea6"
+      "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A1404d3182a7d9948084ce388"
+    },
+    {
+      "id": "news:rodong-sinmun:c0a3c0c701376edaf960289c",
+      "title": "미성년범죄피해 증대",
+      "date": "2026-12-06",
+      "snippet": "미성년범죄피해 증대",
+      "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wNi0wNDhAMkAzQEAwQDM3QA==",
+      "mediaType": "article",
+      "categories": [
+        "important"
+      ],
+      "categoryOrders": {
+        "important": 36
+      },
+      "featuredSections": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "thumbnailUrl": "",
+      "cachedThumbnailUrl": "",
+      "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Ac0a3c0c701376edaf960289c"
+    },
+    {
+      "id": "news:rodong-sinmun:c780f435010bdc41989d3f8e",
+      "title": "사람들의 건강에 좋은 식품 몇가지 [6면]",
+      "date": "2026-12-06",
+      "snippet": "상식",
+      "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wNi0wNDlAMkAzQEAwQDM4QA==",
+      "mediaType": "article",
+      "categories": [
+        "important"
+      ],
+      "categoryOrders": {
+        "important": 37
+      },
+      "featuredSections": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "thumbnailUrl": "",
+      "cachedThumbnailUrl": "",
+      "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Ac780f435010bdc41989d3f8e"
     }
   ]
 }
