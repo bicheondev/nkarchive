@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T00:00:00.000Z",
-  "version": "e93f889447246a0b",
+  "generatedAt": "2026-12-08T00:00:00.000Z",
+  "version": "0672cd5cc1fb3bd4",
   "source": {
     "id": "kcna",
     "name": "조선중앙통신"
@@ -8,20 +8,26 @@
   "section": "domestic",
   "page": 77,
   "pageSize": 5,
-  "totalItems": 4076,
-  "totalPages": 816,
+  "totalItems": 4064,
+  "totalPages": 813,
   "articles": [
     {
-      "id": "news:kcna:45b6fc0e3122932b2805d22a",
-      "title": "평양시안의 여러 경공업공장에서 3단계 학생교복,신발,가방생산 결속",
-      "date": "2026-10-30",
-      "snippet": "(평양 10월 30일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/4937bb919a8e5ae98b0a3f2ab5db2196",
+      "id": "news:kcna:bca7c18e3d21c6195a26609c",
+      "title": "김정식 조선로동당 중앙위원회 제1부부장 담화 발표",
+      "date": "2026-11-02",
+      "snippet": "(평양 11월 2일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/d3799a302750ea6ed802865c824f976d",
       "mediaType": "article",
       "categories": [
+        "important",
+        "document",
+        "foreign",
         "domestic"
       ],
       "categoryOrders": {
+        "important": 44,
+        "document": 10,
+        "foreign": 76,
         "domestic": 380
       },
       "featuredSections": [],
@@ -29,34 +35,36 @@
       "hasVideo": false,
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3A45b6fc0e3122932b2805d22a"
+      "detailUrl": "/news/document?id=news%3Akcna%3Abca7c18e3d21c6195a26609c"
     },
     {
-      "id": "news:kcna:85abe37acc0eb9e3b2706fdf",
-      "title": "절세위인들의 손길아래 정연한 교육체계를 갖춘 종합적인 인재양성기지",
-      "date": "2026-10-30",
-      "snippet": "(평양 10월 30일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/452f017d384bda59a18e6ca560616681",
+      "id": "news:kcna:d4243d97f5890e99cb1692f4",
+      "title": "성,중앙기관들과 각지에서 탄광지원열기 고조",
+      "date": "2026-11-02",
+      "snippet": "(평양 11월 2일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/7386114869577a79131143c83458b9d2",
       "mediaType": "article",
       "categories": [
-        "domestic"
+        "domestic",
+        "social"
       ],
       "categoryOrders": {
-        "domestic": 381
+        "domestic": 381,
+        "social": 54
       },
       "featuredSections": [],
       "hasImage": false,
       "hasVideo": false,
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3A85abe37acc0eb9e3b2706fdf"
+      "detailUrl": "/news/document?id=news%3Akcna%3Ad4243d97f5890e99cb1692f4"
     },
     {
-      "id": "news:kcna:8987b05e26651eb5eb21f069",
-      "title": "류경안과종합병원 창립 10돐을 기념",
-      "date": "2026-10-30",
-      "snippet": "(평양 10월 30일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/78fd40eb68aee0e591531cb952ce8009",
+      "id": "news:kcna:d8c03cc52002d2aeff049143",
+      "title": "밀가공제품의 질제고를 위한 기술혁신경쟁 전개",
+      "date": "2026-11-02",
+      "snippet": "(평양 11월 2일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/941feff2564cdcfe0543f35b84ac5a4d",
       "mediaType": "article",
       "categories": [
         "domestic"
@@ -69,14 +77,14 @@
       "hasVideo": false,
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3A8987b05e26651eb5eb21f069"
+      "detailUrl": "/news/document?id=news%3Akcna%3Ad8c03cc52002d2aeff049143"
     },
     {
-      "id": "news:kcna:f0f6b2dcbd3704ea8f31339e",
-      "title": "전국에네르기부문 과학기술발표회 및 전시회 개막",
-      "date": "2026-10-30",
-      "snippet": "(평양 10월 30일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/6af948f0ffd822aaea5b277c5e6b6f22",
+      "id": "news:kcna:2d348c968763ce12cce5b00c",
+      "title": "산과 바다의 풍치를 다 안고있는 명승지-칠보산",
+      "date": "2026-11-02",
+      "snippet": "(평양 11월 2일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/ad7cc495670e2212dc5ad66767f78f63",
       "mediaType": "article",
       "categories": [
         "domestic"
@@ -85,18 +93,18 @@
         "domestic": 383
       },
       "featuredSections": [],
-      "hasImage": false,
+      "hasImage": true,
       "hasVideo": false,
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3Af0f6b2dcbd3704ea8f31339e"
+      "thumbnailUrl": "http://www.kcna.kp/photo/23d8225646ab33c5fab17c2d98e367c8dbe58eb40c570f782e00f85fd18497e4",
+      "cachedThumbnailUrl": "/data/news/assets/kcna/cd6caf05cc7d732e4befaa47b96d16e35d4b1c562c79d9d39bc0380ee82a90ac.jpg",
+      "detailUrl": "/news/document?id=news%3Akcna%3A2d348c968763ce12cce5b00c"
     },
     {
-      "id": "news:kcna:055870a52fa41c0427f3acb5",
-      "title": "황해북도에서 과학기술활동 전개",
-      "date": "2026-10-30",
-      "snippet": "(평양 10월 30일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/452b0900f61cb1752daf7abdb9e72e34",
+      "id": "news:kcna:474512d79bc7d79b8747b755",
+      "title": "올해에 일떠서는 20개 시,군경공업공장,병원,종합봉사소건설 마감단계에서 추진",
+      "date": "2026-11-01",
+      "snippet": "(평양 11월 1일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/49f50588ba39c1ddf7beca0e3ecd886f",
       "mediaType": "article",
       "categories": [
         "domestic"
@@ -109,7 +117,7 @@
       "hasVideo": false,
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3A055870a52fa41c0427f3acb5"
+      "detailUrl": "/news/document?id=news%3Akcna%3A474512d79bc7d79b8747b755"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T00:00:00.000Z",
-  "version": "e93f889447246a0b",
+  "generatedAt": "2026-12-08T00:00:00.000Z",
+  "version": "0672cd5cc1fb3bd4",
   "source": {
     "id": "kcna",
     "name": "조선중앙통신"
@@ -8,35 +8,37 @@
   "section": "domestic",
   "page": 54,
   "pageSize": 5,
-  "totalItems": 4076,
-  "totalPages": 816,
+  "totalItems": 4064,
+  "totalPages": 813,
   "articles": [
     {
-      "id": "news:kcna:874c015d50451091f76ae049",
-      "title": "김일성종합대학 과학교육사업에서 새로운 전환을 이룩하기 위하여 분발",
-      "date": "2026-11-09",
-      "snippet": "(평양 11월 9일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/6e4e39b5f8bdd4c1a8164971bb644489",
+      "id": "news:kcna:dad768e4f1f59cbeb3f21beb",
+      "title": "박태성 내각총리 여러 부문 사업 현지료해",
+      "date": "2026-11-11",
+      "snippet": "(평양 11월 11일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/c141598abbf77b28c62fe8173a93356d",
       "mediaType": "article",
       "categories": [
+        "important",
         "domestic"
       ],
       "categoryOrders": {
+        "important": 21,
         "domestic": 265
       },
       "featuredSections": [],
-      "hasImage": false,
+      "hasImage": true,
       "hasVideo": false,
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3A874c015d50451091f76ae049"
+      "thumbnailUrl": "http://www.kcna.kp/photo/23d8225646ab33c5fab17c2d98e367c8ffe7789674489697d0c21fd33c6c7e52",
+      "cachedThumbnailUrl": "/data/news/assets/kcna/c05ba775c5a38e3011b5c96e52d62641c4ac2854f11750070089b95466c47cc9.jpg",
+      "detailUrl": "/news/document?id=news%3Akcna%3Adad768e4f1f59cbeb3f21beb"
     },
     {
-      "id": "news:kcna:54981d1643c37aa185aa97d1",
-      "title": "성천군량곡관리소에서 능력이 큰 밀가공공정 새로 확립",
-      "date": "2026-11-09",
-      "snippet": "(평양 11월 9일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/92e6c6dc3ef917ec48b46691393bed6c",
+      "id": "news:kcna:57119b4487e05360a02b1e0a",
+      "title": "우리 나라의 비물질문화유산들--장담그기",
+      "date": "2026-11-11",
+      "snippet": "(평양 11월 11일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/4f1528de0681096d4b2ad7817d947e4a",
       "mediaType": "article",
       "categories": [
         "domestic"
@@ -49,54 +51,62 @@
       "hasVideo": false,
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3A54981d1643c37aa185aa97d1"
+      "detailUrl": "/news/document?id=news%3Akcna%3A57119b4487e05360a02b1e0a"
     },
     {
-      "id": "news:kcna:b673dee5fa749a8be618e751",
-      "title": "조선농업근로자동맹 제10차대회 참가자들을 위한 강습 진행",
-      "date": "2026-11-08",
-      "snippet": "(평양 11월 8일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/0a62e9cffcd520e6970d70746d1ec9b4",
+      "id": "news:kcna:107a2639ed25cb0e3b4fe1ac",
+      "title": "여러 단위에서 대중의 준법의식을 높여주기 위한 사업 활발",
+      "date": "2026-11-11",
+      "snippet": "(평양 11월 11일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/70935817a94e0fa546c20679461bad99",
       "mediaType": "article",
       "categories": [
-        "domestic"
+        "domestic",
+        "social"
       ],
       "categoryOrders": {
-        "domestic": 267
-      },
-      "featuredSections": [],
-      "hasImage": true,
-      "hasVideo": false,
-      "thumbnailUrl": "http://www.kcna.kp/photo/23d8225646ab33c5fab17c2d98e367c8c1d41ad1c79fee2131a1e70bf84a385d",
-      "cachedThumbnailUrl": "/data/news/assets/kcna/e511dd9c3af511e98378cecb28affd59dabe8988407b635fd02483dd55fa13a3.jpg",
-      "detailUrl": "/news/document?id=news%3Akcna%3Ab673dee5fa749a8be618e751"
-    },
-    {
-      "id": "news:kcna:c2a27300bab58ed75dcff1a2",
-      "title": "화성지구 5단계 살림집건설 마감단계에서 추진",
-      "date": "2026-11-08",
-      "snippet": "(평양 11월 8일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/7f0ae90756cf8e5f3c3e6edc9472408a",
-      "mediaType": "article",
-      "categories": [
-        "domestic"
-      ],
-      "categoryOrders": {
-        "domestic": 268
+        "domestic": 267,
+        "social": 42
       },
       "featuredSections": [],
       "hasImage": false,
       "hasVideo": false,
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3Ac2a27300bab58ed75dcff1a2"
+      "detailUrl": "/news/document?id=news%3Akcna%3A107a2639ed25cb0e3b4fe1ac"
     },
     {
-      "id": "news:kcna:457f07c647ef580bab87e15e",
-      "title": "황해북도에서 교육부문을 지원",
-      "date": "2026-11-08",
-      "snippet": "(평양 11월 8일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/9dc7785f87a6c5fc441bf31b6e04331d",
+      "id": "news:kcna:fa99b21dcdbec8dea7a8fffe",
+      "title": "조선민주주의인민공화국 외무성 일본연구소 정책실장 담화 발표",
+      "date": "2026-11-10",
+      "snippet": "(평양 11월 10일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/89f505646590e717f675978635ed5b1e",
+      "mediaType": "article",
+      "categories": [
+        "important",
+        "document",
+        "domestic"
+      ],
+      "categoryOrders": {
+        "important": 22,
+        "document": 4,
+        "domestic": 268
+      },
+      "featuredSections": [
+        "document"
+      ],
+      "hasImage": false,
+      "hasVideo": false,
+      "thumbnailUrl": "",
+      "cachedThumbnailUrl": "",
+      "detailUrl": "/news/document?id=news%3Akcna%3Afa99b21dcdbec8dea7a8fffe"
+    },
+    {
+      "id": "news:kcna:e6a7a4df864f53401a6bd971",
+      "title": "남포시안의 공장,기업소들에서 대중운동의 위력으로 설비관리를 개선",
+      "date": "2026-11-10",
+      "snippet": "(평양 11월 10일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/fa00e1d8167e9e679a10f23b447b43e8",
       "mediaType": "article",
       "categories": [
         "domestic"
@@ -109,7 +119,7 @@
       "hasVideo": false,
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3A457f07c647ef580bab87e15e"
+      "detailUrl": "/news/document?id=news%3Akcna%3Ae6a7a4df864f53401a6bd971"
     }
   ]
 }

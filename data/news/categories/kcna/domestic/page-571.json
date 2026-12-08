@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T00:00:00.000Z",
-  "version": "e93f889447246a0b",
+  "generatedAt": "2026-12-08T00:00:00.000Z",
+  "version": "0672cd5cc1fb3bd4",
   "source": {
     "id": "kcna",
     "name": "조선중앙통신"
@@ -8,24 +8,46 @@
   "section": "domestic",
   "page": 571,
   "pageSize": 5,
-  "totalItems": 4076,
-  "totalPages": 816,
+  "totalItems": 4064,
+  "totalPages": 813,
   "articles": [
     {
-      "id": "news:kcna:e865690581137f0069ea4650",
-      "title": "경애하는 김정은동지께서 벨라루씨공화국 대통령에게 답전을 보내시였다",
-      "date": "2026-03-31",
-      "snippet": "(평양 3월 31일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/13645b8db7e44a81c63e4d1d8e1691d5",
+      "id": "news:kcna:3aa0ceec25c4c4a92c4ac4bd",
+      "title": "2026년 4월 2일 신문개관",
+      "date": "2026-04-02",
+      "snippet": "(평양 4월 2일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/4da47bf750aff593a086fb057d6ecc0b",
+      "mediaType": "article",
+      "categories": [
+        "domestic"
+      ],
+      "categoryOrders": {
+        "domestic": 2850
+      },
+      "featuredSections": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "thumbnailUrl": "",
+      "cachedThumbnailUrl": "",
+      "detailUrl": "/news/document?id=news%3Akcna%3A3aa0ceec25c4c4a92c4ac4bd"
+    },
+    {
+      "id": "news:kcna:9013a2dbf99563c4130fe5c7",
+      "title": "조선민주주의인민공화국 외무성 대변인 담화 발표",
+      "date": "2026-04-02",
+      "snippet": "(평양 4월 2일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/66891ec109a97429dc60437af1cb5402",
       "mediaType": "article",
       "categories": [
         "important",
+        "document",
         "foreign",
         "domestic"
       ],
       "categoryOrders": {
-        "important": 361,
-        "foreign": 552,
+        "important": 358,
+        "document": 64,
+        "foreign": 554,
         "domestic": 2851
       },
       "featuredSections": [],
@@ -33,97 +55,71 @@
       "hasVideo": false,
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3Ae865690581137f0069ea4650"
+      "detailUrl": "/news/document?id=news%3Akcna%3A9013a2dbf99563c4130fe5c7"
     },
     {
-      "id": "news:kcna:aa03ad5a7ef22716a081410e",
-      "title": "조선민주주의인민공화국 외무상 최선희동지가 로씨야 따쓰통신사대표단을 만났다",
-      "date": "2026-03-31",
-      "snippet": "(평양 3월 31일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/d30e66014ae6345fdeb20edcd150aeba",
+      "id": "news:kcna:6f4ea9dc139d3155d79f65fd",
+      "title": "경애하는 김정은동지께서 최고인민회의 제15기 제1차회의에서 하신 력사적인 시정연설에 제시된 강령적과업관철을 위한 내각당위원회 전원회의 확대회의 진행",
+      "date": "2026-04-02",
+      "snippet": "(평양 4월 2일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/9c4b6bf2203d6fc0410669a70b3697b3",
       "mediaType": "article",
       "categories": [
-        "important",
-        "foreign",
         "domestic"
       ],
       "categoryOrders": {
-        "important": 362,
-        "foreign": 553,
         "domestic": 2852
-      },
-      "featuredSections": [],
-      "hasImage": true,
-      "hasVideo": false,
-      "thumbnailUrl": "http://www.kcna.kp/photo/485f3f15eae711e58c90d26735471e60c17ab1808c1631a2d9f108fd6a33a11f",
-      "cachedThumbnailUrl": "/data/news/assets/kcna/f805f5487dc4b3e2cc651f6d38910646b0b1b2d8e8cfb6e4776a8148720b8b6d.jpg",
-      "detailUrl": "/news/document?id=news%3Akcna%3Aaa03ad5a7ef22716a081410e"
-    },
-    {
-      "id": "news:kcna:6a170873ce12806801faef67",
-      "title": "조용원동지가 로씨야 따쓰통신사대표단을 만났다",
-      "date": "2026-03-31",
-      "snippet": "(평양 3월 31일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/8feb5b67e9d40021eb718f73779d75a1",
-      "mediaType": "article",
-      "categories": [
-        "important",
-        "foreign",
-        "domestic"
-      ],
-      "categoryOrders": {
-        "important": 363,
-        "foreign": 554,
-        "domestic": 2853
-      },
-      "featuredSections": [],
-      "hasImage": true,
-      "hasVideo": false,
-      "thumbnailUrl": "http://www.kcna.kp/photo/485f3f15eae711e58c90d26735471e602cc10535815c84a0f1dd525d399d901d",
-      "cachedThumbnailUrl": "/data/news/assets/kcna/a3b5d5ce1f6aa963d8d0424ab16f860757346867a8394d3ac697b3f5e83bdbcd.jpg",
-      "detailUrl": "/news/document?id=news%3Akcna%3A6a170873ce12806801faef67"
-    },
-    {
-      "id": "news:kcna:8be47972afbbbcbb2ae517aa",
-      "title": "로씨야 따쓰통신사대표단 만경대 방문,여러곳 참관",
-      "date": "2026-03-31",
-      "snippet": "(평양 3월 31일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/5fe4ee0e84365a63312918ed3ad8e6e8",
-      "mediaType": "article",
-      "categories": [
-        "foreign",
-        "domestic"
-      ],
-      "categoryOrders": {
-        "foreign": 555,
-        "domestic": 2854
-      },
-      "featuredSections": [],
-      "hasImage": true,
-      "hasVideo": false,
-      "thumbnailUrl": "http://www.kcna.kp/photo/485f3f15eae711e58c90d26735471e602c229eca410a7831085472835f773aea",
-      "cachedThumbnailUrl": "/data/news/assets/kcna/b1f3fafd6c65f536fd50df4b9718d88c72fa23ce3561ca4ad59ec9819dc376fb.jpg",
-      "detailUrl": "/news/document?id=news%3Akcna%3A8be47972afbbbcbb2ae517aa"
-    },
-    {
-      "id": "news:kcna:2504c4b666b4d4f2314475c1",
-      "title": "모란봉제1중학교에서 지난 70여년간 수많은 새 교수방법 창조도입,교육의 현대화,정보화 추진",
-      "date": "2026-03-31",
-      "snippet": "(평양 3월 31일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/a47cf2a25b4d50b4d668020f067866ad",
-      "mediaType": "article",
-      "categories": [
-        "domestic"
-      ],
-      "categoryOrders": {
-        "domestic": 2855
       },
       "featuredSections": [],
       "hasImage": false,
       "hasVideo": false,
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3A2504c4b666b4d4f2314475c1"
+      "detailUrl": "/news/document?id=news%3Akcna%3A6f4ea9dc139d3155d79f65fd"
+    },
+    {
+      "id": "news:kcna:9241d83941d4c01a4400767c",
+      "title": "경애하는 김정은동지께 이란이슬람공화국 특명전권대사가 꽃바구니와 축하편지를 드리였다",
+      "date": "2026-04-02",
+      "snippet": "(평양 4월 2일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/58c945061bda4a3ab74b81f4cbb8d3f5",
+      "mediaType": "article",
+      "categories": [
+        "important",
+        "foreign",
+        "domestic"
+      ],
+      "categoryOrders": {
+        "important": 359,
+        "foreign": 555,
+        "domestic": 2853
+      },
+      "featuredSections": [],
+      "hasImage": true,
+      "hasVideo": false,
+      "thumbnailUrl": "http://www.kcna.kp/photo/41d17f9a68e32a3cbaa859697e8a1b66b4252e19b42b8d6b29b4504aac1b055c",
+      "cachedThumbnailUrl": "/data/news/assets/kcna/808c6835001b0d01cd06a93264ad7fdb82ae715aacec7373cf6121b6fb4e88ce.jpg",
+      "detailUrl": "/news/document?id=news%3Akcna%3A9241d83941d4c01a4400767c"
+    },
+    {
+      "id": "news:kcna:9550bf0c40c3dc3c95cb1da6",
+      "title": "전국의 대학,학교들에서 2026년 새 학년도 시작,개학모임 진행",
+      "date": "2026-04-02",
+      "snippet": "(평양 4월 2일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/377447c700808ebab6fd3481736ddd97",
+      "mediaType": "article",
+      "categories": [
+        "domestic"
+      ],
+      "categoryOrders": {
+        "domestic": 2854
+      },
+      "featuredSections": [],
+      "hasImage": true,
+      "hasVideo": false,
+      "thumbnailUrl": "http://www.kcna.kp/photo/e257504411348c523ea5c40091bc767893272d01b21b045a263fd01be123bddd",
+      "cachedThumbnailUrl": "/data/news/assets/kcna/cf017dbec187310075ab8b6583b1b321387bc812919674211fccee4d7403d723.jpg",
+      "detailUrl": "/news/document?id=news%3Akcna%3A9550bf0c40c3dc3c95cb1da6"
     }
   ]
 }

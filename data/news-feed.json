@@ -1,62 +1,128 @@
 {
-  "generatedAt": "2026-12-07T00:00:00.000Z",
-  "version": "e93f889447246a0b",
+  "generatedAt": "2026-12-08T00:00:00.000Z",
+  "version": "0672cd5cc1fb3bd4",
   "sources": {
     "kcna": {
       "id": "kcna",
       "name": "조선중앙통신",
-      "totalItems": 8552,
+      "totalItems": 8521,
       "categoryCounts": {
-        "leadership": 223,
-        "important": 540,
-        "international": 2782,
-        "photo": 921,
+        "leadership": 222,
+        "important": 537,
+        "international": 2772,
+        "photo": 914,
         "anecdote": 105,
         "document": 92,
-        "foreign": 735,
-        "video": 238,
+        "foreign": 738,
+        "video": 237,
         "memory": 212,
-        "domestic": 4076,
-        "social": 624
+        "domestic": 4064,
+        "social": 620
       },
       "articles": [
         {
-          "id": "news:kcna:17fc148f5872ee573c727340",
-          "title": "국제장애자의 날 기념모임 진행",
-          "date": "2026-12-04",
-          "snippet": "(평양 12월 4일발 조선중앙통신)",
-          "url": "http://www.kcna.kp/kp/article/detail/4be7a5a3e0ee52d1831fb418e88ba8eb",
+          "id": "news:kcna:3e4f205efe9d26c116aa4865",
+          "title": "조선중앙통신사창립 80돐에 즈음하여 총련 조선통신사에서 축전을 보내여왔다",
+          "date": "2026-12-08",
+          "snippet": "(평양 12월 8일발 조선중앙통신)",
+          "url": "http://www.kcna.kp/kp/article/detail/9b708d2e98182332239fbb1c891803b6",
           "mediaType": "article",
           "categories": [
-            "domestic",
-            "social"
+            "international"
           ],
           "categoryOrders": {
-            "domestic": 1,
-            "social": 0
+            "international": 0
           },
           "featuredSections": [
-            "domestic",
-            "social"
+            "international"
           ],
-          "hasImage": true,
+          "hasImage": false,
           "hasVideo": false,
-          "thumbnailUrl": "http://www.kcna.kp/photo/a4eb7a362b07b779fa7b7a39791bbf5da295635be2ec38eb451fc205acab530c",
-          "cachedThumbnailUrl": "/data/news/assets/kcna/95de0683e234d8b0470d30a0c1ea87f98d0eed73b9dfc5f9c30be68d9d45b465.jpg",
-          "detailUrl": "/news/document?id=news%3Akcna%3A17fc148f5872ee573c727340"
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Akcna%3A3e4f205efe9d26c116aa4865"
         },
         {
-          "id": "news:kcna:4784a2e5c16a7ca2ee98e50a",
-          "title": "순천화학련합기업소 영양액비료공장에서 비료생산성과 확대",
-          "date": "2026-12-04",
-          "snippet": "(평양 12월 4일발 조선중앙통신)",
-          "url": "http://www.kcna.kp/kp/article/detail/16a437fd77d40f12de9899e367f126f6",
+          "id": "news:kcna:4a105bb565ac3ec4365efcbd",
+          "title": "장수산의 력사유적-현암",
+          "date": "2026-12-08",
+          "snippet": "장수산의 력사유적-현암",
+          "url": "http://www.kcna.kp/kp/video/detail/7198cf165f4cf9e5b6badb72a34afe7a",
+          "mediaType": "article",
+          "categories": [
+            "video"
+          ],
+          "categoryOrders": {
+            "video": 0
+          },
+          "featuredSections": [
+            "video"
+          ],
+          "hasImage": true,
+          "hasVideo": true,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "/data/news/assets/kcna/fc07e80ed072c51be2a1ca1fb3540fe5a51714e968818cd3f33152a5c819859d.jpg",
+          "detailUrl": "/news/document?id=news%3Akcna%3A4a105bb565ac3ec4365efcbd"
+        },
+        {
+          "id": "news:kcna:4cc6ccaff20d20c13b765c71",
+          "title": "조선로동당 중앙위원회 비서 조용원동지가 전로씨야정당 《통일로씨야》위원장에게 축전을 보내였다",
+          "date": "2026-12-08",
+          "snippet": "(평양 12월 8일발 조선중앙통신)",
+          "url": "http://www.kcna.kp/kp/article/detail/2162808304be60af3a26589f1b08ffeb",
+          "mediaType": "article",
+          "categories": [
+            "foreign",
+            "domestic"
+          ],
+          "categoryOrders": {
+            "foreign": 0,
+            "domestic": 0
+          },
+          "featuredSections": [
+            "foreign",
+            "domestic"
+          ],
+          "hasImage": false,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Akcna%3A4cc6ccaff20d20c13b765c71"
+        },
+        {
+          "id": "news:kcna:4f4761df265469aca05a8f0a",
+          "title": "평안북도간석지건설종합기업소에서 일해간석지 1차물막이공사 결속",
+          "date": "2026-12-08",
+          "snippet": "평안북도간석지건설종합기업소에서 일해간석지 1차물막이공사 결속",
+          "url": "http://www.kcna.kp/kp/video/detail/a329c414c7fbb623083a0a3da4fcebb8",
+          "mediaType": "article",
+          "categories": [
+            "video"
+          ],
+          "categoryOrders": {
+            "video": 1
+          },
+          "featuredSections": [
+            "video"
+          ],
+          "hasImage": true,
+          "hasVideo": true,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "/data/news/assets/kcna/08ebdc66846b4a2353cd72376a1baf5f64e60fb7c6f087f843a6f748706114a6.jpg",
+          "detailUrl": "/news/document?id=news%3Akcna%3A4f4761df265469aca05a8f0a"
+        },
+        {
+          "id": "news:kcna:fba882bc1755894a990ca2e3",
+          "title": "우리 나라의 천연기념물--이천영웅은행나무",
+          "date": "2026-12-08",
+          "snippet": "(평양 12월 8일발 조선중앙통신)",
+          "url": "http://www.kcna.kp/kp/article/detail/389608c8f0484bb8536c5ea8cc1cce34",
           "mediaType": "article",
           "categories": [
             "domestic"
           ],
           "categoryOrders": {
-            "domestic": 0
+            "domestic": 1
           },
           "featuredSections": [
             "domestic"
@@ -65,14 +131,36 @@
           "hasVideo": false,
           "thumbnailUrl": "",
           "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Akcna%3A4784a2e5c16a7ca2ee98e50a"
+          "detailUrl": "/news/document?id=news%3Akcna%3Afba882bc1755894a990ca2e3"
         },
         {
-          "id": "news:kcna:60977d1fd697864b27ec1f97",
-          "title": "국제장애자의 날 기념모임 진행",
-          "date": "2026-12-04",
-          "snippet": "국제장애자의 날 기념모임 진행",
-          "url": "http://www.kcna.kp/kp/gallery/detail/99226044f151258f0cd500c8e9c3916f",
+          "id": "news:kcna:c4389528cced1cd01acc4898",
+          "title": "국토환경보호성 중앙양묘장에서 나무모생산을 늘이기 위한 물질기술적토대 마련",
+          "date": "2026-12-08",
+          "snippet": "(평양 12월 8일발 조선중앙통신)",
+          "url": "http://www.kcna.kp/kp/article/detail/288cdb7af1fae297a1e724ba5b21e45c",
+          "mediaType": "article",
+          "categories": [
+            "domestic"
+          ],
+          "categoryOrders": {
+            "domestic": 2
+          },
+          "featuredSections": [
+            "domestic"
+          ],
+          "hasImage": false,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Akcna%3Ac4389528cced1cd01acc4898"
+        },
+        {
+          "id": "news:kcna:1223ea763e670909ec693592",
+          "title": "인민의 행복의 웃음소리 울려퍼지는 양덕온천문화휴양지",
+          "date": "2026-12-07",
+          "snippet": "인민의 행복의 웃음소리 울려퍼지는 양덕온천문화휴양지",
+          "url": "http://www.kcna.kp/kp/gallery/detail/b64c0b5e3367b8917e3ffe509124e520",
           "mediaType": "article",
           "categories": [
             "photo"
@@ -85,9 +173,397 @@
           ],
           "hasImage": true,
           "hasVideo": false,
-          "thumbnailUrl": "http://www.kcna.kp/photo/a4eb7a362b07b779fa7b7a39791bbf5da295635be2ec38eb451fc205acab530c",
-          "cachedThumbnailUrl": "/data/news/assets/kcna/95de0683e234d8b0470d30a0c1ea87f98d0eed73b9dfc5f9c30be68d9d45b465.jpg",
-          "detailUrl": "/news/document?id=news%3Akcna%3A60977d1fd697864b27ec1f97"
+          "thumbnailUrl": "http://www.kcna.kp/photo/a4eb7a362b07b779fa7b7a39791bbf5d584228f66c7d8f0c957b8b579aeae692",
+          "cachedThumbnailUrl": "/data/news/assets/kcna/02b14e84f7834c8045ae97ac55b0922924f5207a105e01de088c6f32e39d70b4.jpg",
+          "detailUrl": "/news/document?id=news%3Akcna%3A1223ea763e670909ec693592"
+        },
+        {
+          "id": "news:kcna:cb8cad49f3719a3119023f93",
+          "title": "깊이 마음쓰신 지하전동차 의장품문제",
+          "date": "2026-12-07",
+          "snippet": "경애하는 김정은동지께서는 2015년 11월 어느날 새로 만든 지하전동차의 시운전이 진행되는 곳에 나오시였다.",
+          "url": "http://www.kcna.kp/kp/article/detail/c99e977d63c18b27c9bb01c6024509a1",
+          "mediaType": "article",
+          "categories": [
+            "anecdote"
+          ],
+          "categoryOrders": {
+            "anecdote": 0
+          },
+          "featuredSections": [
+            "anecdote"
+          ],
+          "hasImage": false,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Akcna%3Acb8cad49f3719a3119023f93"
+        },
+        {
+          "id": "news:kcna:d7d3074ce87c978b3f16f013",
+          "title": "함경북도 청진시의 백살장수자가 은정어린 생일상을 받아안았다",
+          "date": "2026-12-07",
+          "snippet": "(평양 12월 7일발 조선중앙통신)",
+          "url": "http://www.kcna.kp/kp/article/detail/f1cd5ecb7407cb984f4f89fee25a8f4b",
+          "mediaType": "article",
+          "categories": [
+            "domestic",
+            "social"
+          ],
+          "categoryOrders": {
+            "domestic": 6,
+            "social": 0
+          },
+          "featuredSections": [
+            "social"
+          ],
+          "hasImage": false,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Akcna%3Ad7d3074ce87c978b3f16f013"
+        },
+        {
+          "id": "news:kcna:801a80a1d34ec490ce2d17ad",
+          "title": "조선민주주의인민공화국 정부대표단 로씨야련방을 방문하고 귀국",
+          "date": "2026-12-07",
+          "snippet": "(평양 12월 7일발 조선중앙통신)",
+          "url": "http://www.kcna.kp/kp/article/detail/a2e85865337a072b01b1e07d3a68d811",
+          "mediaType": "article",
+          "categories": [
+            "foreign",
+            "domestic"
+          ],
+          "categoryOrders": {
+            "foreign": 1,
+            "domestic": 9
+          },
+          "featuredSections": [
+            "foreign"
+          ],
+          "hasImage": false,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Akcna%3A801a80a1d34ec490ce2d17ad"
+        },
+        {
+          "id": "news:kcna:836e7ce95fab518051693113",
+          "title": "인민의 행복의 웃음소리 울려퍼지는 양덕온천문화휴양지",
+          "date": "2026-12-07",
+          "snippet": "(평양 12월 7일발 조선중앙통신)",
+          "url": "http://www.kcna.kp/kp/article/detail/eaaacf4148e6aa1c1408c417ff3b52b8",
+          "mediaType": "article",
+          "categories": [
+            "domestic",
+            "social"
+          ],
+          "categoryOrders": {
+            "domestic": 10,
+            "social": 1
+          },
+          "featuredSections": [
+            "social"
+          ],
+          "hasImage": true,
+          "hasVideo": false,
+          "thumbnailUrl": "http://www.kcna.kp/photo/a4eb7a362b07b779fa7b7a39791bbf5d584228f66c7d8f0c957b8b579aeae692",
+          "cachedThumbnailUrl": "/data/news/assets/kcna/02b14e84f7834c8045ae97ac55b0922924f5207a105e01de088c6f32e39d70b4.jpg",
+          "detailUrl": "/news/document?id=news%3Akcna%3A836e7ce95fab518051693113"
+        },
+        {
+          "id": "news:kcna:cfd165a51e977ac8d5308aa2",
+          "title": "로씨야와 벨라루씨 나토의 긴장격화책동에 우려",
+          "date": "2026-12-07",
+          "snippet": "(평양 12월 7일발 조선중앙통신)",
+          "url": "http://www.kcna.kp/kp/article/detail/24157e320d6d645800a7f6ff79a4a3fe",
+          "mediaType": "article",
+          "categories": [
+            "international"
+          ],
+          "categoryOrders": {
+            "international": 1
+          },
+          "featuredSections": [
+            "international"
+          ],
+          "hasImage": false,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Akcna%3Acfd165a51e977ac8d5308aa2"
+        },
+        {
+          "id": "news:kcna:537966b58a521408605d23b3",
+          "title": "우리의 태권도 인류의 대표적인 비물질문화유산으로 등록",
+          "date": "2026-12-07",
+          "snippet": "(평양 12월 7일발 조선중앙통신)",
+          "url": "http://www.kcna.kp/kp/article/detail/ffa08d933b893f942e2e9ef27b4d88a9",
+          "mediaType": "article",
+          "categories": [
+            "domestic"
+          ],
+          "categoryOrders": {
+            "domestic": 3
+          },
+          "featuredSections": [
+            "domestic"
+          ],
+          "hasImage": false,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Akcna%3A537966b58a521408605d23b3"
+        },
+        {
+          "id": "news:kcna:a9483e30885421bf0b6c6c0d",
+          "title": "체육연구원에서 40여건의 연구성과 이룩",
+          "date": "2026-12-07",
+          "snippet": "(평양 12월 7일발 조선중앙통신)",
+          "url": "http://www.kcna.kp/kp/article/detail/38711e92b7cb6750efaba001da5a3eaf",
+          "mediaType": "article",
+          "categories": [
+            "domestic"
+          ],
+          "categoryOrders": {
+            "domestic": 4
+          },
+          "featuredSections": [
+            "domestic"
+          ],
+          "hasImage": false,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Akcna%3Aa9483e30885421bf0b6c6c0d"
+        },
+        {
+          "id": "news:kcna:f5e04bea11bcdaeaca95ee70",
+          "title": "다시 작성된 초등의무교육실시계획안",
+          "date": "2026-12-06",
+          "snippet": "1948년 봄에 있은 일이다.",
+          "url": "http://www.kcna.kp/kp/article/detail/698c60ea19433ff46c126ec1fd10c364",
+          "mediaType": "article",
+          "categories": [
+            "memory"
+          ],
+          "categoryOrders": {
+            "memory": 0
+          },
+          "featuredSections": [
+            "memory"
+          ],
+          "hasImage": false,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Akcna%3Af5e04bea11bcdaeaca95ee70"
+        },
+        {
+          "id": "news:kcna:124af5b3c4a325a8ad788901",
+          "title": "조선중앙통신사창립 80돐에 즈음하여 여러 나라 통신사들에서 축전을 보내여왔다",
+          "date": "2026-12-06",
+          "snippet": "(평양 12월 6일발 조선중앙통신)",
+          "url": "http://www.kcna.kp/kp/article/detail/f000591da7198e85a8317ab370073526",
+          "mediaType": "article",
+          "categories": [
+            "international",
+            "foreign"
+          ],
+          "categoryOrders": {
+            "international": 6,
+            "foreign": 2
+          },
+          "featuredSections": [
+            "foreign"
+          ],
+          "hasImage": false,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Akcna%3A124af5b3c4a325a8ad788901"
+        },
+        {
+          "id": "news:kcna:6c7264e0f2352c5763a20f2f",
+          "title": "박태성동지 라오스인민민주주의공화국 정부 수상에게 축전",
+          "date": "2026-12-06",
+          "snippet": "(평양 12월 6일발 조선중앙통신)",
+          "url": "http://www.kcna.kp/kp/article/detail/60c335fa70ba9ec6a150651ca2a39f00",
+          "mediaType": "article",
+          "categories": [
+            "foreign",
+            "domestic"
+          ],
+          "categoryOrders": {
+            "foreign": 3,
+            "domestic": 15
+          },
+          "featuredSections": [
+            "foreign"
+          ],
+          "hasImage": false,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Akcna%3A6c7264e0f2352c5763a20f2f"
+        },
+        {
+          "id": "news:kcna:266c43f4d501bafeaf94b958",
+          "title": "우리 나라 외무상 라오스인민민주주의공화국 정부 부수상 겸 외무상에게 축전",
+          "date": "2026-12-06",
+          "snippet": "(평양 12월 6일발 조선중앙통신)",
+          "url": "http://www.kcna.kp/kp/article/detail/bb640ccfba2673f505e130961e215036",
+          "mediaType": "article",
+          "categories": [
+            "foreign",
+            "domestic"
+          ],
+          "categoryOrders": {
+            "foreign": 4,
+            "domestic": 16
+          },
+          "featuredSections": [
+            "foreign"
+          ],
+          "hasImage": false,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Akcna%3A266c43f4d501bafeaf94b958"
+        },
+        {
+          "id": "news:kcna:7ea6c5fc288904eea76675a6",
+          "title": "품질경쟁,개발경쟁을 적극화하고있는 삼지연감자가루생산공장",
+          "date": "2026-12-05",
+          "snippet": "품질경쟁,개발경쟁을 적극화하고있는 삼지연감자가루생산공장",
+          "url": "http://www.kcna.kp/kp/gallery/detail/961fcbc2eee9a9f22e49ea22a8cd23f7",
+          "mediaType": "article",
+          "categories": [
+            "photo"
+          ],
+          "categoryOrders": {
+            "photo": 1
+          },
+          "featuredSections": [
+            "photo"
+          ],
+          "hasImage": true,
+          "hasVideo": false,
+          "thumbnailUrl": "http://www.kcna.kp/photo/a4eb7a362b07b779fa7b7a39791bbf5d470933135353de0f6af96adc5305d578",
+          "cachedThumbnailUrl": "/data/news/assets/kcna/91a488e03dbc26951ed7dfff544b2ae38f7f32990640f41e4c797c552f63c1b7.jpg",
+          "detailUrl": "/news/document?id=news%3Akcna%3A7ea6c5fc288904eea76675a6"
+        },
+        {
+          "id": "news:kcna:efe0d81eb5b6226116a52052",
+          "title": "통속적인 말씀에 담으신 뜻",
+          "date": "2026-12-05",
+          "snippet": "경애하는 김정은동지께서 2016년 10월 어느날 만경대혁명사적지기념품공장을 찾으시였을 때의 일이다.",
+          "url": "http://www.kcna.kp/kp/article/detail/5e928ac0562f9236c9a42dad52c71df3",
+          "mediaType": "article",
+          "categories": [
+            "anecdote"
+          ],
+          "categoryOrders": {
+            "anecdote": 1
+          },
+          "featuredSections": [
+            "anecdote"
+          ],
+          "hasImage": false,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Akcna%3Aefe0d81eb5b6226116a52052"
+        },
+        {
+          "id": "news:kcna:0a64c278306973426b9b4738",
+          "title": "《김정일전집》 제74권 출판",
+          "date": "2026-12-05",
+          "snippet": "《김정일전집》 제74권 출판",
+          "url": "http://www.kcna.kp/kp/gallery/detail/807169e99c74e051a158e6ad393df282",
+          "mediaType": "article",
+          "categories": [
+            "photo"
+          ],
+          "categoryOrders": {
+            "photo": 2
+          },
+          "featuredSections": [
+            "photo"
+          ],
+          "hasImage": true,
+          "hasVideo": false,
+          "thumbnailUrl": "http://www.kcna.kp/photo/a4eb7a362b07b779fa7b7a39791bbf5d0e0060b7a0107a04e015667367c07b9e",
+          "cachedThumbnailUrl": "/data/news/assets/kcna/ac4260307600e3e5529048c80d98ad95a4eece1cc6edbef1a7dc1bb0e25d44cb.jpg",
+          "detailUrl": "/news/document?id=news%3Akcna%3A0a64c278306973426b9b4738"
+        },
+        {
+          "id": "news:kcna:19bed0c32ac083364d172053",
+          "title": "평양시안의 청년동맹일군들과 학생소년들 화성지구 5단계 건설장에서 경제선동활동 진행",
+          "date": "2026-12-05",
+          "snippet": "(평양 12월 5일발 조선중앙통신)",
+          "url": "http://www.kcna.kp/kp/article/detail/9e623821781125084d23f60025b32108",
+          "mediaType": "article",
+          "categories": [
+            "domestic",
+            "social"
+          ],
+          "categoryOrders": {
+            "domestic": 26,
+            "social": 2
+          },
+          "featuredSections": [
+            "social"
+          ],
+          "hasImage": false,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Akcna%3A19bed0c32ac083364d172053"
+        },
+        {
+          "id": "news:kcna:c085ac6b6d016d7c98143835",
+          "title": "중요대상건설장들에 보낼 건재품생산에서 혁신",
+          "date": "2026-12-05",
+          "snippet": "중요대상건설장들에 보낼 건재품생산에서 혁신",
+          "url": "http://www.kcna.kp/kp/video/detail/b4d076896368348d53622932b678fe2e",
+          "mediaType": "article",
+          "categories": [
+            "video"
+          ],
+          "categoryOrders": {
+            "video": 2
+          },
+          "featuredSections": [
+            "video"
+          ],
+          "hasImage": true,
+          "hasVideo": true,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "/data/news/assets/kcna/4d4af4a5c423f130f2f8d0e980f9b9bc6100e98c8c10fb6a2cc58b6d896dd3e9.jpg",
+          "detailUrl": "/news/document?id=news%3Akcna%3Ac085ac6b6d016d7c98143835"
+        },
+        {
+          "id": "news:kcna:f38b2bd9612b32d908c46b38",
+          "title": "조선중앙통신사 창립 80돐을 기념",
+          "date": "2026-12-05",
+          "snippet": "조선중앙통신사 창립 80돐을 기념",
+          "url": "http://www.kcna.kp/kp/gallery/detail/70e4eb84dcfd1f177210521a4e08bd2e",
+          "mediaType": "article",
+          "categories": [
+            "photo"
+          ],
+          "categoryOrders": {
+            "photo": 3
+          },
+          "featuredSections": [
+            "photo"
+          ],
+          "hasImage": true,
+          "hasVideo": false,
+          "thumbnailUrl": "http://www.kcna.kp/photo/a4eb7a362b07b779fa7b7a39791bbf5da6979864b0cf0404dbda1e98cfeb977a",
+          "cachedThumbnailUrl": "/data/news/assets/kcna/4cc3e4b1339e8a90664ac460ea221c8b6919fb8f92f2ea1f094a7b503791b4ed.jpg",
+          "detailUrl": "/news/document?id=news%3Akcna%3Af38b2bd9612b32d908c46b38"
         },
         {
           "id": "news:kcna:8cdeff2935f39e3e48765ecc",
@@ -112,99 +588,6 @@
           "detailUrl": "/news/document?id=news%3Akcna%3A8cdeff2935f39e3e48765ecc"
         },
         {
-          "id": "news:kcna:99c20257ca6d8d8c28b3b24d",
-          "title": "중국에서 위성 발사",
-          "date": "2026-12-04",
-          "snippet": "(베이징 12월 3일발 조선중앙통신)",
-          "url": "http://www.kcna.kp/kp/article/detail/ea50be821fc068719b3da77f620727e2",
-          "mediaType": "article",
-          "categories": [
-            "international"
-          ],
-          "categoryOrders": {
-            "international": 0
-          },
-          "featuredSections": [
-            "international"
-          ],
-          "hasImage": false,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Akcna%3A99c20257ca6d8d8c28b3b24d"
-        },
-        {
-          "id": "news:kcna:ab0366f15914ebdc1c4ed4a0",
-          "title": "집주인에게 되돌려진 닭과 닭알광주리",
-          "date": "2026-12-04",
-          "snippet": "위대한 수령 김일성동지께서 지난 조국해방전쟁시기 고산진의 수수한 농가에 계시면서 사업하시던 1950년 11월 어느날 밤이였다.",
-          "url": "http://www.kcna.kp/kp/article/detail/17a2712b1c14bdbb5294492be64ed788",
-          "mediaType": "article",
-          "categories": [
-            "memory"
-          ],
-          "categoryOrders": {
-            "memory": 0
-          },
-          "featuredSections": [
-            "memory"
-          ],
-          "hasImage": false,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Akcna%3Aab0366f15914ebdc1c4ed4a0"
-        },
-        {
-          "id": "news:kcna:d241bacc68be3c3b7b9eb1fb",
-          "title": "우리 나라 특명전권대사 나이제리아련방공화국 대통령에게 신임장을 봉정",
-          "date": "2026-12-04",
-          "snippet": "(평양 12월 4일발 조선중앙통신)",
-          "url": "http://www.kcna.kp/kp/article/detail/202958107b20a73b2bd9165724e5f992",
-          "mediaType": "article",
-          "categories": [
-            "international",
-            "foreign"
-          ],
-          "categoryOrders": {
-            "international": 1,
-            "foreign": 0
-          },
-          "featuredSections": [
-            "international",
-            "foreign"
-          ],
-          "hasImage": false,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Akcna%3Ad241bacc68be3c3b7b9eb1fb"
-        },
-        {
-          "id": "news:kcna:61041a6cabafe22cd88e3919",
-          "title": "평양시 녀맹원들 흑령탄광에서 경제선동활동 진행",
-          "date": "2026-12-04",
-          "snippet": "(평양 12월 4일발 조선중앙통신)",
-          "url": "http://www.kcna.kp/kp/article/detail/b7cdfcc215b285e68501e73ee807f51a",
-          "mediaType": "article",
-          "categories": [
-            "domestic",
-            "social"
-          ],
-          "categoryOrders": {
-            "domestic": 6,
-            "social": 1
-          },
-          "featuredSections": [
-            "social"
-          ],
-          "hasImage": false,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Akcna%3A61041a6cabafe22cd88e3919"
-        },
-        {
           "id": "news:kcna:a036441e86b261846173ef97",
           "title": "경애하는 김정은동지께서 중화인민공화국에 대한 방문을 마치시고 천진을 출발하시였다",
           "date": "2026-12-04",
@@ -225,6 +608,28 @@
           "thumbnailUrl": "http://www.kcna.kp/photo/a4eb7a362b07b779fa7b7a39791bbf5d941e60e91ebafce2b268f776b7425965",
           "cachedThumbnailUrl": "",
           "detailUrl": "/news/document?id=news%3Akcna%3Aa036441e86b261846173ef97"
+        },
+        {
+          "id": "news:kcna:ab0366f15914ebdc1c4ed4a0",
+          "title": "집주인에게 되돌려진 닭과 닭알광주리",
+          "date": "2026-12-04",
+          "snippet": "위대한 수령 김일성동지께서 지난 조국해방전쟁시기 고산진의 수수한 농가에 계시면서 사업하시던 1950년 11월 어느날 밤이였다.",
+          "url": "http://www.kcna.kp/kp/article/detail/17a2712b1c14bdbb5294492be64ed788",
+          "mediaType": "article",
+          "categories": [
+            "memory"
+          ],
+          "categoryOrders": {
+            "memory": 1
+          },
+          "featuredSections": [
+            "memory"
+          ],
+          "hasImage": false,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Akcna%3Aab0366f15914ebdc1c4ed4a0"
         },
         {
           "id": "news:kcna:5ba0be3b5cef2516c2cb7246",
@@ -249,92 +654,98 @@
           "detailUrl": "/news/document?id=news%3Akcna%3A5ba0be3b5cef2516c2cb7246"
         },
         {
-          "id": "news:kcna:d17fac8e8ff9dae338469ef3",
-          "title": "화력발전부문에서 올해 계획된 설비대보수 기본적으로 결속",
+          "id": "news:kcna:17fc148f5872ee573c727340",
+          "title": "국제장애자의 날 기념모임 진행",
           "date": "2026-12-04",
           "snippet": "(평양 12월 4일발 조선중앙통신)",
-          "url": "http://www.kcna.kp/kp/article/detail/64ec8b31ade59b2b523699dd24430d0f",
+          "url": "http://www.kcna.kp/kp/article/detail/4be7a5a3e0ee52d1831fb418e88ba8eb",
           "mediaType": "article",
           "categories": [
-            "domestic"
+            "domestic",
+            "social"
           ],
           "categoryOrders": {
-            "domestic": 2
+            "domestic": 28,
+            "social": 3
           },
           "featuredSections": [
-            "domestic"
-          ],
-          "hasImage": false,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Akcna%3Ad17fac8e8ff9dae338469ef3"
-        },
-        {
-          "id": "news:kcna:1dd020f0516d91ae0b66b5aa",
-          "title": "2026년 12월 4일 신문개관",
-          "date": "2026-12-04",
-          "snippet": "(평양 12월 4일발 조선중앙통신)",
-          "url": "http://www.kcna.kp/kp/article/detail/5a9c89130623de0d8c4bf141898f1bde",
-          "mediaType": "article",
-          "categories": [
-            "domestic"
-          ],
-          "categoryOrders": {
-            "domestic": 3
-          },
-          "featuredSections": [
-            "domestic"
-          ],
-          "hasImage": false,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Akcna%3A1dd020f0516d91ae0b66b5aa"
-        },
-        {
-          "id": "news:kcna:c74e6ceb652fdccf276e0b02",
-          "title": "올해에 수많은 력사유적,력사박물관,명승지 수복정리 및 개건",
-          "date": "2026-12-04",
-          "snippet": "(평양 12월 4일발 조선중앙통신)",
-          "url": "http://www.kcna.kp/kp/article/detail/0c85234dc0142563c0c2567aab3b24e1",
-          "mediaType": "article",
-          "categories": [
-            "domestic"
-          ],
-          "categoryOrders": {
-            "domestic": 4
-          },
-          "featuredSections": [
-            "domestic"
-          ],
-          "hasImage": false,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Akcna%3Ac74e6ceb652fdccf276e0b02"
-        },
-        {
-          "id": "news:kcna:8f3d88e71563fd42b64dd6c1",
-          "title": "라선시항공구락부 새로 건설,준공식 진행",
-          "date": "2026-12-03",
-          "snippet": "라선시항공구락부 새로 건설,준공식 진행",
-          "url": "http://www.kcna.kp/kp/video/detail/fba7ffa1534b632d3179da7ef40f6111",
-          "mediaType": "article",
-          "categories": [
-            "video"
-          ],
-          "categoryOrders": {
-            "video": 0
-          },
-          "featuredSections": [
-            "video"
+            "social"
           ],
           "hasImage": true,
-          "hasVideo": true,
+          "hasVideo": false,
+          "thumbnailUrl": "http://www.kcna.kp/photo/a4eb7a362b07b779fa7b7a39791bbf5da295635be2ec38eb451fc205acab530c",
+          "cachedThumbnailUrl": "/data/news/assets/kcna/95de0683e234d8b0470d30a0c1ea87f98d0eed73b9dfc5f9c30be68d9d45b465.jpg",
+          "detailUrl": "/news/document?id=news%3Akcna%3A17fc148f5872ee573c727340"
+        },
+        {
+          "id": "news:kcna:60977d1fd697864b27ec1f97",
+          "title": "국제장애자의 날 기념모임 진행",
+          "date": "2026-12-04",
+          "snippet": "국제장애자의 날 기념모임 진행",
+          "url": "http://www.kcna.kp/kp/gallery/detail/99226044f151258f0cd500c8e9c3916f",
+          "mediaType": "article",
+          "categories": [
+            "photo"
+          ],
+          "categoryOrders": {
+            "photo": 4
+          },
+          "featuredSections": [
+            "photo"
+          ],
+          "hasImage": true,
+          "hasVideo": false,
+          "thumbnailUrl": "http://www.kcna.kp/photo/a4eb7a362b07b779fa7b7a39791bbf5da295635be2ec38eb451fc205acab530c",
+          "cachedThumbnailUrl": "/data/news/assets/kcna/95de0683e234d8b0470d30a0c1ea87f98d0eed73b9dfc5f9c30be68d9d45b465.jpg",
+          "detailUrl": "/news/document?id=news%3Akcna%3A60977d1fd697864b27ec1f97"
+        },
+        {
+          "id": "news:kcna:61041a6cabafe22cd88e3919",
+          "title": "평양시 녀맹원들 흑령탄광에서 경제선동활동 진행",
+          "date": "2026-12-04",
+          "snippet": "(평양 12월 4일발 조선중앙통신)",
+          "url": "http://www.kcna.kp/kp/article/detail/b7cdfcc215b285e68501e73ee807f51a",
+          "mediaType": "article",
+          "categories": [
+            "domestic",
+            "social"
+          ],
+          "categoryOrders": {
+            "domestic": 33,
+            "social": 4
+          },
+          "featuredSections": [
+            "social"
+          ],
+          "hasImage": false,
+          "hasVideo": false,
           "thumbnailUrl": "",
-          "cachedThumbnailUrl": "/data/news/assets/kcna/f9caced62867cd3bf1e65d4e7bf46a7eb8625518ed66953c4da9267c73477764.jpg",
-          "detailUrl": "/news/document?id=news%3Akcna%3A8f3d88e71563fd42b64dd6c1"
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Akcna%3A61041a6cabafe22cd88e3919"
+        },
+        {
+          "id": "news:kcna:d241bacc68be3c3b7b9eb1fb",
+          "title": "우리 나라 특명전권대사 나이제리아련방공화국 대통령에게 신임장을 봉정",
+          "date": "2026-12-04",
+          "snippet": "(평양 12월 4일발 조선중앙통신)",
+          "url": "http://www.kcna.kp/kp/article/detail/202958107b20a73b2bd9165724e5f992",
+          "mediaType": "article",
+          "categories": [
+            "international",
+            "foreign"
+          ],
+          "categoryOrders": {
+            "international": 19,
+            "foreign": 5
+          },
+          "featuredSections": [
+            "foreign"
+          ],
+          "hasImage": false,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Akcna%3Ad241bacc68be3c3b7b9eb1fb"
         },
         {
           "id": "news:kcna:eeff8569f1a49d994a440242",
@@ -347,7 +758,7 @@
             "anecdote"
           ],
           "categoryOrders": {
-            "anecdote": 0
+            "anecdote": 2
           },
           "featuredSections": [
             "anecdote"
@@ -359,120 +770,26 @@
           "detailUrl": "/news/document?id=news%3Akcna%3Aeeff8569f1a49d994a440242"
         },
         {
-          "id": "news:kcna:a7d0854be9a250706c7f43f1",
-          "title": "조선민주주의인민공화국 정부대표단 로씨야련방을 방문하기 위하여 평양 출발",
+          "id": "news:kcna:8f3d88e71563fd42b64dd6c1",
+          "title": "라선시항공구락부 새로 건설,준공식 진행",
           "date": "2026-12-03",
-          "snippet": "(평양 12월 3일발 조선중앙통신)",
-          "url": "http://www.kcna.kp/kp/article/detail/8af53627a8b9e636fd8564dc90c4c275",
+          "snippet": "라선시항공구락부 새로 건설,준공식 진행",
+          "url": "http://www.kcna.kp/kp/video/detail/fba7ffa1534b632d3179da7ef40f6111",
           "mediaType": "article",
           "categories": [
-            "foreign",
-            "domestic"
+            "video"
           ],
           "categoryOrders": {
-            "foreign": 1,
-            "domestic": 12
+            "video": 3
           },
           "featuredSections": [
-            "foreign"
+            "video"
           ],
           "hasImage": true,
-          "hasVideo": false,
-          "thumbnailUrl": "http://www.kcna.kp/photo/a4eb7a362b07b779fa7b7a39791bbf5d6341ba6f9e3fdfc0dd1387c0a949ee5d",
-          "cachedThumbnailUrl": "/data/news/assets/kcna/672b14943c3007244762b68d1ded56ff23a023405fcc4bbf9a635e50436aebf3.jpg",
-          "detailUrl": "/news/document?id=news%3Akcna%3Aa7d0854be9a250706c7f43f1"
-        },
-        {
-          "id": "news:kcna:f90d14b5afa2ea6823b92fba",
-          "title": "장애자들의 권리가 참답게 보장되는 우리 사회주의제도",
-          "date": "2026-12-03",
-          "snippet": "장애자들의 권리가 참답게 보장되는 우리 사회주의제도",
-          "url": "http://www.kcna.kp/kp/gallery/detail/3023747776effa949cdd9c9eccccd4fc",
-          "mediaType": "article",
-          "categories": [
-            "photo"
-          ],
-          "categoryOrders": {
-            "photo": 1
-          },
-          "featuredSections": [
-            "photo"
-          ],
-          "hasImage": true,
-          "hasVideo": false,
-          "thumbnailUrl": "http://www.kcna.kp/photo/a4eb7a362b07b779fa7b7a39791bbf5d576ac6e2c5cca62bcf9de993e8f14264",
-          "cachedThumbnailUrl": "/data/news/assets/kcna/064210f75d414140e1cb96cba51c4321e01abf4e1601ed5cb06f39892c87c12d.jpg",
-          "detailUrl": "/news/document?id=news%3Akcna%3Af90d14b5afa2ea6823b92fba"
-        },
-        {
-          "id": "news:kcna:92047042d7f18225a112711f",
-          "title": "장애자들의 권리가 참답게 보장되는 우리 사회주의제도",
-          "date": "2026-12-03",
-          "snippet": "(평양 12월 3일발 조선중앙통신)",
-          "url": "http://www.kcna.kp/kp/article/detail/ce48bb43079256e4d4021e3a7aac74f5",
-          "mediaType": "article",
-          "categories": [
-            "domestic",
-            "social"
-          ],
-          "categoryOrders": {
-            "domestic": 8,
-            "social": 2
-          },
-          "featuredSections": [
-            "social"
-          ],
-          "hasImage": true,
-          "hasVideo": false,
-          "thumbnailUrl": "http://www.kcna.kp/photo/a4eb7a362b07b779fa7b7a39791bbf5d576ac6e2c5cca62bcf9de993e8f14264",
-          "cachedThumbnailUrl": "/data/news/assets/kcna/064210f75d414140e1cb96cba51c4321e01abf4e1601ed5cb06f39892c87c12d.jpg",
-          "detailUrl": "/news/document?id=news%3Akcna%3A92047042d7f18225a112711f"
-        },
-        {
-          "id": "news:kcna:ba1a38e91b9d48a1dca9d8fd",
-          "title": "조선민주주의인민공화국 정부대표단 로씨야련방을 방문하기 위하여 평양 출발",
-          "date": "2026-12-03",
-          "snippet": "조선민주주의인민공화국 정부대표단 로씨야련방을 방문하기 위하여 평양 출발",
-          "url": "http://www.kcna.kp/kp/gallery/detail/4783a66d3dc0b02b2a98fd758e71d9d2",
-          "mediaType": "article",
-          "categories": [
-            "photo"
-          ],
-          "categoryOrders": {
-            "photo": 2
-          },
-          "featuredSections": [
-            "photo"
-          ],
-          "hasImage": true,
-          "hasVideo": false,
-          "thumbnailUrl": "http://www.kcna.kp/photo/a4eb7a362b07b779fa7b7a39791bbf5d6341ba6f9e3fdfc0dd1387c0a949ee5d",
-          "cachedThumbnailUrl": "/data/news/assets/kcna/672b14943c3007244762b68d1ded56ff23a023405fcc4bbf9a635e50436aebf3.jpg",
-          "detailUrl": "/news/document?id=news%3Akcna%3Aba1a38e91b9d48a1dca9d8fd"
-        },
-        {
-          "id": "news:kcna:db0d14434a0f3c0fdb99b3d6",
-          "title": "근로단체일군들 당결정관철의 주요전구들에서 현장정치사업 진행",
-          "date": "2026-12-03",
-          "snippet": "(평양 12월 3일발 조선중앙통신)",
-          "url": "http://www.kcna.kp/kp/article/detail/13f2b937e78308bf14971d2b3b98f612",
-          "mediaType": "article",
-          "categories": [
-            "domestic",
-            "social"
-          ],
-          "categoryOrders": {
-            "domestic": 17,
-            "social": 3
-          },
-          "featuredSections": [
-            "social"
-          ],
-          "hasImage": false,
-          "hasVideo": false,
+          "hasVideo": true,
           "thumbnailUrl": "",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Akcna%3Adb0d14434a0f3c0fdb99b3d6"
+          "cachedThumbnailUrl": "/data/news/assets/kcna/f9caced62867cd3bf1e65d4e7bf46a7eb8625518ed66953c4da9267c73477764.jpg",
+          "detailUrl": "/news/document?id=news%3Akcna%3A8f3d88e71563fd42b64dd6c1"
         },
         {
           "id": "news:kcna:edb0279f8b352dc5bdbc2897",
@@ -554,62 +871,17 @@
           ],
           "categoryOrders": {
             "important": 0,
-            "foreign": 2,
-            "domestic": 26
+            "foreign": 7,
+            "domestic": 53
           },
           "featuredSections": [
-            "important",
-            "foreign"
+            "important"
           ],
           "hasImage": false,
           "hasVideo": false,
           "thumbnailUrl": "",
           "cachedThumbnailUrl": "",
           "detailUrl": "/news/document?id=news%3Akcna%3A618cfcd88315b217c6531a77"
-        },
-        {
-          "id": "news:kcna:7209ee072d2e05b20d5c002e",
-          "title": "새 제품개발에서 성과 이룩",
-          "date": "2026-12-02",
-          "snippet": "새 제품개발에서 성과 이룩",
-          "url": "http://www.kcna.kp/kp/video/detail/425090590d844da19fd3609470590508",
-          "mediaType": "article",
-          "categories": [
-            "video"
-          ],
-          "categoryOrders": {
-            "video": 1
-          },
-          "featuredSections": [
-            "video"
-          ],
-          "hasImage": true,
-          "hasVideo": true,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "/data/news/assets/kcna/fa3cedd5ecda3fa6997e3b36a067a6042e404945fd4ec72e0fddeee5c663b5f1.jpg",
-          "detailUrl": "/news/document?id=news%3Akcna%3A7209ee072d2e05b20d5c002e"
-        },
-        {
-          "id": "news:kcna:7a8dab8ed0a9c8605aa3aeff",
-          "title": "돌려보내신 전열기",
-          "date": "2026-12-02",
-          "snippet": "위대한 수령 김일성동지께서 1947년 11월 어느날 낡은 단층집의 추운 방에서 세번째 겨울을 보내게 되시였을 때에 있은 일이다.",
-          "url": "http://www.kcna.kp/kp/article/detail/ae40250aee484ceb57c00babee45f33a",
-          "mediaType": "article",
-          "categories": [
-            "memory"
-          ],
-          "categoryOrders": {
-            "memory": 1
-          },
-          "featuredSections": [
-            "memory"
-          ],
-          "hasImage": false,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Akcna%3A7a8dab8ed0a9c8605aa3aeff"
         },
         {
           "id": "news:kcna:d5b87696f71283919aea28eb",
@@ -625,12 +897,11 @@
           ],
           "categoryOrders": {
             "important": 1,
-            "foreign": 4,
-            "domestic": 28
+            "foreign": 9,
+            "domestic": 55
           },
           "featuredSections": [
-            "important",
-            "foreign"
+            "important"
           ],
           "hasImage": false,
           "hasVideo": false,
@@ -639,195 +910,11 @@
           "detailUrl": "/news/document?id=news%3Akcna%3Ad5b87696f71283919aea28eb"
         },
         {
-          "id": "news:kcna:77df9fecf1d5e0c94eca886b",
-          "title": "조선로동당 중앙위원회가 전로씨야정당 《통일로씨야》 총리사회에 축전을 보내였다",
+          "id": "news:kcna:7a8dab8ed0a9c8605aa3aeff",
+          "title": "돌려보내신 전열기",
           "date": "2026-12-02",
-          "snippet": "(평양 12월 2일발 조선중앙통신)",
-          "url": "http://www.kcna.kp/kp/article/detail/844d6abac2e4c88fac72c01f5932c2c4",
-          "mediaType": "article",
-          "categories": [
-            "foreign",
-            "domestic"
-          ],
-          "categoryOrders": {
-            "foreign": 3,
-            "domestic": 27
-          },
-          "featuredSections": [
-            "foreign"
-          ],
-          "hasImage": false,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Akcna%3A77df9fecf1d5e0c94eca886b"
-        },
-        {
-          "id": "news:kcna:a8dabb1749c4dc6b5426bea6",
-          "title": "총련 조선통신사대표단 도착",
-          "date": "2026-12-02",
-          "snippet": "총련 조선통신사대표단 도착",
-          "url": "http://www.kcna.kp/kp/gallery/detail/bd6054c02640427d384a9c00ddfc5d9f",
-          "mediaType": "article",
-          "categories": [
-            "photo"
-          ],
-          "categoryOrders": {
-            "photo": 3
-          },
-          "featuredSections": [
-            "photo"
-          ],
-          "hasImage": true,
-          "hasVideo": false,
-          "thumbnailUrl": "http://www.kcna.kp/photo/a4eb7a362b07b779fa7b7a39791bbf5dc913919c7e667e4821f4a941934e415d",
-          "cachedThumbnailUrl": "/data/news/assets/kcna/491f211fa602dfc2b660413b80ca1ef9ac61d7088aaee599971d973a54ad9143.jpg",
-          "detailUrl": "/news/document?id=news%3Akcna%3Aa8dabb1749c4dc6b5426bea6"
-        },
-        {
-          "id": "news:kcna:a467bac4e16d4ffe6e630208",
-          "title": "전국청년학생들의 백두산지구 혁명전적지답사행군 출발모임 진행",
-          "date": "2026-12-02",
-          "snippet": "(평양 12월 2일발 조선중앙통신)",
-          "url": "http://www.kcna.kp/kp/article/detail/440fed0ba5cb409537cba8cc0bfface0",
-          "mediaType": "article",
-          "categories": [
-            "domestic",
-            "social"
-          ],
-          "categoryOrders": {
-            "domestic": 18,
-            "social": 4
-          },
-          "featuredSections": [
-            "social"
-          ],
-          "hasImage": false,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Akcna%3Aa467bac4e16d4ffe6e630208"
-        },
-        {
-          "id": "news:kcna:3a7c337124917cea4a7fd502",
-          "title": "높이 평가하신 우리 식의 종이생산공정",
-          "date": "2026-12-01",
-          "snippet": "경애하는 김정은동지께서는 2025년 12월 어느날 준공을 앞둔 은산종이공장을 찾으시였다.",
-          "url": "http://www.kcna.kp/kp/article/detail/47fad45e8385a63b83c0360f49bf7bbe",
-          "mediaType": "article",
-          "categories": [
-            "anecdote"
-          ],
-          "categoryOrders": {
-            "anecdote": 1
-          },
-          "featuredSections": [
-            "anecdote"
-          ],
-          "hasImage": false,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Akcna%3A3a7c337124917cea4a7fd502"
-        },
-        {
-          "id": "news:kcna:68a9b007e5f79e41d6188c37",
-          "title": "기술기능수준제고에 힘을 넣어 성과 이룩",
-          "date": "2026-12-01",
-          "snippet": "기술기능수준제고에 힘을 넣어 성과 이룩",
-          "url": "http://www.kcna.kp/kp/video/detail/66e2fa0ccc212d48d7e7d6187202a48f",
-          "mediaType": "article",
-          "categories": [
-            "video"
-          ],
-          "categoryOrders": {
-            "video": 2
-          },
-          "featuredSections": [
-            "video"
-          ],
-          "hasImage": true,
-          "hasVideo": true,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "/data/news/assets/kcna/4f200dba3832312aff90cc38c8d9e0e397520f18b2617116a9a119990dbe9d83.jpg",
-          "detailUrl": "/news/document?id=news%3Akcna%3A68a9b007e5f79e41d6188c37"
-        },
-        {
-          "id": "news:kcna:de14af9239ba5fe1f5c9ef1f",
-          "title": "박태성 내각총리 여러 부문 사업 현지료해",
-          "date": "2026-12-01",
-          "snippet": "(평양 12월 1일발 조선중앙통신)",
-          "url": "http://www.kcna.kp/kp/article/detail/4579f4307bdfc9af817d1161fbd4e1ad",
-          "mediaType": "article",
-          "categories": [
-            "important",
-            "domestic"
-          ],
-          "categoryOrders": {
-            "important": 2,
-            "domestic": 35
-          },
-          "featuredSections": [
-            "important"
-          ],
-          "hasImage": true,
-          "hasVideo": false,
-          "thumbnailUrl": "http://www.kcna.kp/photo/a4eb7a362b07b779fa7b7a39791bbf5df44465eb0b25fe8620b4f32550a58ce2",
-          "cachedThumbnailUrl": "/data/news/assets/kcna/f3a28039e2b3fe77080e77659b2336956d7b8adcd77ecbd5bb90e7a379a24f90.jpg",
-          "detailUrl": "/news/document?id=news%3Akcna%3Ade14af9239ba5fe1f5c9ef1f"
-        },
-        {
-          "id": "news:kcna:c6ce30b75da5cfb91dc30fa6",
-          "title": "우리 나라의 비물질문화유산들--김치담그기풍습",
-          "date": "2026-12-01",
-          "snippet": "우리 나라의 비물질문화유산들--김치담그기풍습",
-          "url": "http://www.kcna.kp/kp/gallery/detail/f8e92017107a98fbb37a93d28c135b2d",
-          "mediaType": "article",
-          "categories": [
-            "photo"
-          ],
-          "categoryOrders": {
-            "photo": 4
-          },
-          "featuredSections": [
-            "photo"
-          ],
-          "hasImage": true,
-          "hasVideo": false,
-          "thumbnailUrl": "http://www.kcna.kp/photo/a4eb7a362b07b779fa7b7a39791bbf5db6febe3c7c5b3038abcb5f6c99c71d29",
-          "cachedThumbnailUrl": "/data/news/assets/kcna/07558bd5bea6d41b0ca0a1a2532a7b7bc07334b234ea569518ac7c48e49d3303.jpg",
-          "detailUrl": "/news/document?id=news%3Akcna%3Ac6ce30b75da5cfb91dc30fa6"
-        },
-        {
-          "id": "news:kcna:be06d55aca6ba8d594de5909",
-          "title": "인디아특명전권대사 연회 마련",
-          "date": "2026-12-01",
-          "snippet": "(평양 12월 1일발 조선중앙통신)",
-          "url": "http://www.kcna.kp/kp/article/detail/d43e16790fe05d7c86ff6e3391eedbbc",
-          "mediaType": "article",
-          "categories": [
-            "foreign",
-            "domestic"
-          ],
-          "categoryOrders": {
-            "foreign": 5,
-            "domestic": 37
-          },
-          "featuredSections": [
-            "foreign"
-          ],
-          "hasImage": true,
-          "hasVideo": false,
-          "thumbnailUrl": "http://www.kcna.kp/photo/a4eb7a362b07b779fa7b7a39791bbf5d82a1c723fadfc7694ce6d17bfe7ff0f9",
-          "cachedThumbnailUrl": "/data/news/assets/kcna/041f9ec272130b83b0d6803390647663f8f9e444693d59b7d02e6afb4eca0d94.jpg",
-          "detailUrl": "/news/document?id=news%3Akcna%3Abe06d55aca6ba8d594de5909"
-        },
-        {
-          "id": "news:kcna:e9237f0a5e16a03ae8426c00",
-          "title": "사연깊은 회답편지",
-          "date": "2026-11-30",
-          "snippet": "1947년 11월 어느날 위대한 수령 김일성동지께서는 강원도 평강군의 한 녀성농민이 올린 한통의 편지를 기쁨속에 받아보시였다.",
-          "url": "http://www.kcna.kp/kp/article/detail/1c80fd3001f6ede946f2005be8de0771",
+          "snippet": "위대한 수령 김일성동지께서 1947년 11월 어느날 낡은 단층집의 추운 방에서 세번째 겨울을 보내게 되시였을 때에 있은 일이다.",
+          "url": "http://www.kcna.kp/kp/article/detail/ae40250aee484ceb57c00babee45f33a",
           "mediaType": "article",
           "categories": [
             "memory"
@@ -842,7 +929,75 @@
           "hasVideo": false,
           "thumbnailUrl": "",
           "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Akcna%3Ae9237f0a5e16a03ae8426c00"
+          "detailUrl": "/news/document?id=news%3Akcna%3A7a8dab8ed0a9c8605aa3aeff"
+        },
+        {
+          "id": "news:kcna:7209ee072d2e05b20d5c002e",
+          "title": "새 제품개발에서 성과 이룩",
+          "date": "2026-12-02",
+          "snippet": "새 제품개발에서 성과 이룩",
+          "url": "http://www.kcna.kp/kp/video/detail/425090590d844da19fd3609470590508",
+          "mediaType": "article",
+          "categories": [
+            "video"
+          ],
+          "categoryOrders": {
+            "video": 4
+          },
+          "featuredSections": [
+            "video"
+          ],
+          "hasImage": true,
+          "hasVideo": true,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "/data/news/assets/kcna/fa3cedd5ecda3fa6997e3b36a067a6042e404945fd4ec72e0fddeee5c663b5f1.jpg",
+          "detailUrl": "/news/document?id=news%3Akcna%3A7209ee072d2e05b20d5c002e"
+        },
+        {
+          "id": "news:kcna:de14af9239ba5fe1f5c9ef1f",
+          "title": "박태성 내각총리 여러 부문 사업 현지료해",
+          "date": "2026-12-01",
+          "snippet": "(평양 12월 1일발 조선중앙통신)",
+          "url": "http://www.kcna.kp/kp/article/detail/4579f4307bdfc9af817d1161fbd4e1ad",
+          "mediaType": "article",
+          "categories": [
+            "important",
+            "domestic"
+          ],
+          "categoryOrders": {
+            "important": 2,
+            "domestic": 62
+          },
+          "featuredSections": [
+            "important"
+          ],
+          "hasImage": true,
+          "hasVideo": false,
+          "thumbnailUrl": "http://www.kcna.kp/photo/a4eb7a362b07b779fa7b7a39791bbf5df44465eb0b25fe8620b4f32550a58ce2",
+          "cachedThumbnailUrl": "/data/news/assets/kcna/f3a28039e2b3fe77080e77659b2336956d7b8adcd77ecbd5bb90e7a379a24f90.jpg",
+          "detailUrl": "/news/document?id=news%3Akcna%3Ade14af9239ba5fe1f5c9ef1f"
+        },
+        {
+          "id": "news:kcna:3a7c337124917cea4a7fd502",
+          "title": "높이 평가하신 우리 식의 종이생산공정",
+          "date": "2026-12-01",
+          "snippet": "경애하는 김정은동지께서는 2025년 12월 어느날 준공을 앞둔 은산종이공장을 찾으시였다.",
+          "url": "http://www.kcna.kp/kp/article/detail/47fad45e8385a63b83c0360f49bf7bbe",
+          "mediaType": "article",
+          "categories": [
+            "anecdote"
+          ],
+          "categoryOrders": {
+            "anecdote": 3
+          },
+          "featuredSections": [
+            "anecdote"
+          ],
+          "hasImage": false,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Akcna%3A3a7c337124917cea4a7fd502"
         },
         {
           "id": "news:kcna:dd2c5c4d438669355e9c28eb",
@@ -858,8 +1013,8 @@
           ],
           "categoryOrders": {
             "important": 3,
-            "foreign": 6,
-            "domestic": 43
+            "foreign": 11,
+            "domestic": 70
           },
           "featuredSections": [
             "important"
@@ -871,26 +1026,26 @@
           "detailUrl": "/news/document?id=news%3Akcna%3Add2c5c4d438669355e9c28eb"
         },
         {
-          "id": "news:kcna:48637b365a2e7c0b1e581a93",
-          "title": "《각 도건재전시회-2026》 련일 진행",
-          "date": "2026-11-29",
-          "snippet": "《각 도건재전시회-2026》 련일 진행",
-          "url": "http://www.kcna.kp/kp/video/detail/eb89d1f193f49a4879ea9af9f4d1ece4",
+          "id": "news:kcna:e9237f0a5e16a03ae8426c00",
+          "title": "사연깊은 회답편지",
+          "date": "2026-11-30",
+          "snippet": "1947년 11월 어느날 위대한 수령 김일성동지께서는 강원도 평강군의 한 녀성농민이 올린 한통의 편지를 기쁨속에 받아보시였다.",
+          "url": "http://www.kcna.kp/kp/article/detail/1c80fd3001f6ede946f2005be8de0771",
           "mediaType": "article",
           "categories": [
-            "video"
+            "memory"
           ],
           "categoryOrders": {
-            "video": 3
+            "memory": 3
           },
           "featuredSections": [
-            "video"
+            "memory"
           ],
-          "hasImage": true,
-          "hasVideo": true,
+          "hasImage": false,
+          "hasVideo": false,
           "thumbnailUrl": "",
-          "cachedThumbnailUrl": "/data/news/assets/kcna/b4d9dc729a91d99ec14ea819690b4ff58445d355c1114c3bf69e3d08722e77eb.jpg",
-          "detailUrl": "/news/document?id=news%3Akcna%3A48637b365a2e7c0b1e581a93"
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Akcna%3Ae9237f0a5e16a03ae8426c00"
         },
         {
           "id": "news:kcna:a82489a31ca15043fb10004c",
@@ -903,7 +1058,7 @@
             "memory"
           ],
           "categoryOrders": {
-            "memory": 3
+            "memory": 4
           },
           "featuredSections": [
             "memory"
@@ -929,7 +1084,7 @@
           "categoryOrders": {
             "important": 4,
             "document": 0,
-            "domestic": 63
+            "domestic": 90
           },
           "featuredSections": [
             "important",
@@ -952,7 +1107,7 @@
             "anecdote"
           ],
           "categoryOrders": {
-            "anecdote": 2
+            "anecdote": 4
           },
           "featuredSections": [
             "anecdote"
@@ -976,7 +1131,7 @@
           ],
           "categoryOrders": {
             "important": 5,
-            "domestic": 64
+            "domestic": 91
           },
           "featuredSections": [
             "important"
@@ -986,50 +1141,6 @@
           "thumbnailUrl": "http://www.kcna.kp/photo/23d8225646ab33c5fab17c2d98e367c811c10928cd7d51251681fbd466b9edcd",
           "cachedThumbnailUrl": "/data/news/assets/kcna/6d7a3f60209d532869401a1096fbdf530c3638cfbf5acb88e20aa6d9f3a0ced2.jpg",
           "detailUrl": "/news/document?id=news%3Akcna%3Ad0930085f9e585ccbb94391b"
-        },
-        {
-          "id": "news:kcna:300198905f6675c09045522f",
-          "title": "자기의 독특한 매력을 자랑하는 온천치료기지",
-          "date": "2026-11-27",
-          "snippet": "자기의 독특한 매력을 자랑하는 온천치료기지",
-          "url": "http://www.kcna.kp/kp/video/detail/acff0e0f03d3c9f5f2864a0c1c718ab7",
-          "mediaType": "article",
-          "categories": [
-            "video"
-          ],
-          "categoryOrders": {
-            "video": 4
-          },
-          "featuredSections": [
-            "video"
-          ],
-          "hasImage": true,
-          "hasVideo": true,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "/data/news/assets/kcna/778deabcea823290fafa28775e14edaf82e056098724f28ecd2c46b0bff80069.jpg",
-          "detailUrl": "/news/document?id=news%3Akcna%3A300198905f6675c09045522f"
-        },
-        {
-          "id": "news:kcna:8ca0e8c3c1fcd5a240ff9c7b",
-          "title": "고귀한 지침",
-          "date": "2026-11-27",
-          "snippet": "1945년 11월 어느날이였다.",
-          "url": "http://www.kcna.kp/kp/article/detail/92d6e89a31279faecc7fe90b8b43569f",
-          "mediaType": "article",
-          "categories": [
-            "memory"
-          ],
-          "categoryOrders": {
-            "memory": 4
-          },
-          "featuredSections": [
-            "memory"
-          ],
-          "hasImage": false,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Akcna%3A8ca0e8c3c1fcd5a240ff9c7b"
         },
         {
           "id": "news:kcna:68e68e1a213d5eeaba5a1a54",
@@ -1047,8 +1158,8 @@
           "categoryOrders": {
             "important": 11,
             "document": 1,
-            "foreign": 19,
-            "domestic": 113
+            "foreign": 24,
+            "domestic": 140
           },
           "featuredSections": [
             "document"
@@ -1058,50 +1169,6 @@
           "thumbnailUrl": "",
           "cachedThumbnailUrl": "",
           "detailUrl": "/news/document?id=news%3Akcna%3A68e68e1a213d5eeaba5a1a54"
-        },
-        {
-          "id": "news:kcna:21b08332e3d9d8de9bc56b67",
-          "title": "살림방들의 높이도 헤아려보시며",
-          "date": "2026-11-23",
-          "snippet": "경애하는 김정은동지께서는 2024년 10월 어느날 성간군의 피해복구건설장을 찾으시였다.",
-          "url": "http://www.kcna.kp/kp/article/detail/001e625dd4da9976891b10d73114f7b3",
-          "mediaType": "article",
-          "categories": [
-            "anecdote"
-          ],
-          "categoryOrders": {
-            "anecdote": 3
-          },
-          "featuredSections": [
-            "anecdote"
-          ],
-          "hasImage": false,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Akcna%3A21b08332e3d9d8de9bc56b67"
-        },
-        {
-          "id": "news:kcna:592887a6944ebf55e28e0bfd",
-          "title": "단번에 도약하여 앞서나가야 한다",
-          "date": "2026-11-19",
-          "snippet": "경애하는 김정은동지께서 2012년 5월 어느날 중앙동물원을 찾으시였을 때의 일이다.",
-          "url": "http://www.kcna.kp/kp/article/detail/fd3720475bdca2d20f579f8258d68b31",
-          "mediaType": "article",
-          "categories": [
-            "anecdote"
-          ],
-          "categoryOrders": {
-            "anecdote": 4
-          },
-          "featuredSections": [
-            "anecdote"
-          ],
-          "hasImage": false,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Akcna%3A592887a6944ebf55e28e0bfd"
         },
         {
           "id": "news:kcna:6d8627582535c9f74b924f7f",
@@ -1119,8 +1186,8 @@
           "categoryOrders": {
             "important": 19,
             "document": 2,
-            "foreign": 45,
-            "domestic": 221
+            "foreign": 50,
+            "domestic": 248
           },
           "featuredSections": [
             "document"
@@ -1147,8 +1214,8 @@
           "categoryOrders": {
             "important": 20,
             "document": 3,
-            "foreign": 46,
-            "domestic": 229
+            "foreign": 51,
+            "domestic": 256
           },
           "featuredSections": [
             "document"
@@ -1174,7 +1241,7 @@
           "categoryOrders": {
             "important": 22,
             "document": 4,
-            "domestic": 241
+            "domestic": 268
           },
           "featuredSections": [
             "document"
@@ -1200,7 +1267,7 @@
           "categoryOrders": {
             "important": 23,
             "document": 5,
-            "domestic": 246
+            "domestic": 273
           },
           "featuredSections": [
             "document"
@@ -1216,24 +1283,24 @@
     "rodong-sinmun": {
       "id": "rodong-sinmun",
       "name": "로동신문",
-      "totalItems": 923,
+      "totalItems": 931,
       "categoryCounts": {
         "leadership": 198,
-        "important": 42,
-        "photo": 57,
-        "anecdote": 333,
+        "important": 45,
+        "photo": 58,
+        "anecdote": 336,
         "video": 8,
         "memory": 51,
-        "domestic": 229,
+        "domestic": 230,
         "social": 5
       },
       "articles": [
         {
-          "id": "news:rodong-sinmun:10a99fe460d75346f25618bb",
-          "title": "우리 당의 혁명적구호는 행동의 지침, 투쟁과 전진의 기치\n《자력갱생과 과학기술의 힘으로 사회주의경제건설을 힘있게 다그치자!》 [1면]",
-          "date": "2026-12-07",
-          "snippet": "우리 당의 혁명적구호는 행동의 지침, 투쟁과 전진의 기치",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wNy0wMTVAMkAxQEAwQDFA==",
+          "id": "news:rodong-sinmun:0ea7864a1eb41e1cc9889ec3",
+          "title": "당중앙의 당세포중시, 당원역할중시사상을 받들고\n전당의 당세포비서들이 분기해나섰다",
+          "date": "2026-12-08",
+          "snippet": "당중앙의 당세포중시, 당원역할중시사상을 받들고",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wOC0wMTRAMkAxQEAwQDFA==",
           "mediaType": "article",
           "categories": [
             "important"
@@ -1244,18 +1311,18 @@
           "featuredSections": [
             "important"
           ],
-          "hasImage": false,
+          "hasImage": true,
           "hasVideo": false,
           "thumbnailUrl": "",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A10a99fe460d75346f25618bb"
+          "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/067e34d21319d864b274041212ba7eeaf178bfa6cf4a083adcffe3628402de38.jpg",
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A0ea7864a1eb41e1cc9889ec3"
         },
         {
-          "id": "news:rodong-sinmun:6efae05b2bbc4799856770cc",
-          "title": "흰눈에 비낀 애국헌신의 한평생",
-          "date": "2026-12-07",
-          "snippet": "흰눈에 비낀 애국헌신의 한평생",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wNy0wMjBAM0AxQEAwQDFA==",
+          "id": "news:rodong-sinmun:73e8ee5cc63b397ed9ece1cd",
+          "title": "위대한 장군님의 절세의 위인상을 전하는 뜻깊은 혁명일화\n장군님과 인민들",
+          "date": "2026-12-08",
+          "snippet": "위대한 장군님의 절세의 위인상을 전하는 뜻깊은 혁명일화",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wOC0wMThAM0AxQEAwQDFA==",
           "mediaType": "article",
           "categories": [
             "anecdote"
@@ -1270,7 +1337,205 @@
           "hasVideo": false,
           "thumbnailUrl": "",
           "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A6efae05b2bbc4799856770cc"
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A73e8ee5cc63b397ed9ece1cd"
+        },
+        {
+          "id": "news:rodong-sinmun:9636f616686d858c924e5cd0",
+          "title": "도자공예가의 긍지와 보람",
+          "date": "2026-12-08",
+          "snippet": "도자공예가의 긍지와 보람",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8wOC8yMS8yMDI2LTEyLTA4LTAxMy8yMDI2LTEyLTA4LTAwMS5qcGc==",
+          "mediaType": "article",
+          "categories": [
+            "photo"
+          ],
+          "categoryOrders": {
+            "photo": 0
+          },
+          "featuredSections": [
+            "photo"
+          ],
+          "hasImage": true,
+          "hasVideo": false,
+          "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8wOC8yMS8yMDI2LTEyLTA4LTAxMy8yMDI2LTEyLTA4LTAwMS5qcGc==",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A9636f616686d858c924e5cd0"
+        },
+        {
+          "id": "news:rodong-sinmun:c3bc92978e9cdb730a98d416",
+          "title": "당중앙의 당세포중시, 당원역할중시사상을 받들고\n전당의 당세포비서들이 분기해나섰다",
+          "date": "2026-12-08",
+          "snippet": "당중앙의 당세포중시, 당원역할중시사상을 받들고",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wOC0wMTRANEAxQEAwQDFA==",
+          "mediaType": "article",
+          "categories": [
+            "domestic"
+          ],
+          "categoryOrders": {
+            "domestic": 0
+          },
+          "featuredSections": [
+            "domestic"
+          ],
+          "hasImage": true,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/067e34d21319d864b274041212ba7eeaf178bfa6cf4a083adcffe3628402de38.jpg",
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Ac3bc92978e9cdb730a98d416"
+        },
+        {
+          "id": "news:rodong-sinmun:e7f8d3ea453f1ecd96cde524",
+          "title": "당결정관철에 떨쳐나선 도당위원회들의 소식\n삼지연산악관광지구건설장에 선전선동력량 파견\n량강도당위원회에서",
+          "date": "2026-12-08",
+          "snippet": "당결정관철에 떨쳐나선 도당위원회들의 소식",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wOC0wMTVAMkAxQEAwQDJA==",
+          "mediaType": "article",
+          "categories": [
+            "important"
+          ],
+          "categoryOrders": {
+            "important": 1
+          },
+          "featuredSections": [
+            "important"
+          ],
+          "hasImage": false,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Ae7f8d3ea453f1ecd96cde524"
+        },
+        {
+          "id": "news:rodong-sinmun:fadd7b845d051ca053361669",
+          "title": "애국헌신의 대장정 167만 4 610여리",
+          "date": "2026-12-08",
+          "snippet": "애국헌신의 대장정 167만 4 610여리",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wOC0wMjBAM0AxQEAwQDJA==",
+          "mediaType": "article",
+          "categories": [
+            "anecdote"
+          ],
+          "categoryOrders": {
+            "anecdote": 1
+          },
+          "featuredSections": [
+            "anecdote"
+          ],
+          "hasImage": false,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Afadd7b845d051ca053361669"
+        },
+        {
+          "id": "news:rodong-sinmun:a9be28622f0a55816224f3f4",
+          "title": "당앞에 다진 결의를 빛나게 실천하였다\n천성청년탄광 서은철채탄중대원들 년간 1만 5 000t 석탄증산목표\n앞당겨 완수, 년말까지 계획보다 2만t을 더 생산하기 위해 분투",
+          "date": "2026-12-08",
+          "snippet": "당앞에 다진 결의를 빛나게 실천하였다",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wOC0wMTZAMkAxQEAwQDNA==",
+          "mediaType": "article",
+          "categories": [
+            "important"
+          ],
+          "categoryOrders": {
+            "important": 2
+          },
+          "featuredSections": [
+            "important"
+          ],
+          "hasImage": false,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Aa9be28622f0a55816224f3f4"
+        },
+        {
+          "id": "news:rodong-sinmun:dcb336af80fa555d9a253183",
+          "title": "함남의 정신, 함남의 투쟁기세를 분출시킨 거룩한 손길",
+          "date": "2026-12-08",
+          "snippet": "함남의 정신, 함남의 투쟁기세를 분출시킨 거룩한 손길",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wOC0wMjVAM0AxQEAwQDNA==",
+          "mediaType": "article",
+          "categories": [
+            "anecdote"
+          ],
+          "categoryOrders": {
+            "anecdote": 2
+          },
+          "featuredSections": [
+            "anecdote"
+          ],
+          "hasImage": false,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Adcb336af80fa555d9a253183"
+        },
+        {
+          "id": "news:rodong-sinmun:3133337a03c9a8ad221a0a34",
+          "title": "인민경제 여러 부문에 보내줄 유리생산에 박차를 가하고있다.\n-대안친선유리공장에서-",
+          "date": "2026-12-08",
+          "snippet": "인민경제 여러 부문에 보내줄 유리생산에 박차를 가하고있다.",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wOC0wMTdAMkAxQEAwQDRA==",
+          "mediaType": "article",
+          "categories": [
+            "important"
+          ],
+          "categoryOrders": {
+            "important": 3
+          },
+          "featuredSections": [
+            "important"
+          ],
+          "hasImage": true,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/5e84705ec98dcdd481c679b09961c367b85204b62335dfaeba16ee40ec940ee7.jpg",
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A3133337a03c9a8ad221a0a34"
+        },
+        {
+          "id": "news:rodong-sinmun:be727329b623057467d3d5ff",
+          "title": "위대한 장군님의 절세의 위인상을 전하는 뜻깊은 혁명일화\n장군님과 인민들 [2면]",
+          "date": "2026-12-08",
+          "snippet": "위대한 장군님의 절세의 위인상을 전하는 뜻깊은 혁명일화",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wOC0wMThAMkAxQEAwQDVA==",
+          "mediaType": "article",
+          "categories": [
+            "important"
+          ],
+          "categoryOrders": {
+            "important": 4
+          },
+          "featuredSections": [
+            "important"
+          ],
+          "hasImage": false,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Abe727329b623057467d3d5ff"
+        },
+        {
+          "id": "news:rodong-sinmun:54deaf2966c36f09b20792d2",
+          "title": "전선길의 만단사연을 안고있는 철령",
+          "date": "2026-12-08",
+          "snippet": "전선길의 만단사연을 안고있는 철령",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wOC0wMTlAMkAxQEAwQDZA==",
+          "mediaType": "article",
+          "categories": [
+            "important"
+          ],
+          "categoryOrders": {
+            "important": 5
+          },
+          "featuredSections": [
+            "important"
+          ],
+          "hasImage": true,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/0453a1831c144ddb1749d6ebfb96e590410129ac77b891a1b7ecb2ce760e9df8.jpg",
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A54deaf2966c36f09b20792d2"
         },
         {
           "id": "news:rodong-sinmun:f352b5736bca1afa3d17e19c",
@@ -1295,149 +1560,61 @@
           "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Af352b5736bca1afa3d17e19c"
         },
         {
-          "id": "news:rodong-sinmun:7369b8134d3fc11b71045fbb",
-          "title": "위대한 장군님의 절세의 위인상을 전하는 뜻깊은 혁명일화\n되돌아가신 수천리길",
-          "date": "2026-12-07",
-          "snippet": "위대한 장군님의 절세의 위인상을 전하는 뜻깊은 혁명일화",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wNy0wMjNAM0AxQEAwQDJA==",
-          "mediaType": "article",
-          "categories": [
-            "anecdote"
-          ],
-          "categoryOrders": {
-            "anecdote": 1
-          },
-          "featuredSections": [
-            "anecdote"
-          ],
-          "hasImage": false,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A7369b8134d3fc11b71045fbb"
-        },
-        {
-          "id": "news:rodong-sinmun:a2ac8403901ec7949f5aaddb",
-          "title": "자력의 창조본때로 과감히 전진\n흥남비료련합기업소에서",
-          "date": "2026-12-07",
-          "snippet": "자력의 창조본때로 과감히 전진",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wNy0wMTZAMkAxQEAwQDJA==",
-          "mediaType": "article",
-          "categories": [
-            "important"
-          ],
-          "categoryOrders": {
-            "important": 1
-          },
-          "featuredSections": [
-            "important"
-          ],
-          "hasImage": false,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Aa2ac8403901ec7949f5aaddb"
-        },
-        {
-          "id": "news:rodong-sinmun:126fa4da43134bb0fe4dfc76",
-          "title": "과학기술발전 국가중점대상과제수행 마감단계에서 진척",
-          "date": "2026-12-07",
-          "snippet": "과학기술발전 국가중점대상과제수행 마감단계에서 진척",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wNy0wMTdAMkAxQEAwQDNA==",
-          "mediaType": "article",
-          "categories": [
-            "important"
-          ],
-          "categoryOrders": {
-            "important": 2
-          },
-          "featuredSections": [
-            "important"
-          ],
-          "hasImage": false,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A126fa4da43134bb0fe4dfc76"
-        },
-        {
-          "id": "news:rodong-sinmun:786273e54d63c8fae0ff7859",
-          "title": "전력공업의 현대화실현에 이바지하는 성과\n김책공업종합대학 연구집단이 순천화력발전소에 선진적인 주파수변환기술을 연구도입,\n매일 수만kWh의 전력을 증산",
-          "date": "2026-12-07",
-          "snippet": "전력공업의 현대화실현에 이바지하는 성과",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wNy0wMThAMkAxQEAwQDRA==",
-          "mediaType": "article",
-          "categories": [
-            "important"
-          ],
-          "categoryOrders": {
-            "important": 3
-          },
-          "featuredSections": [
-            "important"
-          ],
-          "hasImage": false,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A786273e54d63c8fae0ff7859"
-        },
-        {
-          "id": "news:rodong-sinmun:203d19b973fbcfe4963695ce",
-          "title": "애국탄부들의 혁명열, 투쟁열을 백배해준다\n각지 탄전의 당조직들에서",
-          "date": "2026-12-07",
-          "snippet": "애국탄부들의 혁명열, 투쟁열을 백배해준다",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wNy0wMTlAMkAxQEAwQDVA==",
-          "mediaType": "article",
-          "categories": [
-            "important"
-          ],
-          "categoryOrders": {
-            "important": 4
-          },
-          "featuredSections": [
-            "important"
-          ],
-          "hasImage": true,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/e906b711762eea66c67a6b8090a984746077cbadb5130061c14c1c43004b389c.jpg",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A203d19b973fbcfe4963695ce"
-        },
-        {
-          "id": "news:rodong-sinmun:0923ad49303aca98efce8639",
+          "id": "news:rodong-sinmun:c3f63a6b410dadd3cba24d22",
           "title": "흰눈에 비낀 애국헌신의 한평생",
           "date": "2026-12-07",
           "snippet": "흰눈에 비낀 애국헌신의 한평생",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wNy0wMjBAMkAxQEAwQDZA==",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wNy0wMjBAM0AxQEAwQDRA==",
           "mediaType": "article",
           "categories": [
-            "important"
+            "anecdote"
           ],
           "categoryOrders": {
-            "important": 5
+            "anecdote": 3
           },
           "featuredSections": [
-            "important"
+            "anecdote"
           ],
           "hasImage": false,
           "hasVideo": false,
           "thumbnailUrl": "",
           "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A0923ad49303aca98efce8639"
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Ac3f63a6b410dadd3cba24d22"
         },
         {
-          "id": "news:rodong-sinmun:c41c23cbba2793168162b837",
+          "id": "news:rodong-sinmun:aea742d8f339b1fed5ac71ce",
+          "title": "위대한 장군님의 절세의 위인상을 전하는 뜻깊은 혁명일화\n되돌아가신 수천리길",
+          "date": "2026-12-07",
+          "snippet": "위대한 장군님의 절세의 위인상을 전하는 뜻깊은 혁명일화",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wNy0wMjNAM0AxQEAwQDVA==",
+          "mediaType": "article",
+          "categories": [
+            "anecdote"
+          ],
+          "categoryOrders": {
+            "anecdote": 4
+          },
+          "featuredSections": [
+            "anecdote"
+          ],
+          "hasImage": false,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Aaea742d8f339b1fed5ac71ce"
+        },
+        {
+          "id": "news:rodong-sinmun:1445a1ad5ee9e0bef618d3a8",
           "title": "교육의 새로운 질적발전을 촉진하는 자랑찬 성과\n평양시에서 교원력량 일층 강화, 40여개의 교육단위와\n1만 7 000여개의 실험실습실을 새로 건설 및 개건현대화",
           "date": "2026-12-06",
           "snippet": "교육의 새로운 질적발전을 촉진하는 자랑찬 성과",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wNi0wMjJANEAxQEAwQDFA==",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wNi0wMjJANEAxQEAwQDJA==",
           "mediaType": "article",
           "categories": [
             "domestic"
           ],
           "categoryOrders": {
-            "domestic": 0
+            "domestic": 1
           },
           "featuredSections": [
             "domestic"
@@ -1446,29 +1623,7 @@
           "hasVideo": false,
           "thumbnailUrl": "",
           "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/c1789c86c20401aab64eecf9159d95fb7c288cb6601e21250f058d843b10d82e.jpg",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Ac41c23cbba2793168162b837"
-        },
-        {
-          "id": "news:rodong-sinmun:beabe80274e88715f79b7249",
-          "title": "인민의 행복을 꽃피우시는 길에서\n자그마한 건축공간을 두시고도",
-          "date": "2026-12-06",
-          "snippet": "인민의 행복을 꽃피우시는 길에서",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wNi0wMTlAM0AxQEAwQDNA==",
-          "mediaType": "article",
-          "categories": [
-            "anecdote"
-          ],
-          "categoryOrders": {
-            "anecdote": 2
-          },
-          "featuredSections": [
-            "anecdote"
-          ],
-          "hasImage": false,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Abeabe80274e88715f79b7249"
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A1445a1ad5ee9e0bef618d3a8"
         },
         {
           "id": "news:rodong-sinmun:7c0853d5a4fbff658254f613",
@@ -1515,28 +1670,6 @@
           "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A59397138983c73ed8dfd8a3b"
         },
         {
-          "id": "news:rodong-sinmun:b9f9407100089ab869b36f71",
-          "title": "우리 당의 교육중시사상이 떠올린 교육자양성의 위력한 원종장\n새시대 교육혁명의 요구에 맞게 훌륭히 일떠선 평양제2사범대학을 돌아보고",
-          "date": "2026-12-04",
-          "snippet": "우리 당의 교육중시사상이 떠올린 교육자양성의 위력한 원종장",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wNC0wMTlANEAxQEAwQDJA==",
-          "mediaType": "article",
-          "categories": [
-            "domestic"
-          ],
-          "categoryOrders": {
-            "domestic": 1
-          },
-          "featuredSections": [
-            "domestic"
-          ],
-          "hasImage": true,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/8796f0636167095b22e7a9ef6a65704d4241ba94c8702533c604a56e1a9a6427.jpg",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Ab9f9407100089ab869b36f71"
-        },
-        {
           "id": "news:rodong-sinmun:0eec85d1425a2e6b0089c1ef",
           "title": "경애하는 김정은동지께서\n중화인민공화국에 대한 방문을 마치시고 조국에 돌아오시였다",
           "date": "2026-12-04",
@@ -1557,6 +1690,28 @@
           "thumbnailUrl": "",
           "cachedThumbnailUrl": "",
           "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A0eec85d1425a2e6b0089c1ef"
+        },
+        {
+          "id": "news:rodong-sinmun:df5df49dd2ada415efb530e8",
+          "title": "우리 당의 교육중시사상이 떠올린 교육자양성의 위력한 원종장\n새시대 교육혁명의 요구에 맞게 훌륭히 일떠선 평양제2사범대학을 돌아보고",
+          "date": "2026-12-04",
+          "snippet": "우리 당의 교육중시사상이 떠올린 교육자양성의 위력한 원종장",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wNC0wMTlANEAxQEAwQDNA==",
+          "mediaType": "article",
+          "categories": [
+            "domestic"
+          ],
+          "categoryOrders": {
+            "domestic": 2
+          },
+          "featuredSections": [
+            "domestic"
+          ],
+          "hasImage": true,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/8796f0636167095b22e7a9ef6a65704d4241ba94c8702533c604a56e1a9a6427.jpg",
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Adf5df49dd2ada415efb530e8"
         },
         {
           "id": "news:rodong-sinmun:5391b0341c358adf8ec7026f",
@@ -1625,50 +1780,6 @@
           "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A9fb1141873d603fcb6e73645"
         },
         {
-          "id": "news:rodong-sinmun:655e4355f03f2128edb6167f",
-          "title": "천만의 가슴을 격동시키는 위민헌신의 려정\n경애하는 총비서동지께서 이어가신 지난 11월의 거룩한 혁명령도자욱을 되새기며",
-          "date": "2026-12-01",
-          "snippet": "천만의 가슴을 격동시키는 위민헌신의 려정",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wMS0wMTdAM0AxQEAwQDRA==",
-          "mediaType": "article",
-          "categories": [
-            "anecdote"
-          ],
-          "categoryOrders": {
-            "anecdote": 3
-          },
-          "featuredSections": [
-            "anecdote"
-          ],
-          "hasImage": false,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A655e4355f03f2128edb6167f"
-        },
-        {
-          "id": "news:rodong-sinmun:20000ded39dc1f68bdc572f7",
-          "title": "자력갱생의 강자들을 키우시는 길에서\n거듭 안겨주신 값높은 평가",
-          "date": "2026-12-01",
-          "snippet": "자력갱생의 강자들을 키우시는 길에서",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wMS0wMTlAM0AxQEAwQDVA==",
-          "mediaType": "article",
-          "categories": [
-            "anecdote"
-          ],
-          "categoryOrders": {
-            "anecdote": 4
-          },
-          "featuredSections": [
-            "anecdote"
-          ],
-          "hasImage": false,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A20000ded39dc1f68bdc572f7"
-        },
-        {
           "id": "news:rodong-sinmun:c582415f09b2af8a73eb69e3",
           "title": "칠보산의 가을",
           "date": "2026-11-30",
@@ -1679,7 +1790,7 @@
             "photo"
           ],
           "categoryOrders": {
-            "photo": 0
+            "photo": 1
           },
           "featuredSections": [
             "photo"
@@ -1691,33 +1802,11 @@
           "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Ac582415f09b2af8a73eb69e3"
         },
         {
-          "id": "news:rodong-sinmun:4cb7e37b3bbc2eee4dc55cad",
+          "id": "news:rodong-sinmun:fa63a1179b6ac5a66f63a935",
           "title": "당결정관철의 전구들에서 현지보도조가 보내온 소식\n지방발전정책대상건설에 필요한 전기설비생산 결속\n성천강전기공장에서",
           "date": "2026-11-29",
           "snippet": "당결정관철의 전구들에서 현지보도조가 보내온 소식",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMS0yOS0wMTdANEAxQEAwQDNA==",
-          "mediaType": "article",
-          "categories": [
-            "domestic"
-          ],
-          "categoryOrders": {
-            "domestic": 2
-          },
-          "featuredSections": [
-            "domestic"
-          ],
-          "hasImage": true,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/b82234d92db7d201de9bb530ae9d0cc3169efe0c66e0a36d97613547cce20bbc.jpg",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A4cb7e37b3bbc2eee4dc55cad"
-        },
-        {
-          "id": "news:rodong-sinmun:81d2250ab0b01225a8cb3e04",
-          "title": "당의 농촌건설정책관철에서 전국의 앞장에 섰다\n평양시에서 전반적인 농촌살림집건설 결속단계에서 추진,\n지난해에 비해 건설기능공력량 1.2배이상 장성",
-          "date": "2026-11-28",
-          "snippet": "당의 농촌건설정책관철에서 전국의 앞장에 섰다",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMS0yOC0wNzFANEAxQEAwQDRA==",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMS0yOS0wMTdANEAxQEAwQDRA==",
           "mediaType": "article",
           "categories": [
             "domestic"
@@ -1731,8 +1820,30 @@
           "hasImage": true,
           "hasVideo": false,
           "thumbnailUrl": "",
+          "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/b82234d92db7d201de9bb530ae9d0cc3169efe0c66e0a36d97613547cce20bbc.jpg",
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Afa63a1179b6ac5a66f63a935"
+        },
+        {
+          "id": "news:rodong-sinmun:274dda12bf29aaa1f4f8205e",
+          "title": "당의 농촌건설정책관철에서 전국의 앞장에 섰다\n평양시에서 전반적인 농촌살림집건설 결속단계에서 추진,\n지난해에 비해 건설기능공력량 1.2배이상 장성",
+          "date": "2026-11-28",
+          "snippet": "당의 농촌건설정책관철에서 전국의 앞장에 섰다",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMS0yOC0wNzFANEAxQEAwQDVA==",
+          "mediaType": "article",
+          "categories": [
+            "domestic"
+          ],
+          "categoryOrders": {
+            "domestic": 4
+          },
+          "featuredSections": [
+            "domestic"
+          ],
+          "hasImage": true,
+          "hasVideo": false,
+          "thumbnailUrl": "",
           "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/dca3e834dda50d62058fc5ae863be765b0ff65b2ace10e6a789d87b2495336f7.jpg",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A81d2250ab0b01225a8cb3e04"
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A274dda12bf29aaa1f4f8205e"
         },
         {
           "id": "news:rodong-sinmun:dd4dd8b470c7724787074532",
@@ -1745,7 +1856,7 @@
             "photo"
           ],
           "categoryOrders": {
-            "photo": 1
+            "photo": 2
           },
           "featuredSections": [
             "photo"
@@ -1755,28 +1866,6 @@
           "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMS8yNy8yMS8yMDI2LTExLTI3LTA1NS8yMDI2LTExLTI3LTEwMS5qcGc==",
           "cachedThumbnailUrl": "",
           "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Add4dd8b470c7724787074532"
-        },
-        {
-          "id": "news:rodong-sinmun:014a3f67c40adc5a7ed83c75",
-          "title": "당의 웅대한 보건현대화구상을 완벽한 실천으로 받들어나가자\n올해의 시, 군병원건설 마감단계에서 힘있게 추진\n각지에 파견된 조선인민군 제124련대 관병들",
-          "date": "2026-11-25",
-          "snippet": "당의 웅대한 보건현대화구상을 완벽한 실천으로 받들어나가자",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMS0yNS0wMTZANEAxQEAwQDVA==",
-          "mediaType": "article",
-          "categories": [
-            "domestic"
-          ],
-          "categoryOrders": {
-            "domestic": 4
-          },
-          "featuredSections": [
-            "domestic"
-          ],
-          "hasImage": false,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A014a3f67c40adc5a7ed83c75"
         },
         {
           "id": "news:rodong-sinmun:30fff625589f9a6437be115e",
@@ -1789,7 +1878,7 @@
             "photo"
           ],
           "categoryOrders": {
-            "photo": 2
+            "photo": 3
           },
           "featuredSections": [
             "photo"
@@ -1921,7 +2010,7 @@
             "photo"
           ],
           "categoryOrders": {
-            "photo": 3
+            "photo": 4
           },
           "featuredSections": [
             "photo"
@@ -1953,28 +2042,6 @@
           "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MTFAMjAyNi0xMC0xMi0wMTRAQEBAQEBAMjE=",
           "cachedThumbnailUrl": "",
           "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Ae8b9d6a1cbeafae7c5ed5a03"
-        },
-        {
-          "id": "news:rodong-sinmun:b4ca0130af0cb85f6019c38c",
-          "title": "우리 당의 영광스러운 창당사를 길이 전하는 당창건사적관",
-          "date": "2026-10-08",
-          "snippet": "우리 당의 영광스러운 창당사를 길이 전하는 당창건사적관",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMC8wOC8yMS8yMDI2LTEwLTA4LTAxNC8yMDI2LTEwLTA4LTAwMS5qcGc==",
-          "mediaType": "article",
-          "categories": [
-            "photo"
-          ],
-          "categoryOrders": {
-            "photo": 4
-          },
-          "featuredSections": [
-            "photo"
-          ],
-          "hasImage": true,
-          "hasVideo": false,
-          "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMC8wOC8yMS8yMDI2LTEwLTA4LTAxNC8yMDI2LTEwLTA4LTAwMS5qcGc==",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Ab4ca0130af0cb85f6019c38c"
         },
         {
           "id": "news:rodong-sinmun:24e9ba9d286447d7328bbe15",

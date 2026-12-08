@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T00:00:00.000Z",
-  "version": "e93f889447246a0b",
+  "generatedAt": "2026-12-08T00:00:00.000Z",
+  "version": "0672cd5cc1fb3bd4",
   "shard": "63",
   "articles": {
     "news:kcna:9754ae4e112e0d51071e9b76": {
@@ -17,7 +17,7 @@
         "photo"
       ],
       "categoryOrders": {
-        "photo": 39
+        "photo": 43
       },
       "featuredSections": [],
       "thumbnailUrl": "http://www.kcna.kp/photo/23d8225646ab33c5fab17c2d98e367c86f4c4a6aa877f0b0f1f2ae0902797882",
@@ -76,7 +76,7 @@
         "domestic"
       ],
       "categoryOrders": {
-        "domestic": 446
+        "domestic": 473
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -103,8 +103,8 @@
       "categoryOrders": {
         "important": 124,
         "document": 36,
-        "foreign": 206,
-        "domestic": 927
+        "foreign": 211,
+        "domestic": 954
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -126,7 +126,7 @@
         "international"
       ],
       "categoryOrders": {
-        "international": 672
+        "international": 690
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -149,8 +149,8 @@
         "domestic"
       ],
       "categoryOrders": {
-        "foreign": 268,
-        "domestic": 1188
+        "foreign": 273,
+        "domestic": 1215
       },
       "featuredSections": [],
       "thumbnailUrl": "http://www.kcna.kp/photo/9f8dfd1724f738833fded03a1ed41f2943d4b999298106bf32e1b4d28f2d5029",
@@ -200,7 +200,7 @@
         "domestic"
       ],
       "categoryOrders": {
-        "domestic": 1242
+        "domestic": 1269
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -222,7 +222,7 @@
         "international"
       ],
       "categoryOrders": {
-        "international": 1327
+        "international": 1345
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -244,7 +244,7 @@
         "domestic"
       ],
       "categoryOrders": {
-        "domestic": 2418
+        "domestic": 2445
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -352,7 +352,7 @@
         "domestic"
       ],
       "categoryOrders": {
-        "domestic": 3094
+        "domestic": 3121
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -374,7 +374,7 @@
         "domestic"
       ],
       "categoryOrders": {
-        "domestic": 3386
+        "domestic": 3413
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -397,8 +397,8 @@
         "social"
       ],
       "categoryOrders": {
-        "domestic": 3394,
-        "social": 463
+        "domestic": 3421,
+        "social": 466
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -420,7 +420,7 @@
         "photo"
       ],
       "categoryOrders": {
-        "photo": 745
+        "photo": 749
       },
       "featuredSections": [],
       "thumbnailUrl": "http://www.kcna.kp/photo/c2111f8ce4bf35b08eaf4ac5032bf36689818fc59464266df97fa71ce4db353d",
@@ -462,8 +462,8 @@
         "social"
       ],
       "categoryOrders": {
-        "international": 2426,
-        "social": 499
+        "international": 2444,
+        "social": 502
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -486,8 +486,8 @@
         "social"
       ],
       "categoryOrders": {
-        "domestic": 3663,
-        "social": 531
+        "domestic": 3690,
+        "social": 534
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -509,7 +509,7 @@
         "domestic"
       ],
       "categoryOrders": {
-        "domestic": 3716
+        "domestic": 3743
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -531,7 +531,7 @@
         "photo"
       ],
       "categoryOrders": {
-        "photo": 847
+        "photo": 851
       },
       "featuredSections": [],
       "thumbnailUrl": "http://www.kcna.kp/photo/57d1fcf0d651f003370e11ea355807ff2f666da5e65ed30a79210da7c3017c5d",
@@ -725,7 +725,7 @@
         "photo"
       ],
       "categoryOrders": {
-        "photo": 850
+        "photo": 854
       },
       "featuredSections": [],
       "thumbnailUrl": "http://www.kcna.kp/photo/57d1fcf0d651f003370e11ea355807fff17136fa5d83242fa81885ef59ea2fd4",
@@ -802,7 +802,7 @@
         "international"
       ],
       "categoryOrders": {
-        "international": 2597
+        "international": 2615
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -824,7 +824,7 @@
         "international"
       ],
       "categoryOrders": {
-        "international": 2612
+        "international": 2630
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -846,7 +846,7 @@
         "domestic"
       ],
       "categoryOrders": {
-        "domestic": 3847
+        "domestic": 3874
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -868,7 +868,7 @@
         "domestic"
       ],
       "categoryOrders": {
-        "domestic": 4010
+        "domestic": 4037
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -876,107 +876,140 @@
       "images": [],
       "videos": []
     },
-    "news:kcna:33757e941b09a53e1ee89bcf": {
-      "id": "news:kcna:33757e941b09a53e1ee89bcf",
-      "title": "민들레종이공장 준공",
-      "date": "2025-12-06",
-      "snippet": "(평양 12월 6일발 조선중앙통신)",
-      "body": "(평양 12월 6일발 조선중앙통신)\n\n우리 당의 은정속에 풍치수려한 대동강기슭에 일떠선 민들레종이공장이 훌륭히 개건되였다.\n\n로력절약형,물절약형,부지절약형기업체로 전환된 공장에는 각종 측정설비들과 실험기구 등이 일식으로 구비되여있으며 모든 생산공정들의 자동화,흐름선화가 실현되고 종업원들을 위한 문화후생시설들이 갖추어져있다.\n\n나라의 종이공업발전을 주도할수 있는 종합적인 종이생산기지가 꾸려짐으로써 학습장생산용뿐 아니라 각이한 용도에 따르는 종이들을 생산할수 있는 물질기술적토대가 마련되였다.\n\n준공식이 5일 현지에서 진행되였다.\n\n조선로동당 중앙위원회 부장 주창일동지,민들레관리국과 공장의 일군들,종업원들이 준공식에 참가하였다.\n\n준공사를 민들레관리국 국장 박병호동지가 하였다.\n\n이어 토론들이 있었다.\n\n준공식이 끝난 다음 참가자들은 공장을 돌아보았다.(끝)",
-      "url": "http://www.kcna.kp/kp/article/detail/916160b6bbb6d9fce49aaa09b69dacf2",
-      "mediaType": "article",
-      "sourceId": "kcna",
-      "sourceName": "조선중앙통신",
-      "categories": [
-        "domestic"
-      ],
-      "categoryOrders": {
-        "domestic": 4061
-      },
-      "featuredSections": [],
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "images": [],
-      "videos": []
-    },
-    "news:rodong-sinmun:126fa4da43134bb0fe4dfc76": {
-      "id": "news:rodong-sinmun:126fa4da43134bb0fe4dfc76",
-      "title": "과학기술발전 국가중점대상과제수행 마감단계에서 진척",
-      "date": "2026-12-07",
-      "snippet": "과학기술발전 국가중점대상과제수행 마감단계에서 진척",
-      "body": "과학기술발전 국가중점대상과제수행 마감단계에서 진척\n\n경애하는 김정은동지께서는 다음과 같이 말씀하시였다.\n\n《과학기술의 실제적인 발전으로 경제건설과 인민생활향상을 확고히 담보하여야 합니다.》\n\n올해 과학기술발전 국가중점대상과제들을 완벽하게 수행하는것은 나라의 자립경제발전과 인민생활향상에서 관건적의의를 가진다.\n\n종합된 자료에 의하면 금속, 화학, 채취공업과 철도, 건재부문 등 인민경제 여러 부문의 자립화, 현대화수준을 제고하고 생산의 질적인 장성을 보장하는데 이바지할수 있는 큼직한 과학기술성과들이 이룩되였다.\n\n금속공업부문에서 긴절하게 제기되는 질높은 야금로용내화물들이 개발되였다.\n\n김책공업종합대학과 금속공업성 5월28일금속연구소를 비롯한 여러 대학, 과학연구단위 과학자들은 현장기술집단과의 긴밀한 련계밑에 기술적특성이 높은 미세기공강옥벽돌과 미세기공탄소벽돌의 생산기술을 확립하였다.이로 하여 산소열법용광로의 가동일수가 늘어나 철생산량을 현저히 끌어올릴수 있는 과학적담보가 마련되였다.\n\n국가과학원 함흥분원의 과학자들은 소성탄에 의한 인조흑연전극제조기술을 개발하고 공업화실현을 위한 기술지표들을 확정하였으며 기계제염용이온교환막의 질제고에서 진일보를 이룩함으로써 금속, 화학공업발전에 기여하였다.\n\n석탄증산투쟁을 힘있게 견인할수 있는 성능높은 굴진식채탄기와 유압식착암기가 개발되고 철길의 기술상태를 종합적으로 평가할수 있는 비접촉식철길검사차가 연구제작되여 석탄, 철도부문의 기술적진보를 떠밀어주었다.\n\n국가과학원과 평양건축대학을 비롯한 여러 단위의 연구집단은 첨가제를 리용한 세멘트생산기술을 연구도입하여 각지 세멘트공장들에서 생산량을 대폭 끌어올릴수 있게 하였으며 실리있는 도로보수기술들도 새롭게 확립하였다.\n\n지방발전정책실행을 안받침하는 과학기술성과들이 이룩되였다.\n\n여러 단위 과학자, 기술자들은 지방공업공장들에 보내줄 각종 뽐프들과 인쇄 및 분석설비들을 자체의 힘과 기술로 제작하고 건축정보모형화기술을 확대도입하였다.또한 현대성, 선진성이 구현된 시, 군병원들을 일떠세우는데서 제기되는 과학기술적문제들을 성과적으로 해결하였다.\n\n이밖에도 록색재배 및 양어생산종합체계를 확립하고 그라펜의 제조원가를 낮추는 등 여러 국가중점대상과제가 성과적으로 수행되여 나라의 과학기술발전과 경제발전에 큰 힘을 실어주고있다.\n\n본사기자",
-      "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wNy0wMTdAMkAxQEAwQDNA==",
+    "news:rodong-sinmun:9636f616686d858c924e5cd0": {
+      "id": "news:rodong-sinmun:9636f616686d858c924e5cd0",
+      "title": "도자공예가의 긍지와 보람",
+      "date": "2026-12-08",
+      "snippet": "도자공예가의 긍지와 보람",
+      "body": "도자공예가의 긍지와 보람",
+      "url": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8wOC8yMS8yMDI2LTEyLTA4LTAxMy8yMDI2LTEyLTA4LTAwMS5qcGc==",
       "mediaType": "article",
       "sourceId": "rodong-sinmun",
       "sourceName": "로동신문",
       "categories": [
-        "important"
+        "photo"
       ],
       "categoryOrders": {
-        "important": 2
+        "photo": 0
       },
       "featuredSections": [
-        "important"
+        "photo"
       ],
-      "thumbnailUrl": "",
+      "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8wOC8yMS8yMDI2LTEyLTA4LTAxMy8yMDI2LTEyLTA4LTAwMS5qcGc==",
       "cachedThumbnailUrl": "",
-      "images": [],
-      "videos": []
-    },
-    "news:rodong-sinmun:5f432b744f28b8e5fb929dca": {
-      "id": "news:rodong-sinmun:5f432b744f28b8e5fb929dca",
-      "title": "단 두해사이의 변화는 무엇을 시사해주는가\n국토관리정책관철에서 진일보를 내짚은 자강도일군들의 사업에서",
-      "date": "2026-12-07",
-      "snippet": "단 두해사이의 변화는 무엇을 시사해주는가",
-      "body": "단 두해사이의 변화는 무엇을 시사해주는가\n\n국토관리정책관철에서 진일보를 내짚은 자강도일군들의 사업에서\n\n경애하는 김정은동지께서는 다음과 같이 말씀하시였다.\n\n《국토관리사업은 내 나라, 내 조국의 부강발전과 후손만대의 번영을 위한 만년대계의 애국사업입니다.》\n\n최근 자강도에서는 치산치수를 비롯한 국토관리사업을 적극적으로 내밀어 적지 않은 성과를 이룩하였다.\n\n지난해에는 전해보다 강바닥파기는 4배, 장석공사는 3배이상 진행하였으며 올해에도 그 성과를 계속 확대하여 사방야계공사와 수백리구간의 도로포장, 다리건설, 살림집 및 공공건물건설과 보수 등 국토관리사업에서 또다시 진전을 이룩하였다.\n\n단 두해사이에 국토관리정책관철에서 이룩된 이러한 긍정적인 변화는 무엇을 시사해주고있는가.\n\n형식주의부터 타파해야 혁신이 일어난다\n\n자강도의 국토관리사업성과를 론할 때 이곳 일군들 누구나 제일먼저 떠올리는것이 있다.다름아닌 두해전 7월 평안북도와 자강도의 큰물피해복구를 위해 바치신 경애하는 총비서동지의 눈물겨운 헌신을 전해주는 침수논우에서 채택된 당결정서에 대한 이야기이다.\n\n그때 인민에 대한 열화같은 사랑으로 일관된 결정서의 내용들을 새겨보며 도의 일군들은 자기 지역에서는 큰물피해를 별로 받지 않았다는데로부터 치산치수사업을 만성적으로, 관조적으로 대해온 그릇된 관점과 일본새를 뼈저리게 자책하였다.\n\n당과 국가의 조치에 따라 짧은 기간에 큰물피해복구과제가 완수되여 농촌문화도시의 새 변혁상이 펼쳐진 자랑찬 현실은 도일군들에게 있어서 당을 받들어 혁명하는 전사라면 오늘날 자기의 책무를 어떤 자세에서 대하여야 하는가를 절감하게 하여준 각성과 분발의 시발점이였다.\n\n두해전에 사업을 시작한 도당책임일군이 국토관리와 관련하여 주의를 돌린것이 있다.큰물피해방지문제가 지난 기간 도당위원회 회의들에서 자주 론의되였는데 왜 엄중한 피해를 산생시켰는가 하는것이였다.\n\n어느날 해당부문에서 올라온 다음해 국토관리계획들을 하나하나 따져보던 도당책임일군은 생각이 깊어졌다.이전과 별로 큰 차이가 없었던것이다.물론 산과 강이 많은 도의 실정에 비해볼 때 로력이 적고 중기계들도 부족한 실태와도 관련되여있다고 볼수 있었다.\n\n하지만 그렇게만 볼 문제가 아니였다.\n\n원인은 당정책을 연구하고 현실을 연구하며 사업을 연구하는것을 습벽화하지 않고 지난 시기처럼 책상머리에서 수판알만 튀긴데 있었다.\n\n도당책임일군은 현실에 나가 실태를 료해하였다.위험개소가 존재하고 피해를 입은 지역들에서 그는 일군들보다도 주민들부터 만났다.특히 토배기로인들을 만나 이야기를 나누었다.\n\n그 과정에 일군들의 보고서나 계획서, 그들과의 담화에서 다 알지 못하였던것을 새롭게 깨닫게 되였다.한고장에서 오래 산 사람들이다보니 자기 지역의 산세도 물세도 누구보다 잘 알고있었다.그들의 말에 의하면 자기 지역의 대부분의 산들은 토심이 얕고 주로 암반으로 이루어져있는데 그 특성에 맞게 사방야계공사를 하면 얼마든지 피해를 최소화할수 있다는것이였다.\n\n해당부문 일군들과의 토론과 협의회도 거듭하였다.\n\n그 과정에 내린 결론은 도의 국토관리사업이 부진상태에 빠지게 된것이 중요하게는 도당위원회가 이 사업을 형식주의적으로 대해온데 있었다는것이였다.\n\n해마다 사방야계공사를 진행했다고는 하지만 과학적인 방법론과 혁명적인 대책이 없이 로력동원의 방법에, 해당 단위들에 구간이나 정해주고 자체로 하라는 식의 낡은 일본새에 매달렸다.치수사업도 전망성있게 계획을 세워 품을 들여 진행한것이 아니라 강바닥파기와 장석공사계획이나 주는것으로 대치하고 그것을 끝까지 집행할수 있게 작전하도록 지도하지 못하였다.\n\n형식주의적인 일본새부터 뿌리뽑아야 국토관리사업에서 혁신을 일으킬수 있다는것이 실태료해과정에 도당책임일군이 찾은 방도였다.\n\n그후에 열린 일군협의회는 심각하고 날카롭게 진행되였다.\n\n그날에 한 도당책임일군의 이야기를 지금도 협의회참가자들 누구나 잊지 못해하고있다.\n\n국토관리에서의 형식주의는 인민의 생명재산의 엄중한 피해와 직결되여있기때문에 더이상 용납해서는 안된다.구태의연한 계획을 백번 세우고 이런 실천을 백번 해야 무슨 소용이 있겠는가.우리 일군들의 사상관점과 일본새에서부터 형식주의를 뿌리뽑자.\n\n협의회에서는 자기 지역을 그 어떤 자연재해에도 끄떡없게, 안전하게 만들자면 국토관리사업을 과학적으로 진행해야 한다는데로 초점이 모아졌다.\n\n수자를 중시할데 대한 문제, 현대적인 과학기술수단들을 리용하여 위험개소들에 대한 재조사를 진행하며 설계, 시공일군대렬을 잘 꾸리고 강습과 보여주기사업을 조직하여 그들의 실무수준을 높여줄데 대한 문제, 건설단위들의 물질기술적토대를 튼튼히 갖추어주며 시, 군들에서 빠른 시일에 중기계를 확보할데 대한 문제, 치산치수에 힘을 넣으면서 동시에 수백리도로구간들에 아스팔트포장과 콩크리트포장을 할데 대한 문제 등이 토의되였다.\n\n협의회과정을 통하여 일군들은 당에서 그처럼 중시하는 국토관리정책을 철저히 관철하지 않고서는 다른 이여의 사업성과도 론할바가 못된다는 자세와 립장에서 혁신을 일으킬 결심을 굳히였다.\n\n그때부터 도당위원회의 사업총화에서는 국토관리가 별도의 항목으로 취급되였으며 사소한 문제도 양보하지 않았다.각 시, 군당위원회들에서도 그렇게 집행되였다.\n\n책임일군들의 심도있는 현장지도와 건당 날을 세우는 과학적인 총화들은 일군들로 하여금 당결정관철에서 자신들이 맡고있는 임무의 무게를 더 깊이 자각하게 하였다.\n\n어느한 강하천정리공사가 추진되던 과정에 진행된 총화를 실례들어보자.\n\n지금까지 총화에서는 여러 단위의 공사실적자료와 함께 그날 제기된 문제, 다음날 공사에서 나서는 문제들이 론의되군 하였다.\n\n그러나 그날 총화에서는 공사실적이 아니라 설비문제가 심각히 론의되였다.\n\n총화를 집행하던 도당책임일군은 단위별중기계가동정형, 연유공급실태에 대하여 구체적으로 료해하였다.그 과정에 어느한 단위의 공사를 책임진 지도일군이 다른 일이 더 급하다면서 굴착기를 돌려쓴 문제에 대하여 알게 되였다.그는 여기에 총화의 날을 들이댔다.\n\n국토관리에 동원된 중기계가 그 무슨 예비인가.시, 군들이 보유하고있는 설비들의 상태와 가동정형을 분석해보니 시급히 극복해야 할 편향들이 적지 않다.가동 못하는 중기계가 몇대인데 어떤 부속품때문에 멎어있으며 어떻게 대책하겠는가에 대한 구체적인 료해와 조직사업을 하지 않았으니 여기에 문제가 있다.형식주의적인 총화를 아무리 많이 한들 무슨 소용이 있는가....\n\n두리뭉실한 자료 지어 해당 단위에서 불러준 수자를 종합한 자료들을 가지고 회의에 참가했던 일군들의 얼굴에서 식은땀이 흘렀다.\n\n일군들은 문제가 서지 않을 정도로 적당히 해놓고보자는 식의 일본새로는 언제 가도 국토관리사업에서 개선을 가져올수 없다는것을 단단히 자각하고 뛰고 또 뛰였다.\n\n국토부문 일군들은 물론 도와 시, 군의 일군들 누구나 지난 시기의 방식으로, 형식적으로 일해가지고서는 안된다는 관점을 가지게 되였으며 온 도에 국토관리사업에 대한 기강이 서가기 시작하였다.\n\n일군들은 차를 타고가면서도 국토관리정형에 대해 유심히 살펴보군 하였다.\n\n농사를 지도하는 일군들도 강하천정리가 얼마나 진척되고있는가 하는것을 알아보았으며 지어 국토관리와 전혀 인연이 없는 일군들도 산하단위에 내려가면 사방야계공사와 도로포장공사는 얼마나 추진되였는가, 자기가 도와줄것은 무엇인가 하는것을 료해하고 해결하기 위해 발벗고나섰다.\n\n이처럼 도의 국토관리사업은 형식주의를 타파하기 위한 투쟁으로부터 시작되였다.\n\n지역의 안전을 위해서는 품을 아끼지 말아야 한다\n\n국토관리사업을 빠른 기간에 당에서 요구하는 높이에 올려세운다는것은 사실상 헐치 않은 일이다.여기에는 많은것이 필요되며 여러가지 인자가 작용한다.\n\n그러면 도에서는 무엇을 중심고리로 틀어쥐였는가.\n\n도일군들이 국토관리사업에서의 혁신을 목표하고 통이 크게 일을 내밀면서 깨달은것이 있다.국토관리사업도 역시 건설력량과 기계화문제라는것이였다.\n\n이로부터 도에서는 강을 다스리는데서 지금까지 없었던 건설집단을 새로 조직하기로 하였다.그것을 모체로 하여 본보기를 창조하며 그 생활력을 현실로 보여주자는데 목적이 있었다.\n\n이때에도 책임일군들은 이 사업을 해당 단위에만 내맡긴것이 아니라 도당위원회가 직접 맡아 건설부대나 돌격대에서 단련된 대상들을 배치하도록 하고 그들을 높은 기술기능의 소유자로 키우는데 품을 들이였다.사업조건, 생활조건보장에 깊은 관심을 돌려 강하천관리에 전심할수 있게 하였다.\n\n그 생활력은 벌써 나타나고있다.\n\n장자강, 청천강을 비롯한 주요강들에 대한 치수사업이 정상적으로 진행되고있으며 여기저기에 골재장들까지 꾸려져 모래와 자갈을 도안의 여러 건설대상에 원만히 보내주고있는 현실을 놓고서도 전문건설력량을 꾸리기로 한것이 얼마나 정당하였는가를 잘 알수 있다.\n\n도에서는 사방야계건설단위들의 력량을 튼튼히 꾸리는 사업에도 이렇게 관심을 돌리였다.시, 군사방야계건설단위들에서 기공구전시회와 보여주기사업을 정상적으로 조직하여 많은 기공구들을 확보하도록 하였으며 이 과정에 기능공들의 기술기능수준도 한계단 끌어올리게 하였다.\n\n국토관리사업은 자연과의 투쟁인것만큼 건설장비를 튼튼히 갖추는것도 대단히 중요하다.\n\n사실 지난 시기 도에는 중기계들이 많지 못하였다.\n\n이것을 해결하자니 많은 문제가 걸렸다.당 제8차대회 결정관철을 위한 마지막투쟁이 힘있게 추진되고있던 지난해 도안의 그 어디에나 벌려놓은 일감들이 많았다.그만큼 곳곳에서 로력과 자재, 자금문제가 제기되였다.\n\n이때에도 국토관리사업을 대하는 관점과 립장은 곧 당과 혁명을 보위하는 태도, 국가와 인민을 사랑하는 태도와 직결되며 국토관리를 떠나서는 그 어떤 사업에서의 성과도 기대할수 없다는 우리 당의 확고부동한 의지가 도당위원회의 결심채택의 기준이 되였다.\n\n그리하여 도에서 다른 대상에 쓰려고 하던 자금을 국토부문에 투자하고 많은 굴착기와 유압식적재기, 중량화물자동차들을 해결하여 여러 단위에 보내주었다.\n\n중기계확보에서 도당위원회와 도인민위원회가 기치를 들고나가니 시, 군당위원회들과 인민위원회들에서도 따라나섰다.토대가 약한 송원군에서는 책임일군들이 다른 일은 좀 못하더라도 중기계만은 무조건 해결해야 한다는 관점에서 여기에 많은 공력을 들이였다.그리하여 중기계를 많이 확보한 군으로 되였으며 이제는 도안의 어느 시, 군에 가보아도 중기계들이 충분히 갖추어져 국토관리사업을 계획적으로 내밀수 있게 되였다.\n\n아스팔트혼합물생산기지건설문제도 마찬가지이다.\n\n지난 기간 도에서는 도로포장에 필요한 아스팔트혼합물을 다른 단위에서 날라다 리용하군 하였다.\n\n이런 식으로 하면 어느 세월에 도안의 도로들을 일신할수 있겠는가.만약 그 단위의 기계가 고장나거나 생산량이 줄어드는 경우 우리 도의 도로건설은 중단되지 않겠는가.\n\n이것이 책임일군들의 생각이였다.\n\n이렇게 되여 도에서는 혼합물생산에 필요한 설비들을 하나하나 마련하기 위한 사업을 추진하였다.평토기, 로라다짐기, 포설기 등도 일식으로 갖추어졌다.\n\n도자체의 힘으로 국토관리사업을 꽝꽝 내미는것을 보고 인민들까지도 도가 생겨 강하천정리와 도로포장에 이렇게 많은 중기계들이 동원된것은 처음 본다고 하면서 무척 놀라와하였다.\n\n국토의 면모가 달라지기 시작하였다.도에서는 지난해와 올해에 계획된 압록강제방공사를 비롯한 방대한 국토관리과제들을 성과적으로 수행할수 있었다.\n\n도의 책임일군들이 치산치수사업을 얼마나 중시하고 어떤 높이에서 밀고나갔는가에 대하여 더 보자.\n\n공사를 할바에는 당이 바라는 높이에서 완전무결하게 하자, 이것이 이들의 관점이고 립장이였다.\n\n어느한 강하천구간에 대한 정리공사가 마감단계에 들어섰을 때였다.지난 시기에 비해 공사속도를 2배이상으로 높인 기쁨에 넘쳐 일군들은 준공검사를 받을 준비를 서두르고있었다.\n\n하지만 도의 일군들은 다시한번 미흡한 점이 없는가를 전반적으로 따져보기로 하였다.그리하여 도당위원회의 지도밑에 시공일군들은 건설물의 질을 깐깐히 검사한데 기초하여 공사가 더 훌륭하게 완성되도록 지도를 심화시켰다.강하천주변에 수종이 좋은 나무를 더 심고 화단들을 새로 조성하기 위한 일판을 또다시 펼치였다.\n\n한m2의 장석쌓기를 하고 한그루의 나무를 심어도 최상의 수준에서 하기 위해 고심하고 고민하면서 애쓴 도일군들의 일본새는 참으로 많은것을 생각하게 한다.\n\n물론 도의 국토관리를 위해 아직은 해놓은 일보다 앞으로 해야 할 일들이 더 많다.하지만 무엇을 하나 해놓아도 당의 의도와 발전하는 시대의 요구에 부응한것으로 되게 하기 위해 아글타글 노력하는 이곳 일군들의 진취적인 사업기풍과 일본새가 더더욱 소중하다.\n\n지금도 도의 일군들은 국토관리사업을 론하거나 실천할 때마다 침수논우에서 채택되였던 당결정서를 새겨보고 또 새겨보고있다.\n\n도에서는 당중앙위원회 제9기기간에 수천km구간의 중소하천들에 대한 바닥파기와 장석공사를 끝내며 중요구간의 토사도로들을 전부 포장하고 시, 군소재지들의 도로포장과 살림집, 공공건물을 시대적요구에 맞게 개건할 목표를 세웠다.이를 위해 시, 군들에 중기계들을 더 보충해주기 위한 사업을 적극 추진하고있다.\n\n현재 도안의 모든 시, 군들에서 농약살포용무인기에 의한 산림병해충구제를 진행할수 있는 확고한 토대를 갖추어놓았다.\n\n도안의 주민들 누구나 말하고있다.일군들의 당정책결사관철의 정신이 바로 이런 결실을 안아왔다고.\n\n도의 경험은 일군들이 형식주의를 뿌리뽑고 치산치수를 비롯한 국토관리사업을 사활적인 요구로 내세우며 아낌없이 품을 들일 때 실질적인 전진을 이룩할수 있다는것을 보여주고있다.\n\n글 및 사진 본사기자 정성일\n\n특파기자 고철명",
-      "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wNy0wMzdAMkAyQEAwQDIzQA==",
-      "mediaType": "article",
-      "sourceId": "rodong-sinmun",
-      "sourceName": "로동신문",
-      "categories": [
-        "important"
-      ],
-      "categoryOrders": {
-        "important": 22
-      },
-      "featuredSections": [],
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/1158b4cda21e464bc36d8d2d46323059a08f72ab128820c887923da87b690cad.jpg",
       "images": [
         {
-          "id": "news:rodong-sinmun:5f432b744f28b8e5fb929dca:image:1158b4cda21e464bc36d8d2d46323059a08f72ab128820c887923da87b690cad",
-          "url": "",
-          "cachedUrl": "/data/news/assets/rodong-sinmun/1158b4cda21e464bc36d8d2d46323059a08f72ab128820c887923da87b690cad.jpg",
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/1158b4cda21e464bc36d8d2d46323059a08f72ab128820c887923da87b690cad.jpg",
-          "refererUrl": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wNy0wMzdAMkAyQEAwQDIzQA==",
+          "id": "news:rodong-sinmun:9636f616686d858c924e5cd0:image:9636f616686d858c924e5cd0d4ed3670453035dc39c5a5451bd17d45a366b900",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8wOC8yMS8yMDI2LTEyLTA4LTAxMy8yMDI2LTEyLTA4LTAwMS5qcGc==",
+          "cachedUrl": "",
+          "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8wOC8yMS8yMDI2LTEyLTA4LTAxMy8yMDI2LTEyLTA4LTAwMS5qcGc==",
+          "cachedThumbnailUrl": "",
+          "refererUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8wOC8yMS8yMDI2LTEyLTA4LTAxMy8yMDI2LTEyLTA4LTAwMS5qcGc==",
           "displayOrder": 0
         },
         {
-          "id": "news:rodong-sinmun:5f432b744f28b8e5fb929dca:image:c72532e84ad73fcc17c83208a57b2c11a0dcc6d50a9a39a87b403ff5e04a54e9",
-          "url": "",
-          "cachedUrl": "/data/news/assets/rodong-sinmun/c72532e84ad73fcc17c83208a57b2c11a0dcc6d50a9a39a87b403ff5e04a54e9.jpg",
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/c72532e84ad73fcc17c83208a57b2c11a0dcc6d50a9a39a87b403ff5e04a54e9.jpg",
-          "refererUrl": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wNy0wMzdAMkAyQEAwQDIzQA==",
+          "id": "news:rodong-sinmun:9636f616686d858c924e5cd0:image:5a39ac08f1ff1374f92583cfe8a6bf9386790b0124052541c03817b5536d27eb",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8wOC8yMS8yMDI2LTEyLTA4LTAxMy8yMDI2LTEyLTA4LTAwMi5qcGc==",
+          "cachedUrl": "",
+          "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8wOC8yMS8yMDI2LTEyLTA4LTAxMy8yMDI2LTEyLTA4LTAwMi5qcGc==",
+          "cachedThumbnailUrl": "",
+          "refererUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8wOC8yMS8yMDI2LTEyLTA4LTAxMy8yMDI2LTEyLTA4LTAwMS5qcGc==",
           "displayOrder": 1
         },
         {
-          "id": "news:rodong-sinmun:5f432b744f28b8e5fb929dca:image:e6a13e49e6b81497eede1c9e611db494deab13f86df8b33aa8576d8687b31409",
-          "url": "",
-          "cachedUrl": "/data/news/assets/rodong-sinmun/e6a13e49e6b81497eede1c9e611db494deab13f86df8b33aa8576d8687b31409.jpg",
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/e6a13e49e6b81497eede1c9e611db494deab13f86df8b33aa8576d8687b31409.jpg",
-          "refererUrl": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wNy0wMzdAMkAyQEAwQDIzQA==",
+          "id": "news:rodong-sinmun:9636f616686d858c924e5cd0:image:ac35292ee4e98483a55f0207ebcf614a6c2e14a5af644e4d2880cfad36ad3b47",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8wOC8yMS8yMDI2LTEyLTA4LTAxMy8yMDI2LTEyLTA4LTAwMy5qcGc==",
+          "cachedUrl": "",
+          "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8wOC8yMS8yMDI2LTEyLTA4LTAxMy8yMDI2LTEyLTA4LTAwMy5qcGc==",
+          "cachedThumbnailUrl": "",
+          "refererUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8wOC8yMS8yMDI2LTEyLTA4LTAxMy8yMDI2LTEyLTA4LTAwMS5qcGc==",
           "displayOrder": 2
         },
         {
-          "id": "news:rodong-sinmun:5f432b744f28b8e5fb929dca:image:1ecdefd048a60a172478d0defa7a5d53176eeea6b53e574fb95db7b153ec6470",
-          "url": "",
-          "cachedUrl": "/data/news/assets/rodong-sinmun/1ecdefd048a60a172478d0defa7a5d53176eeea6b53e574fb95db7b153ec6470.jpg",
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/1ecdefd048a60a172478d0defa7a5d53176eeea6b53e574fb95db7b153ec6470.jpg",
-          "refererUrl": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wNy0wMzdAMkAyQEAwQDIzQA==",
+          "id": "news:rodong-sinmun:9636f616686d858c924e5cd0:image:6709b1ecd51b284a63de5b5a53c323e8eabd2711c1d4319759b3ae90dd8cfded",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8wOC8yMS8yMDI2LTEyLTA4LTAxMy8yMDI2LTEyLTA4LTAwNC5qcGc==",
+          "cachedUrl": "",
+          "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8wOC8yMS8yMDI2LTEyLTA4LTAxMy8yMDI2LTEyLTA4LTAwNC5qcGc==",
+          "cachedThumbnailUrl": "",
+          "refererUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8wOC8yMS8yMDI2LTEyLTA4LTAxMy8yMDI2LTEyLTA4LTAwMS5qcGc==",
           "displayOrder": 3
+        },
+        {
+          "id": "news:rodong-sinmun:9636f616686d858c924e5cd0:image:dd44c11e21828fef2247f128ddf205c7b4db7992fb4b08c3d9b61037e38c737f",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8wOC8yMS8yMDI2LTEyLTA4LTAxMy8yMDI2LTEyLTA4LTAwNS5qcGc==",
+          "cachedUrl": "",
+          "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8wOC8yMS8yMDI2LTEyLTA4LTAxMy8yMDI2LTEyLTA4LTAwNS5qcGc==",
+          "cachedThumbnailUrl": "",
+          "refererUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8wOC8yMS8yMDI2LTEyLTA4LTAxMy8yMDI2LTEyLTA4LTAwMS5qcGc==",
+          "displayOrder": 4
+        },
+        {
+          "id": "news:rodong-sinmun:9636f616686d858c924e5cd0:image:a3cd796bcb8543defd021dcd7181a36ed63906f1dc06ff11a50985f5e0ca1256",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8wOC8yMS8yMDI2LTEyLTA4LTAxMy8yMDI2LTEyLTA4LTAwNi5qcGc==",
+          "cachedUrl": "",
+          "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8wOC8yMS8yMDI2LTEyLTA4LTAxMy8yMDI2LTEyLTA4LTAwNi5qcGc==",
+          "cachedThumbnailUrl": "",
+          "refererUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8wOC8yMS8yMDI2LTEyLTA4LTAxMy8yMDI2LTEyLTA4LTAwMS5qcGc==",
+          "displayOrder": 5
+        },
+        {
+          "id": "news:rodong-sinmun:9636f616686d858c924e5cd0:image:5c329d156acbf5131726ef105ff762be7dfd05fe972596ae90f613b017f03ba4",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8wOC8yMS8yMDI2LTEyLTA4LTAxMy8yMDI2LTEyLTA4LTAwNy5qcGc==",
+          "cachedUrl": "",
+          "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8wOC8yMS8yMDI2LTEyLTA4LTAxMy8yMDI2LTEyLTA4LTAwNy5qcGc==",
+          "cachedThumbnailUrl": "",
+          "refererUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8wOC8yMS8yMDI2LTEyLTA4LTAxMy8yMDI2LTEyLTA4LTAwMS5qcGc==",
+          "displayOrder": 6
+        },
+        {
+          "id": "news:rodong-sinmun:9636f616686d858c924e5cd0:image:ffbbdcb6de4c707a916929708048cee6c0d79921f7ebd2cc426821d875870acc",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8wOC8yMS8yMDI2LTEyLTA4LTAxMy8yMDI2LTEyLTA4LTAwOC5qcGc==",
+          "cachedUrl": "",
+          "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8wOC8yMS8yMDI2LTEyLTA4LTAxMy8yMDI2LTEyLTA4LTAwOC5qcGc==",
+          "cachedThumbnailUrl": "",
+          "refererUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8wOC8yMS8yMDI2LTEyLTA4LTAxMy8yMDI2LTEyLTA4LTAwMS5qcGc==",
+          "displayOrder": 7
+        }
+      ],
+      "videos": []
+    },
+    "news:rodong-sinmun:a194bf3e7c7c96ba662298a6": {
+      "id": "news:rodong-sinmun:a194bf3e7c7c96ba662298a6",
+      "title": "가자지대에서 계속되는 이스라엘의 살륙만행",
+      "date": "2026-12-08",
+      "snippet": "가자지대에서 계속되는 이스라엘의 살륙만행",
+      "body": "가자지대에서 계속되는 이스라엘의 살륙만행",
+      "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wOC0wNThAMkAzQEAwQDQxQA==",
+      "mediaType": "article",
+      "sourceId": "rodong-sinmun",
+      "sourceName": "로동신문",
+      "categories": [
+        "important"
+      ],
+      "categoryOrders": {
+        "important": 40
+      },
+      "featuredSections": [],
+      "thumbnailUrl": "",
+      "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/5a75a7e597dce677280db06aec8855e12e5b77b103dfa7ef4d55ea60b8dd4a76.jpg",
+      "images": [
+        {
+          "id": "news:rodong-sinmun:a194bf3e7c7c96ba662298a6:image:5a75a7e597dce677280db06aec8855e12e5b77b103dfa7ef4d55ea60b8dd4a76",
+          "url": "",
+          "cachedUrl": "/data/news/assets/rodong-sinmun/5a75a7e597dce677280db06aec8855e12e5b77b103dfa7ef4d55ea60b8dd4a76.jpg",
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/5a75a7e597dce677280db06aec8855e12e5b77b103dfa7ef4d55ea60b8dd4a76.jpg",
+          "refererUrl": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wOC0wNThAMkAzQEAwQDQxQA==",
+          "displayOrder": 0
+        },
+        {
+          "id": "news:rodong-sinmun:a194bf3e7c7c96ba662298a6:image:e8f26edcba1c6dbb609849c8a9d7cdae9ed5f7f476dcdf1401fbbe241e92ee46",
+          "url": "",
+          "cachedUrl": "/data/news/assets/rodong-sinmun/e8f26edcba1c6dbb609849c8a9d7cdae9ed5f7f476dcdf1401fbbe241e92ee46.jpg",
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/e8f26edcba1c6dbb609849c8a9d7cdae9ed5f7f476dcdf1401fbbe241e92ee46.jpg",
+          "refererUrl": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0wOC0wNThAMkAzQEAwQDQxQA==",
+          "displayOrder": 1
         }
       ],
       "videos": []
@@ -1003,54 +1036,70 @@
       "images": [],
       "videos": []
     },
-    "news:rodong-sinmun:5246c06ad76868f405ea8bd0": {
-      "id": "news:rodong-sinmun:5246c06ad76868f405ea8bd0",
-      "title": "온 평남탄전이 부글부글 끓는다\n천성청년탄광 서은철채탄중대의 증산소식에 접하고 순천과 덕천, 북창,\n개천, 득장, 안주지구의 탄부들이 경쟁적으로 더 높은 생산목표점령을 결의,\n많은 단위가 2년분계획수행에로 힘차게 매진",
-      "date": "2026-07-14",
-      "snippet": "온 평남탄전이 부글부글 끓는다",
-      "body": "온 평남탄전이 부글부글 끓는다\n\n천성청년탄광 서은철채탄중대의 증산소식에 접하고 순천과 덕천, 북창,\n\n개천, 득장, 안주지구의 탄부들이 경쟁적으로 더 높은 생산목표점령을 결의,\n\n많은 단위가 2년분계획수행에로 힘차게 매진\n\n나라의 석탄생산에서 큰 몫을 맡고있는 평남탄전이 증산투쟁으로 부글부글 끓고있다.\n\n당중앙위원회 제9기 제2차전원회의에서 석탄공업을 추켜세우며 전국의 탄광마을을 현대적으로 개변시킬데 대한 결정이 채택되였다는 소식에 접하고 크나큰 감격과 흥분에 휩싸여 충성과 보답의 맹세를 굳게 다지고다진 이곳 일군들과 탄부들이 새 기준, 새 기록창조의 불길을 더욱 세차게 지펴올리고있다.\n\n천성청년탄광 8갱 서은철채탄중대와 봉천탄광 혁신1갱 채탄5중대, 남양탄광 차광수청년돌격대를 비롯하여 여러 채탄, 굴진단위에서 년간, 3.4분기계획을 앞당겨 수행하고 보다 높은 증산목표를 향해 기세차게 내달리는 속에 평남탄전의 여러 탄광, 련합기업소의 생산실적은 계속 뛰여오르고있다.\n\n새로운 5개년계획수행의 첫해인 올해에 평남탄전에서 세차게 타오르고있는 증산투쟁의 불길은 당의 하늘같은 은덕에 자랑찬 석탄생산성과로 보답하려는 애국탄부들의 열의가 얼마나 강렬한가를 뚜렷이 보여주고있다.\n\n경애하는 김정은동지께서는 다음과 같이 말씀하시였다.\n\n《석탄공업부문에서 생산적앙양의 불길을 세차게 지펴올려 화력발전소들과 인민경제 여러 부문에 석탄을 충분히 대주어야 합니다.》\n\n순천지구청년탄광련합기업소에서 증산투쟁의 숨결이 날로 높아지고있다.\n\n서은철채탄중대가 이룩한 기적적인 증산소식은 지난 3월 15일 경애하는 총비서동지를 탄광에 모시고 최고인민회의 제15기 대의원선거를 진행하는 무상의 영광을 받아안고 애국탄증산의 불길을 세차게 지펴올려온 천성의 탄부들을 비롯하여 온 련합기업소의 일군들과 로동계급을 최대로 분발시켰다.\n\n우리도 당의 은덕에 진정으로 보답할줄 아는 참된 애국탄부가 되자.\n\n련합기업소의 각 탄광 막장들에서 격식없이 진행된 모임들에서는 이런 목소리가 울려나왔고 새로운 목표들이 세워졌다.\n\n2.8직동청년탄광 김혁청년돌격대와 9갱 굴진3소대, 차광수청년돌격대, 승리갱, 6갱 채탄1중대, 5갱 채탄5중대, 9갱 채탄2중대, 7갱 채탄1중대, 8갱 채탄3중대, 령대청년탄광 5갱 채탄2중대, 2갱 채탄4중대를 비롯한 수십개 단위가 년간계획을 훨씬 넘쳐 수행할것을 결의하였다.\n\n련합기업소참모부에서 대중의 투쟁기세가 날로 앙양되는데 맞게 생산조직과 지휘를 박력있게 해나가고있다.설비운전공, 보전공력량을 강화하고 압축기, 권양기, 뽐프와 벨트콘베아를 비롯한 막장설비들의 만가동을 보장하는데 모를 박고 조직사업과 총화사업을 심화시키는 한편 앞선 굴진단위들의 경험을 일반화하여 련합기업소적인 굴진실적을 끌어올리기 위한 사업을 박력있게 내밀고있다.\n\n석탄공업부문의 선구자, 전형단위의 영예를 지닌 천성청년탄광과 2.8직동청년탄광, 령대청년탄광의 탄부들은 한t의 석탄이라도 더 캐내고 1m의 굴진이라도 더 내밀기 위해 한교대더하기, 한발파더하기, 한탄차더하기를 비롯한 여러가지 대중운동을 활발히 벌리며 새 기준, 새 기록창조에 더욱 박차를 가하고있다.\n\n덕천지구탄광련합기업소의 일군들과 탄부들도 석탄증산으로 전진하는 조국에 비약의 숨결을 더해줄 일념 안고 증산의 담보를 마련하기 위한 굴진에 더 큰 박차를 가하고있다.\n\n련합기업소에서는 탄광들에서 구체적인 계획밑에 압축기와 뽐프 등에 대한 점검과 보수를 순차적으로, 집중적으로 진행하도록 하는 한편 《사회주의애국운동기록장》을 적극 리용하여 긍정적인 대상들을 널리 소개선전함으로써 막장마다에 따라앞서기, 따라배우기, 경험교환운동의 불길이 타오르도록 하고있다.\n\n당중앙위원회 제9기 제2차전원회의 결정을 받아안고 충성과 애국의 의지를 백배한 련합기업소의 굴진공들은 소대별, 교대별사회주의경쟁을 맹렬히 벌리면서 굴진실적을 부쩍 끌어올리고있다.\n\n자기 교대를 마치면 스스로 다음교대 성원이 되여 연장작업을 하며 위훈의 땀을 바쳐가고있는 굴진공들, 가정에서 쓰려고 저축해놓았던 자금으로 여러가지 자재를 마련해가지고 일터에 나와 헌신적인 투쟁을 벌리는 탄부들이 많아지는 속에 련합기업소의 굴진실적은 날마다 뛰여오르고있다.남양탄광 차광수청년돌격대, 덕천탄광 향덕갱 고속도굴진소대의 굴진공들이 올해에 2년분계획을 수행할 목표를 내세우고 진군속도를 높이고있으며 제남탄광 7갱 고속도굴진소대, 서창청년탄광 김혁청년돌격대를 비롯한 여러 굴진단위에서도 매일 굴진계획을 넘쳐 수행하며 기세좋게 내달리고있다.\n\n북창지구청년탄광련합기업소의 일군들과 탄부들도 탄부들을 위해 또다시 만짐우에 덧짐을 지며 탄광마을개변이라는 방대한 일감을 떠맡아안은 당의 은덕에 높은 석탄생산성과로 보답할 충성의 일념 안고 새로운 혁신, 대담한 창조, 부단한 전진의 기상을 고조시키고있다.\n\n풍곡, 인포, 남덕, 회안청년탄광의 탄부들이 천성청년탄광 8갱 서은철채탄중대처럼 시대의 전렬에서 내달릴 목표밑에 중대별, 소대별사회주의경쟁을 맹렬히 벌리며 집단적혁신을 일으키고있다.\n\n특히 풍곡청년탄광 1갱과 청년갱의 당원들이 대오의 앞장에서 기세를 올리고있다.이들은 공화국창건기념일까지 년간계획을 완수하는데서 자신들이 지닌 임무를 깊이 자각하고 어렵고 힘든 모퉁이마다 선참으로 어깨를 들이밀며 매일 석탄생산계획을 130%이상 수행하고있다.\n\n련합기업소의 일군들은 화선식정치사업을 힘있게 벌리는 한편 탐사와 굴진을 확고히 선행하고 석탄생산과 로동조건, 생활조건을 개선하는데 선차적인 힘을 넣어 탄부들의 앙양된 열의가 높은 실적으로 이어지게 하고있다.그 과정에 련합기업소에서는 7월에 들어와 현재까지 수천t의 석탄을 증산하는 성과가 이룩되였다.\n\n개천지구탄광련합기업소에서도 집단적혁신의 불길이 세차게 타오르고있다.\n\n년간계획을 앞당겨 완수한데 이어 2년분계획수행에 매진하고있는 봉천탄광 혁신1갱 채탄5중대 채탄공들과 개천탄광 길영조청년돌격대원들이 서로 돕고 이끄는 집단주의기풍을 적극 발휘하며 계속혁신, 계속전진의 기상을 높이 떨치고있다.\n\n이에 뒤질세라 조양탄광 3갱 고속도굴진소대, 봉천탄광 차광수청년돌격대, 봉천탄광 봉천갱 채탄2중대를 비롯한 여러 단위가 새 기준, 새 기록창조의 불길을 지펴올리며 련일 높은 실적을 기록하고있다.\n\n생산조건은 어렵지만 이들은 당의 크나큰 믿음과 사랑에 보답하는 길은 석탄증산에 있다는 억척의 신념으로 부닥치는 애로와 난관을 맞받아 뚫고나가며 위훈창조에 매진하고있다.\n\n득장, 안주지구탄광련합기업소의 여러 탄광에서도 많은 굴진, 채탄단위들이 천성청년탄광 8갱 서은철채탄중대의 탄부들처럼 당의 하늘같은 믿음과 사랑에 석탄증산으로 보답할 충성의 맹세를 안고 일터마다에서 새로운 혁신창조의 불길을 세차게 지펴올리고있다.\n\n본사기자 정경철\n\n-남덕청년탄광에서-\n\n-월봉탄광에서-\n\n-령대청년탄광에서-",
-      "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0wNy0xNC0wMTRANEA3QEAwQDk5QA==",
+    "news:rodong-sinmun:c941a5852e835e08db0bd175": {
+      "id": "news:rodong-sinmun:c941a5852e835e08db0bd175",
+      "title": "나라의 과학기술발전을 위한 길에서\n제일먼저 찾으신 곳",
+      "date": "2026-09-20",
+      "snippet": "나라의 과학기술발전을 위한 길에서",
+      "body": "나라의 과학기술발전을 위한 길에서\n\n제일먼저 찾으신 곳\n\n2014년 10월 어느날 경애하는 총비서동지께서는 새로 일떠선 과학자살림집들을 돌아보시기 위해 위성과학자주택지구로 나오시였다.\n\n이날 경애하는 총비서동지께서 제일먼저 돌아보신 곳은 다름아닌 과학자자녀들이 공부하게 될 위성소학교였다.\n\n크나큰 격정에 겨워 인사를 드리는 학교일군의 손을 따뜻이 잡아주신 경애하는 총비서동지께서는 머지않아 좋아라 웃고떠들며 학교에 들어설 아이들의 모습을 그려보시는듯 환한 미소를 지으시고 학교구내를 둘러보시였다.\n\n이윽고 천천히 현관계단으로 오르시면서 그이께서는 위성소학교는 국가과학원의 과학자자녀들이 공부하는 학교인것만큼 과학자후비들이 자라는 곳이라고 말할수 있다고 말씀하시였다.\n\n과학자후비들이 자라는 곳!\n\n그제서야 일군들은 경애하는 총비서동지께서 어찌하여 새로 일떠선 과학자살림집들을 돌아보시기에 앞서 과학자자녀들이 공부할 교정부터 찾으시였는지 다소나마 깨달을수 있었다.\n\n정녕 과학자자녀들이 과학으로 당과 조국을 받들어가는 부모들처럼 어엿한 과학인재들로 자라나기를 바라시여, 앞으로 과학자후비들로 자라날 아이들을 위한 학교가 훌륭히 일떠선것이 더없이 기쁘시여 이곳을 먼저 찾으신것 아니랴.\n\n이윽하여 경애하는 총비서동지께서는 대를 이어가면서 하는것이 혁명인데 과학연구사업도 대를 이어가면서 하도록 하여야 한다고 뜨겁게 말씀하시였다.\n\n경애하는 총비서동지의 가르치심은 과학자자녀들을 어려서부터 잘 키워 꼭 훌륭한 과학자후비들로 자라나게 해야 한다는 자애로운 어버이의 간곡한 당부로 일군들의 가슴마다에 깊이 새겨지였다.\n\n과학의 어머니는 교육\n\n2020년 12월 어느날 경애하는 총비서동지께서 당중앙위원회 책임일군들을 만나신 자리에서 교육사업과 관련한 귀중한 가르치심을 주실 때였다.\n\n경애하는 그이께서는 최근에 우리가 교육사업을 중시하면서 과학의 어머니는 교육이라는 시대어를 내놓았다고 하시면서 과학의 어머니가 교육이라는것은 그 어느 고전에서도 찾아볼수 없는 새로운 리론이라고, 지금까지 이런 정당한 리치를 한마디로 규제한 리론은 없었다고 뜻깊게 말씀하시였다.\n\n우리 나라를 교육의 나라, 인재강국으로 빛내이려는 당중앙의 원대한 구상에 따라 온 나라에 새 세기 교육혁명의 불길이 거세차게 타번지는 속에 태여난 시대어인 과학의 어머니는 교육!\n\n외워볼수록 당중앙위원회 제7기 제5차전원회의장에서 경애하는 총비서동지의 이 뜻깊은 말씀을 처음으로 받아안던 충격이 일군들의 가슴을 세차게 울려주었다.\n\n바로 1년전 경애하는 총비서동지께서는 당중앙전원회의의 높은 연단에서 과학이 경제발전을 견인하는 기관차라면 과학의 어머니는 교육이라는 유명한 명제를 내놓으시였던것이다.\n\n과학과 교육과의 관계를 새롭게 밝힌 절세위인의 고귀한 가르치심을 새겨안으며 격정을 금치 못했던 그들이였다.\n\n일군들은 다시금 불러보았다.\n\n과학의 어머니는 교육!\n\n여기에는 교육은 과학발전의 기초, 선결조건이며 교육의 질적수준에 따라 과학기술발전수준이 결정된다는것 다시말하여 과학기술발전을 떠메고나갈 인재들은 교육에 의하여 육성되므로 교육을 중시하고 그 발전에 선차적인 힘을 넣어야 과학기술의 발전이 담보된다는 깊은 뜻이 담겨져있는것이다.\n\n이날 일군들은 교육강국, 인재강국건설이자 곧 경제강국건설이고 사회주의강국건설임을 다시금 새겨안게 되였다.\n\n본사기자 차분이",
+      "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0wOS0yMC0wMTRAM0A1QEAwQDc0QA==",
       "mediaType": "article",
       "sourceId": "rodong-sinmun",
       "sourceName": "로동신문",
       "categories": [
-        "domestic"
+        "anecdote"
       ],
       "categoryOrders": {
-        "domestic": 117
+        "anecdote": 73
       },
       "featuredSections": [],
       "thumbnailUrl": "",
-      "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/ac103b7699c5d3dd5d157316f2b8a3804fa3915bd592a84729198a414636819e.jpg",
-      "images": [
-        {
-          "id": "news:rodong-sinmun:5246c06ad76868f405ea8bd0:image:ac103b7699c5d3dd5d157316f2b8a3804fa3915bd592a84729198a414636819e",
-          "url": "",
-          "cachedUrl": "/data/news/assets/rodong-sinmun/ac103b7699c5d3dd5d157316f2b8a3804fa3915bd592a84729198a414636819e.jpg",
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/ac103b7699c5d3dd5d157316f2b8a3804fa3915bd592a84729198a414636819e.jpg",
-          "refererUrl": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0wNy0xNC0wMTRANEA3QEAwQDk5QA==",
-          "displayOrder": 0
-        },
-        {
-          "id": "news:rodong-sinmun:5246c06ad76868f405ea8bd0:image:888839da46ed6a66cf1202d26b2fd23b4fa39e2f2ae13eb6747c0447bba2da3c",
-          "url": "",
-          "cachedUrl": "/data/news/assets/rodong-sinmun/888839da46ed6a66cf1202d26b2fd23b4fa39e2f2ae13eb6747c0447bba2da3c.jpg",
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/888839da46ed6a66cf1202d26b2fd23b4fa39e2f2ae13eb6747c0447bba2da3c.jpg",
-          "refererUrl": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0wNy0xNC0wMTRANEA3QEAwQDk5QA==",
-          "displayOrder": 1
-        },
-        {
-          "id": "news:rodong-sinmun:5246c06ad76868f405ea8bd0:image:b3067d78ab0c5f3efa31bb428e9118a384aae37956a91604d1406138a9f4c5a7",
-          "url": "",
-          "cachedUrl": "/data/news/assets/rodong-sinmun/b3067d78ab0c5f3efa31bb428e9118a384aae37956a91604d1406138a9f4c5a7.jpg",
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/b3067d78ab0c5f3efa31bb428e9118a384aae37956a91604d1406138a9f4c5a7.jpg",
-          "refererUrl": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0wNy0xNC0wMTRANEA3QEAwQDk5QA==",
-          "displayOrder": 2
-        }
+      "cachedThumbnailUrl": "",
+      "images": [],
+      "videos": []
+    },
+    "news:rodong-sinmun:9b17a96040dad2bcfff28301": {
+      "id": "news:rodong-sinmun:9b17a96040dad2bcfff28301",
+      "title": "과학기술중시기풍이 확립되던 나날에\n제품설계보다 선행시켜야 할 문제",
+      "date": "2026-06-30",
+      "snippet": "과학기술중시기풍이 확립되던 나날에",
+      "body": "과학기술중시기풍이 확립되던 나날에\n\n제품설계보다 선행시켜야 할 문제\n\n2022년 11월 어느날 경애하는 총비서동지께서 묘향산의료기구공장을 찾으시였을 때의 일이다.\n\n이날 혁명사적교양실을 돌아보시던 경애하는 총비서동지께서는 도, 시, 군, 공장, 리병원들과 진료소들에 없어서는 안될 필수적인 의료설비, 기구들을 우리의 기술, 우리의 설비로, 우리 식으로 만들어 충분히 보장해주어야 한다고 하시면서 이렇게 말씀하시였다.\n\n묘향산의료기구공장에서 최근 1~2년동안 이악하게 투쟁하여 좋은 성과를 거둔것처럼 계속 새 제품을 개발하기 위한 사업에 공장의 기술력량을 지향시켜야 한다고, 목표를 높이 정하고 그것을 돌파하자면 제기되는 과학기술적인 문제들을 해결하고 생산자들의 기술기능수준을 높여야 한다고.\n\n일군들의 생각은 깊어졌다.생산장성의 열쇠도, 제품의 질제고를 위한 담보도 과학기술에서 찾도록 이끄시는 경애하는 총비서동지의 숭고한 의도가 심중에 더욱 마쳐와서였다.\n\n연혁소개실을 돌아보시고 총조립직장으로 향하시던 경애하는 총비서동지께서는 멋있게 지어놓은 한 건물을 보게 되시였다.\n\n공장일군은 경애하는 그이께 그 건물이 과학기술보급실이라고 보고드리였다.그러자 경애하는 총비서동지께서는 과학기술보급실을 번듯하게 지어만 놓지 말고 운영을 잘하여야 한다고 하시면서 과학기술학습체계를 세울데 대하여, 제품설계보다 더 선행시켜야 할것이 새 기술을 받아들이기 위한 학습이라는데 대하여 강조하시였다.\n\n일군들은 경애하는 총비서동지의 말씀을 자자구구 새기며 그이의 뜻대로 과학기술을 중시하고 과학기술에 의거하여 모든 문제들을 풀어나갈 굳은 결의를 가다듬었다.\n\n종합조종실에서 남기신 당부\n\n2024년 1월 어느날 경애하는 총비서동지께서는 새로 일떠선 광천닭공장에 거룩한 자욱을 새기시였다.\n\n경애하는 그이께서 종합조종실에 들어서시였을 때였다.국가과학원의 한 연구소의 일군이 경애하는 총비서동지께 정중히 인사를 드리고나서 자기들의 연구소에서 구축한 통합생산체계에 대하여 해설해드리였다.\n\n경애하는 총비서동지께서는 그에게 생산공정설비들의 현대화정도가 어느 수준인가고 물으시였다.\n\n그의 대답을 들으신 경애하는 총비서동지께서는 전력감시계통과 닭호동감시체계를 직접 료해하시고나서 공장의 현대화와 통합생산체계구축을 바로 이렇게 해야 한다고 말씀하시였다.\n\n과분한 치하를 받은 연구소의 일군은 과학자들이 이번에 광천닭공장의 통합생산체계구축에 달라붙어 과학기술계산체계를 새롭게 구축한데 대하여 말씀올리였다.\n\n그를 정겹게 바라보시던 경애하는 총비서동지께서는 최량화를 실현하여 원가를 최소로 하는 문제는 앞으로 과학계가 계속 들고나가야 한다는 격려어린 말씀을 주시였다.\n\n계속하시여 경애하는 총비서동지께서는 일군들에게 광천닭공장과 같이 현대화수준이 높은 닭공장들을 계속 건설할데 대한 귀중한 가르치심을 주시였다.그러시고는 연구소의 일군을 또다시 미덥게 바라보시며 앞으로 축적한 경험과 기술을 가지고 새로 짓는 닭공장들의 현대화를 적극 도와주어야 한다고 간곡히 당부하시였다.\n\n그는 눈시울을 적시며 이렇게 마음속으로 아뢰였다.\n\n(경애하는 총비서동지께서 바라시는대로 과학기술의 위력으로 더 좋은 래일을 앞당겨오는데 열정과 지혜를 다 바쳐가겠습니다.)\n\n본사기자 최문경",
+      "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0wNi0zMC0wMTZAM0AxMUBAMEAxNTZA==",
+      "mediaType": "article",
+      "sourceId": "rodong-sinmun",
+      "sourceName": "로동신문",
+      "categories": [
+        "anecdote"
       ],
+      "categoryOrders": {
+        "anecdote": 206
+      },
+      "featuredSections": [],
+      "thumbnailUrl": "",
+      "cachedThumbnailUrl": "",
+      "images": [],
+      "videos": []
+    },
+    "news:rodong-sinmun:cf3e28d454fcd8501494c673": {
+      "id": "news:rodong-sinmun:cf3e28d454fcd8501494c673",
+      "title": "전면적국가부흥의 새시대는 이렇게 개척되였다\n사회주의농촌건설의 새 력사(2)\n온 나라 농장벌에 약동의 새 모습이 펼쳐지기까지",
+      "date": "2026-05-31",
+      "snippet": "전면적국가부흥의 새시대는 이렇게 개척되였다",
+      "body": "전면적국가부흥의 새시대는 이렇게 개척되였다\n\n사회주의농촌건설의 새 력사(2)\n\n온 나라 농장벌에 약동의 새 모습이 펼쳐지기까지\n\n50년, 100년을 내다보는 관개체계로\n\n2022년 12월말이였다.당중앙위원회 제8기 제6차전원회의가 진행되고있던 어느날 경애하는 총비서동지께서는 분과별 연구 및 협의회에서 토의작성된 관개공사계획을 료해하시였다.\n\n소극적으로 작성된 계획을 보시는 경애하는 총비서동지의 심중은 참으로 무거우시였다.당결정의 운명을 걸고 농촌발전을 위한 사업을 강력히 견인해야 할 일군들이 아직까지 당의 의도에 따라서지 못하고있는것이 안타까우시였다.\n\n경애하는 총비서동지께서는 전원회의가 한창 진행되고있던 12월 30일 당과 정부의 책임일군들에게 결연히 말씀하시였다.\n\n나라의 관개체계를 정비보강하고 완성하는 사업을 대자연개조사업으로 통이 크게 밀고나가야 하겠다고, 이 사업은 어벌이 크게 작전하고 진행하지 않으면 실현하기 힘들다고.\n\n그러시면서 경애하는 총비서동지께서는 나라의 관개체계를 정비보강하고 완성하는 사업도 해마다 평양시에 1만세대의 살림집을 한세대도 곯지 않게 무조건 건설해나가고있는것처럼 면밀하게 작전하고 국가적으로 달라붙어 진행해나가야 한다고 간곡히 이르시였다.\n\n경애하는 그이께서는 관개공사를 할바에는 힘에 부쳐도 한번 할 때 영구적으로 하여야 한다고 하시면서 농사에서 제기되는 물문제를 푸는것은 우리 농민들의 세기적인 숙망을 풀기 위한 사업인것만큼 설계를 50년, 100년을 내다보면서 온전하게 하여야 한다고 강조하시였다.\n\n경애하는 총비서동지께서 조국의 먼 앞날까지 내다보시며 펼쳐주신 통이 큰 구상과 작전에 의해 나라의 관개체계는 더욱 완비되였고 오늘 농업근로자들은 그 덕을 단단히 보며 농업생산에서 뚜렷한 결실을 이룩하고있다.\n\n새해벽두에 찾으신 농기계전시회장\n\n새해를 맞이한 온 나라 인민들이 즐거운 휴식의 한때를 보내던 2024년 1월 2일이였다.\n\n농기계전시회장에 나오신 경애하는 총비서동지를 우러르며 일군들은 눈시울이 젖어드는것을 어찌할수 없었다.나라의 농업발전을 위해 얼마나 마음쓰시였으면 이렇듯 새해벽두부터 로고를 바쳐가시랴.\n\n전시회장을 둘러보신 경애하는 총비서동지께서는 새시대 농촌혁명강령을 실현하는데서 농기계공업은 매우 중요한 자리를 차지한다고, 농기계공업을 발전시키자면 사람들이 서로 경험도 교환하고 좋은 성과도 적극 받아들일수 있게 전시회 같은것을 자주 조직하여야 한다고, 그래서 자신께서는 이번 농기계전시회에 큰 의의를 부여하고있다고 말씀하시였다.\n\n현대적이며 능률높은 농기계들을 많이 생산하여 농촌에 보내줌으로써 농업근로자들을 어렵고 힘든 로동에서 하루빨리 해방시키시려는 간절한 념원, 사회주의전야에 우리가 만든 농기계들이 꽉 차넘치게 하실 열망이 그리도 뜨거우시였기에 경애하는 총비서동지께서는 전시회장에 전시된 농기계들을 하나하나 보아주시며 그 성능과 기술적특성을 구체적으로 료해하시였다.\n\n이날 경애하는 그이께서는 현시기 농기계공업분야에서 비약적개변을 안아오는것은 혁명의 절박한 요구이고 또한 새시대 농촌혁명강령수행을 위한 중요한 담보로 된다고 하시면서 농기계발전전략을 정확히 수립하고 농기계생산부문의 현대화와 능력조성을 다그치는데서 나서는 원칙적문제들과 그를 위한 강령적과업들을 밝혀주시였다.\n\n농업생산력을 지속적인 발전궤도우에 올려세우기 위한 투쟁을 진두에서 이끄시는 경애하는 총비서동지의 현명한 령도따라 농기계공업분야에서의 비약적발전의 활로가 줄기차게 열리고있다.\n\n당중앙전원회의에서 취해주신 조치\n\n과학의 힘으로 농업생산력을 비약적으로 증대시키기 위해 크나큰 심혈과 로고를 바쳐오신 경애하는 총비서동지께서는 중요당회의들에서도 나라의 농업과학기술을 발전시킬데 대하여 강조하시였다.\n\n력사적인 당중앙위원회 제8기 제7차전원회의에서도 경애하는 총비서동지께서는 제일 절실한 농업문제, 식량문제를 푸는데서 농업과학연구부문이 들고일어나 당당히 제몫을 하여야 한다고 하시면서 우리 농업을 선진적이며 현대적인 농업으로 발전시키는데 필요한 연구과제들을 실속있게 추진할데 대한 구체적인 과업들을 명시하시였다.\n\n나라의 농업발전을 위해 과학적인 방략들을 밝혀주시는 경애하는 총비서동지를 우러르며 전원회의참가자들모두가 격동된 심정을 금치 못하였다.\n\n경애하는 총비서동지의 가르치심이 또다시 그들의 가슴을 세차게 울려주었다.\n\n올해 농사를 잘 짓는것도 중요하지만 앞으로 나라의 농업과학기술발전을 위한 토대를 높은 수준에 올려세우는 사업도 절대로 미룰수 없는 중대국사이다.\n\n절대로 미룰수 없는 중대국사!\n\n정녕 이것은 과학의 힘으로 가까운 년간에 우리의 농업을 안전하고 지속적인 발전궤도우에 올려세우시려는 경애하는 총비서동지의 확고부동한 의지의 발현이였다.\n\n그 전원회의에서 경애하는 총비서동지께서는 농업연구원을 농업과학원으로 승격시킬데 대한 조치도 취해주시였다.\n\n진정 경애하는 총비서동지의 현명한 령도에 의해 우리의 농업은 선진적인 농업과학기술에 의거하여 그 생산력이 더욱 증대되고있다.\n\n몸소 밝혀주신 증산의 열쇠\n\n농업근로자들의 애국심과 정신력, 창조적적극성을 발양시킨다면 나라의 농업을 비약적으로 발전시킬수 있다는것이 경애하는 총비서동지의 드팀없는 의지이다.\n\n식량증산투쟁을 힘있게 벌려 가까운 앞날에 우리 나라를 쌀이 남아돌아가는 나라로 만드실 확고한 결심을 지니신 경애하는 그이께서는 여러 기회에 농업근로자들의 정신력과 애국심을 발양시켜 기적과 변혁을 이룩할데 대한 귀중한 가르치심을 주시였다.\n\n2023년 12월 당중앙위원회 제8기 제9차전원회의에서도 경애하는 총비서동지께서는 도, 시, 군당과 농업부문 당조직들, 근로단체조직들에서는 농업지도일군들과 농촌초급일군, 농업근로자들의 정신력과 애국심을 더욱 발양시키고 집단적경쟁열풍으로 모든 농장, 작업반, 분조들의 농업생산을 다같이 추세우며 농촌의 발전을 다그치기 위한 조직정치사업을 힘있게 벌릴데 대하여 강조하시였다.\n\n농업증산의 열쇠는 농업부문 일군들과 근로자들의 정신력과 애국심을 적극 발양시키는데 있다는 경애하는 총비서동지의 숭고한 뜻, 당조직들이 정치사업의 무대를 포전으로 옮기고 경제선동을 힘있게 벌려 농장원들의 열의와 기세를 돋구어주고 온 농장벌이 알곡증산투쟁으로 끓어번지게 해야 한다는 그이의 높으신 의도는 일군들의 심중에 더욱 뜨겁게 새겨졌다.\n\n경애하는 총비서동지의 뜻을 받들고 전국의 농장벌 그 어디서나 농업근로자들을 당이 제시한 알곡생산목표점령에로 힘있게 불러일으키는 정치사업이 박력있게 진행되고 날로 비상히 앙양된 그들의 정신력은 풍요한 작황을 안아오는 튼튼한 담보로 되였다.\n\n본사기자 최문경",
+      "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0wNS0zMS0wMjJAM0AxM0BAMEAxOTJA==",
+      "mediaType": "article",
+      "sourceId": "rodong-sinmun",
+      "sourceName": "로동신문",
+      "categories": [
+        "anecdote"
+      ],
+      "categoryOrders": {
+        "anecdote": 302
+      },
+      "featuredSections": [],
+      "thumbnailUrl": "",
+      "cachedThumbnailUrl": "",
+      "images": [],
       "videos": []
     },
     "news:rodong-sinmun:edf7e8bcaa801b5f9b44183d": {
@@ -1067,7 +1116,7 @@
         "photo"
       ],
       "categoryOrders": {
-        "photo": 17
+        "photo": 18
       },
       "featuredSections": [],
       "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8wNS8yOS8yMS8yMDI2LTA1LTI5LTAxMy8yMDI2LTA1LTI5LTAwMS5qcGc==",
@@ -1171,6 +1220,38 @@
           "cachedThumbnailUrl": "",
           "refererUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8wNS8yOS8yMS8yMDI2LTA1LTI5LTAxMy8yMDI2LTA1LTI5LTAwMS5qcGc==",
           "displayOrder": 10
+        }
+      ],
+      "videos": []
+    },
+    "news:rodong-sinmun:6dd7e883b66cabab24213ba4": {
+      "id": "news:rodong-sinmun:6dd7e883b66cabab24213ba4",
+      "title": "우리 당을 굳건히 떠받드는 미더운 애국탄부들이 영광의 당대회를 증산의 성과로 마중가고있다\n람전의 탄부들이 계속 선두에서 내달린다\n자강도공급탄광의 탄부들 올해에 들어와 2천t의 애국탄을 마련",
+      "date": "2026-02-13",
+      "snippet": "우리 당을 굳건히 떠받드는 미더운 애국탄부들이 영광의 당대회를 증산의 성과로 마중가고있다",
+      "body": "우리 당을 굳건히 떠받드는 미더운 애국탄부들이 영광의 당대회를 증산의 성과로 마중가고있다\n\n람전의 탄부들이 계속 선두에서 내달린다\n\n자강도공급탄광의 탄부들 올해에 들어와 2천t의 애국탄을 마련\n\n경애하는 김정은동지께서는 다음과 같이 말씀하시였다.\n\n《지금 전체 당원들과 근로자들은 당에 대한 절대적인 신뢰심과 불타는 애국의 열의를 안고 혁명승리에 대한 확고한 신심에 넘쳐 사회주의강국건설을 위한 투쟁에 적극 떨쳐나서고있습니다.》\n\n온 나라 인민이 당 제9차대회를 향한 총진군에 더욱 박차를 가하고있는 속에 사회주의애국탄증산운동으로 그 이름 널리 알려진 자강도공급탄광에서 혁신의 소식이 전해졌다.\n\n이곳 일군들과 종업원들이 지난 12일까지 2천t의 애국탄을 마련하는 자랑찬 성과를 이룩하였다.\n\n지난해말 한자리에 모여앉은 탄광의 일군들은 영광의 당대회를 보다 큰 석탄증산성과로 맞이하기 위한 방도를 진지하게 토의하였다.\n\n여기서는 높아진 계획을 드팀없이 수행하면서 당면하여 뜻깊은 2월의 명절까지 2천t의 애국탄을 마련하자는 제안이 모두의 열렬한 지지속에 통과되였고 지상단위의 핵심적인 청년들로 돌격대를 새로 조직하여 작업개소를 늘이는 문제를 비롯하여 내세운 목표를 점령하기 위한 구체적인 조직사업이 이루어졌다.\n\n갱, 채탄, 굴진단위들에서 격식없이 진행된 협의회들에서는 애국의 바통을 변함없이 이어 석탄생산에서 새로운 혁신을 창조할 결의를 다지는 탄부들의 열띤 목소리가 울려나오고 창조적지혜가 합쳐지는 속에 증산의 방도들이 탐구되였다.\n\n신년경축행사에서 하신 경애하는 총비서동지의 연설은 사회주의애국탄증산운동에 또다시 분기해나선 탄광일군들과 종업원들의 투쟁열, 애국열을 비상히 고조시키였다.\n\n대중의 앙양된 열의에 맞게 탄광당조직에서는 선전선동사업을 다양한 형식과 방법으로 참신하게 벌려나갔다.석탄생산과 탄부들의 생활에 깊은 관심을 돌리며 탄광마을들을 개변시키기 위한 웅대한 구상도 펼쳐준 당의 은정과 믿음에 누구나 석탄증산으로 보답하자는 내용으로 일관된 정치사업들은 종업원들만이 아닌 탄광마을주민들과 녀맹원들의 가슴가슴이 하나의 지향, 하나의 열망으로 높뛰게 하였다.\n\n어제날 채탄공, 굴진공, 일군이였던 수십명의 명예당원들이 달려나와 2개의 작업개소를 맡겨줄것을 당조직에 제기하고 새세대들에게 전세대들의 투쟁정신을 물려줄 비상한 의지로 막장에서 놀라운 실적을 기록해나갔다. 녀맹원들도 석탄증산을 위한 일을 스스로 찾아하며 애국의 땀을 아낌없이 바쳐갔다.\n\n이들의 헌신적인 투쟁에 고무된 탄부들이 중대별, 소대별, 교대별로 증산경쟁을 더욱 맹렬히 벌리는 속에 종합중대를 비롯한 여러 단위에서 높아진 일생산계획을 110%이상 수행하는 위훈이 창조되였다.\n\n애국으로 더 굳게 단결하여 당 제9차대회가 가리킬 새로운 전망을 향하여 더 기세차게, 용감하게 앞으로 나아갈 의지를 가다듬으며 누구나 석탄증산을 위해 완강한 투쟁을 벌려나가는 속에 탄광의 생산실적은 계속 뛰여오르고있다.\n\n글 본사기자 정경철\n\n사진 본사기자 오진일",
+      "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0wMi0xMy0wMTRANEAxM0BAMEAxOTRA==",
+      "mediaType": "article",
+      "sourceId": "rodong-sinmun",
+      "sourceName": "로동신문",
+      "categories": [
+        "domestic"
+      ],
+      "categoryOrders": {
+        "domestic": 213
+      },
+      "featuredSections": [],
+      "thumbnailUrl": "",
+      "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/9acc1c2e4ea08bad78177c0a8322f0b824e030a65bce3b5bd6b71f1506b6fbf4.jpg",
+      "images": [
+        {
+          "id": "news:rodong-sinmun:6dd7e883b66cabab24213ba4:image:9acc1c2e4ea08bad78177c0a8322f0b824e030a65bce3b5bd6b71f1506b6fbf4",
+          "url": "",
+          "cachedUrl": "/data/news/assets/rodong-sinmun/9acc1c2e4ea08bad78177c0a8322f0b824e030a65bce3b5bd6b71f1506b6fbf4.jpg",
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/9acc1c2e4ea08bad78177c0a8322f0b824e030a65bce3b5bd6b71f1506b6fbf4.jpg",
+          "refererUrl": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0wMi0xMy0wMTRANEAxM0BAMEAxOTRA==",
+          "displayOrder": 0
         }
       ],
       "videos": []

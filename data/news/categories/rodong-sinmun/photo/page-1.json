@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T00:00:00.000Z",
-  "version": "e93f889447246a0b",
+  "generatedAt": "2026-12-08T00:00:00.000Z",
+  "version": "0672cd5cc1fb3bd4",
   "source": {
     "id": "rodong-sinmun",
     "name": "로동신문"
@@ -8,9 +8,31 @@
   "section": "photo",
   "page": 1,
   "pageSize": 5,
-  "totalItems": 57,
+  "totalItems": 58,
   "totalPages": 12,
   "articles": [
+    {
+      "id": "news:rodong-sinmun:9636f616686d858c924e5cd0",
+      "title": "도자공예가의 긍지와 보람",
+      "date": "2026-12-08",
+      "snippet": "도자공예가의 긍지와 보람",
+      "url": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8wOC8yMS8yMDI2LTEyLTA4LTAxMy8yMDI2LTEyLTA4LTAwMS5qcGc==",
+      "mediaType": "article",
+      "categories": [
+        "photo"
+      ],
+      "categoryOrders": {
+        "photo": 0
+      },
+      "featuredSections": [
+        "photo"
+      ],
+      "hasImage": true,
+      "hasVideo": false,
+      "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8wOC8yMS8yMDI2LTEyLTA4LTAxMy8yMDI2LTEyLTA4LTAwMS5qcGc==",
+      "cachedThumbnailUrl": "",
+      "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A9636f616686d858c924e5cd0"
+    },
     {
       "id": "news:rodong-sinmun:c582415f09b2af8a73eb69e3",
       "title": "칠보산의 가을",
@@ -22,7 +44,7 @@
         "photo"
       ],
       "categoryOrders": {
-        "photo": 0
+        "photo": 1
       },
       "featuredSections": [
         "photo"
@@ -44,7 +66,7 @@
         "photo"
       ],
       "categoryOrders": {
-        "photo": 1
+        "photo": 2
       },
       "featuredSections": [
         "photo"
@@ -66,7 +88,7 @@
         "photo"
       ],
       "categoryOrders": {
-        "photo": 2
+        "photo": 3
       },
       "featuredSections": [
         "photo"
@@ -88,7 +110,7 @@
         "photo"
       ],
       "categoryOrders": {
-        "photo": 3
+        "photo": 4
       },
       "featuredSections": [
         "photo"
@@ -98,28 +120,6 @@
       "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMC8yOS8yMS8yMDI2LTEwLTI5LTAxMi8yMDI2LTEwLTI5LTAwMS5qcGc==",
       "cachedThumbnailUrl": "",
       "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A1468916a012d37acc7f38980"
-    },
-    {
-      "id": "news:rodong-sinmun:b4ca0130af0cb85f6019c38c",
-      "title": "우리 당의 영광스러운 창당사를 길이 전하는 당창건사적관",
-      "date": "2026-10-08",
-      "snippet": "우리 당의 영광스러운 창당사를 길이 전하는 당창건사적관",
-      "url": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMC8wOC8yMS8yMDI2LTEwLTA4LTAxNC8yMDI2LTEwLTA4LTAwMS5qcGc==",
-      "mediaType": "article",
-      "categories": [
-        "photo"
-      ],
-      "categoryOrders": {
-        "photo": 4
-      },
-      "featuredSections": [
-        "photo"
-      ],
-      "hasImage": true,
-      "hasVideo": false,
-      "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMC8wOC8yMS8yMDI2LTEwLTA4LTAxNC8yMDI2LTEwLTA4LTAwMS5qcGc==",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Ab4ca0130af0cb85f6019c38c"
     }
   ]
 }

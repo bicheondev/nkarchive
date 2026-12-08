@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T00:00:00.000Z",
-  "version": "e93f889447246a0b",
+  "generatedAt": "2026-12-08T00:00:00.000Z",
+  "version": "0672cd5cc1fb3bd4",
   "source": {
     "id": "kcna",
     "name": "조선중앙통신"
@@ -8,35 +8,37 @@
   "section": "domestic",
   "page": 106,
   "pageSize": 5,
-  "totalItems": 4076,
-  "totalPages": 816,
+  "totalItems": 4064,
+  "totalPages": 813,
   "articles": [
     {
-      "id": "news:kcna:a8c32fbff2a234d06d501d71",
-      "title": "평안남도의 60여개 탄광청년돌격대들에서 2년분,년간 인민경제계획 완수",
-      "date": "2026-10-17",
-      "snippet": "(평양 10월 17일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/89b43c6ccc556733595d9f793e34d982",
+      "id": "news:kcna:e8fb97a88136958bf34b2b74",
+      "title": "함경북도에서 령도업적교양을 틀어쥐고 대중의 투쟁기세 고무",
+      "date": "2026-10-20",
+      "snippet": "(평양 10월 20일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/bbaa8b1719295e6e5300ea849edf121d",
       "mediaType": "article",
       "categories": [
-        "domestic"
+        "domestic",
+        "social"
       ],
       "categoryOrders": {
-        "domestic": 525
+        "domestic": 525,
+        "social": 74
       },
       "featuredSections": [],
       "hasImage": false,
       "hasVideo": false,
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3Aa8c32fbff2a234d06d501d71"
+      "detailUrl": "/news/document?id=news%3Akcna%3Ae8fb97a88136958bf34b2b74"
     },
     {
-      "id": "news:kcna:c5d3520b8a80f9665e03c69c",
-      "title": "만경대닭공장,룡성닭공장창립 60돐 기념보고회 진행",
-      "date": "2026-10-17",
-      "snippet": "(평양 10월 17일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/133dfb3c5193ad634137503ac002a049",
+      "id": "news:kcna:e91c967c13b5ab2029c7357b",
+      "title": "각지의 의료일군들 석탄공업부문에 대한 현장의료봉사활동 활발",
+      "date": "2026-10-20",
+      "snippet": "(평양 10월 20일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/468f424846491887aebc91ee759c4e8c",
       "mediaType": "article",
       "categories": [
         "domestic"
@@ -49,69 +51,73 @@
       "hasVideo": false,
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3Ac5d3520b8a80f9665e03c69c"
+      "detailUrl": "/news/document?id=news%3Akcna%3Ae91c967c13b5ab2029c7357b"
     },
     {
-      "id": "news:kcna:b88cb5b0351f40363e348545",
-      "title": "희천제사공장 로동자합숙 준공",
-      "date": "2026-10-17",
-      "snippet": "(평양 10월 17일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/cfcf76b85943af11d990687bb47b0ee8",
+      "id": "news:kcna:22a7171f83d9fbce554cce2e",
+      "title": "조선민주주의인민공화국 교육상과 로씨야련방 교육상사이의 회담 진행",
+      "date": "2026-10-20",
+      "snippet": "(평양 10월 20일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/76f822c8918d5a0142d3a8564082bf4f",
       "mediaType": "article",
       "categories": [
-        "domestic",
-        "social"
-      ],
-      "categoryOrders": {
-        "domestic": 527,
-        "social": 75
-      },
-      "featuredSections": [],
-      "hasImage": false,
-      "hasVideo": false,
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3Ab88cb5b0351f40363e348545"
-    },
-    {
-      "id": "news:kcna:b7cd72b07df27a93f0daa079",
-      "title": "기계공업부문에서 년간계획완수단위 련이어 배출",
-      "date": "2026-10-17",
-      "snippet": "(평양 10월 17일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/3e51742844281d7d6d4b3d5388a0db74",
-      "mediaType": "article",
-      "categories": [
+        "foreign",
         "domestic"
       ],
       "categoryOrders": {
+        "foreign": 111,
+        "domestic": 527
+      },
+      "featuredSections": [],
+      "hasImage": true,
+      "hasVideo": false,
+      "thumbnailUrl": "http://www.kcna.kp/photo/0e055e1f78d2513958769c999314b2da60d69a44f7312bb174e2a4926b1c6ede",
+      "cachedThumbnailUrl": "/data/news/assets/kcna/7db38745387877d5192cd6ccfd099c60eff5e3e8018a3b4532c71b75590208f7.jpg",
+      "detailUrl": "/news/document?id=news%3Akcna%3A22a7171f83d9fbce554cce2e"
+    },
+    {
+      "id": "news:kcna:2744cf7e030400eb7bb5b712",
+      "title": "로씨야련방 교육성대표단 여러곳 참관",
+      "date": "2026-10-20",
+      "snippet": "(평양 10월 20일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/96792ed044d48edbeef6e8874b9b5fc6",
+      "mediaType": "article",
+      "categories": [
+        "foreign",
+        "domestic"
+      ],
+      "categoryOrders": {
+        "foreign": 112,
         "domestic": 528
       },
       "featuredSections": [],
-      "hasImage": false,
+      "hasImage": true,
       "hasVideo": false,
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3Ab7cd72b07df27a93f0daa079"
+      "thumbnailUrl": "http://www.kcna.kp/photo/0e055e1f78d2513958769c999314b2dad4a671d822059353739296b8cf4a4e0e",
+      "cachedThumbnailUrl": "/data/news/assets/kcna/484c286dd9a485c8970d56c761d1f49662d306a38c20c981d70ff8e69e578d9d.jpg",
+      "detailUrl": "/news/document?id=news%3Akcna%3A2744cf7e030400eb7bb5b712"
     },
     {
-      "id": "news:kcna:994df27a99490b65d2536a37",
-      "title": "경공업부문에서 소비품의 질제고와 새 제품개발에 주력하여 생산성과 확대",
-      "date": "2026-10-17",
-      "snippet": "(평양 10월 17일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/1741359e03da976033eaed1e38227f4c",
+      "id": "news:kcna:044176db16bd3c59a74f71b1",
+      "title": "로씨야련방 교육성대표단 해방탑에 화환 진정",
+      "date": "2026-10-20",
+      "snippet": "(평양 10월 20일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/109c0c79695b814c28bd1861e8f263bc",
       "mediaType": "article",
       "categories": [
+        "foreign",
         "domestic"
       ],
       "categoryOrders": {
+        "foreign": 113,
         "domestic": 529
       },
       "featuredSections": [],
-      "hasImage": false,
+      "hasImage": true,
       "hasVideo": false,
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3A994df27a99490b65d2536a37"
+      "thumbnailUrl": "http://www.kcna.kp/photo/0e055e1f78d2513958769c999314b2da85dc710266ac788ac55026a6a2112da2",
+      "cachedThumbnailUrl": "/data/news/assets/kcna/2e07227ad09f0de2a411cdc44f4c7b0bc8a1c9ab618a77ee5f02e16062912e19.jpg",
+      "detailUrl": "/news/document?id=news%3Akcna%3A044176db16bd3c59a74f71b1"
     }
   ]
 }
