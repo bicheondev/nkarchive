@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-09T00:00:00.000Z",
-  "version": "06b501ba1147bdb4",
+  "version": "ae492a3a176d36ef",
   "source": {
     "id": "kcna",
     "name": "조선중앙통신"
@@ -8,9 +8,53 @@
   "section": "anecdote",
   "page": 1,
   "pageSize": 5,
-  "totalItems": 105,
-  "totalPages": 21,
+  "totalItems": 107,
+  "totalPages": 22,
   "articles": [
+    {
+      "id": "news:kcna:a1f17cad8010b6609a52e1f3",
+      "title": "중시하신 살림집건설문제",
+      "date": "2026-12-09",
+      "snippet": "2018년 7월 어느날 경애하는 김정은동지께서 어랑천5호발전소를 현지지도하실 때에 있은 일이다.",
+      "url": "http://www.kcna.kp/kp/article/detail/b6b51eb631338166c26f502bba29a7b5",
+      "mediaType": "article",
+      "categories": [
+        "anecdote"
+      ],
+      "categoryOrders": {
+        "anecdote": 0
+      },
+      "featuredSections": [
+        "anecdote"
+      ],
+      "hasImage": false,
+      "hasVideo": false,
+      "thumbnailUrl": "",
+      "cachedThumbnailUrl": "",
+      "detailUrl": "/news/document?id=news%3Akcna%3Aa1f17cad8010b6609a52e1f3"
+    },
+    {
+      "id": "news:kcna:c0bc7c9fa5a438ca5fc3e632",
+      "title": "후대들을 위하시는 다심한 사랑",
+      "date": "2026-12-08",
+      "snippet": "경애하는 아버지 김정은원수님께서 2016년 11월 어느날 삼지연학생소년궁전을 찾으시였을 때의 일이다.",
+      "url": "http://www.kcna.kp/kp/article/detail/557b12bd232677c4eafbfd6c2c7fd0ff",
+      "mediaType": "article",
+      "categories": [
+        "anecdote"
+      ],
+      "categoryOrders": {
+        "anecdote": 1
+      },
+      "featuredSections": [
+        "anecdote"
+      ],
+      "hasImage": false,
+      "hasVideo": false,
+      "thumbnailUrl": "",
+      "cachedThumbnailUrl": "",
+      "detailUrl": "/news/document?id=news%3Akcna%3Ac0bc7c9fa5a438ca5fc3e632"
+    },
     {
       "id": "news:kcna:cb8cad49f3719a3119023f93",
       "title": "깊이 마음쓰신 지하전동차 의장품문제",
@@ -22,7 +66,7 @@
         "anecdote"
       ],
       "categoryOrders": {
-        "anecdote": 0
+        "anecdote": 2
       },
       "featuredSections": [
         "anecdote"
@@ -44,7 +88,7 @@
         "anecdote"
       ],
       "categoryOrders": {
-        "anecdote": 1
+        "anecdote": 3
       },
       "featuredSections": [
         "anecdote"
@@ -66,50 +110,6 @@
         "anecdote"
       ],
       "categoryOrders": {
-        "anecdote": 2
-      },
-      "featuredSections": [
-        "anecdote"
-      ],
-      "hasImage": false,
-      "hasVideo": false,
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3Aeeff8569f1a49d994a440242"
-    },
-    {
-      "id": "news:kcna:3a7c337124917cea4a7fd502",
-      "title": "높이 평가하신 우리 식의 종이생산공정",
-      "date": "2026-12-01",
-      "snippet": "경애하는 김정은동지께서는 2025년 12월 어느날 준공을 앞둔 은산종이공장을 찾으시였다.",
-      "url": "http://www.kcna.kp/kp/article/detail/47fad45e8385a63b83c0360f49bf7bbe",
-      "mediaType": "article",
-      "categories": [
-        "anecdote"
-      ],
-      "categoryOrders": {
-        "anecdote": 3
-      },
-      "featuredSections": [
-        "anecdote"
-      ],
-      "hasImage": false,
-      "hasVideo": false,
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3A3a7c337124917cea4a7fd502"
-    },
-    {
-      "id": "news:kcna:e1763785485b97a384610503",
-      "title": "무더위속에서 돌아보신 건설장",
-      "date": "2026-11-28",
-      "snippet": "경애하는 김정은동지께서 함주군 경공업공장건설장을 찾으시였던 2024년 8월 어느날이였다.",
-      "url": "http://www.kcna.kp/kp/article/detail/d0896a587ea0827879d4d2bdcb18568d",
-      "mediaType": "article",
-      "categories": [
-        "anecdote"
-      ],
-      "categoryOrders": {
         "anecdote": 4
       },
       "featuredSections": [
@@ -119,7 +119,7 @@
       "hasVideo": false,
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3Ae1763785485b97a384610503"
+      "detailUrl": "/news/document?id=news%3Akcna%3Aeeff8569f1a49d994a440242"
     }
   ]
 }

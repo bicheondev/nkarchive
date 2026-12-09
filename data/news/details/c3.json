@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-09T00:00:00.000Z",
-  "version": "06b501ba1147bdb4",
+  "version": "ae492a3a176d36ef",
   "shard": "c3",
   "articles": {
     "news:kcna:177b7e6e44473dbb82f76a82": {
@@ -17,7 +17,7 @@
         "domestic"
       ],
       "categoryOrders": {
-        "domestic": 246
+        "domestic": 259
       },
       "featuredSections": [],
       "thumbnailUrl": "http://www.kcna.kp/photo/23d8225646ab33c5fab17c2d98e367c82694be44a17684d0ec1c01b2d1d4348b",
@@ -103,7 +103,7 @@
         "domestic"
       ],
       "categoryOrders": {
-        "domestic": 392
+        "domestic": 405
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -125,7 +125,7 @@
         "international"
       ],
       "categoryOrders": {
-        "international": 435
+        "international": 450
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -147,7 +147,7 @@
         "international"
       ],
       "categoryOrders": {
-        "international": 468
+        "international": 483
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -191,7 +191,7 @@
         "international"
       ],
       "categoryOrders": {
-        "international": 587
+        "international": 602
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -213,7 +213,7 @@
         "video"
       ],
       "categoryOrders": {
-        "video": 53
+        "video": 56
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -252,7 +252,7 @@
         "anecdote"
       ],
       "categoryOrders": {
-        "anecdote": 27
+        "anecdote": 29
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -274,7 +274,7 @@
         "photo"
       ],
       "categoryOrders": {
-        "photo": 262
+        "photo": 263
       },
       "featuredSections": [],
       "thumbnailUrl": "http://www.kcna.kp/photo/9f8dfd1724f738833fded03a1ed41f29aa2fea2280ff704788fc3f87f0f68b62",
@@ -324,7 +324,7 @@
         "photo"
       ],
       "categoryOrders": {
-        "photo": 289
+        "photo": 290
       },
       "featuredSections": [],
       "thumbnailUrl": "http://www.kcna.kp/photo/9f8dfd1724f738833fded03a1ed41f29fdf8dc059b8f61740a073e8b7e8683df",
@@ -401,7 +401,7 @@
         "domestic"
       ],
       "categoryOrders": {
-        "domestic": 1512
+        "domestic": 1525
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -424,7 +424,7 @@
         "foreign"
       ],
       "categoryOrders": {
-        "international": 1091,
+        "international": 1106,
         "foreign": 337
       },
       "featuredSections": [],
@@ -447,7 +447,7 @@
         "international"
       ],
       "categoryOrders": {
-        "international": 1753
+        "international": 1768
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -469,7 +469,7 @@
         "domestic"
       ],
       "categoryOrders": {
-        "domestic": 2821
+        "domestic": 2834
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -495,7 +495,7 @@
       "categoryOrders": {
         "important": 363,
         "foreign": 559,
-        "domestic": 2880
+        "domestic": 2893
       },
       "featuredSections": [],
       "thumbnailUrl": "http://www.kcna.kp/photo/485f3f15eae711e58c90d26735471e602cc10535815c84a0f1dd525d399d901d",
@@ -538,7 +538,7 @@
       ],
       "categoryOrders": {
         "important": 387,
-        "domestic": 2965
+        "domestic": 2978
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -560,7 +560,7 @@
         "domestic"
       ],
       "categoryOrders": {
-        "domestic": 3291
+        "domestic": 3304
       },
       "featuredSections": [],
       "thumbnailUrl": "http://www.kcna.kp/photo/c2111f8ce4bf35b08eaf4ac5032bf36630b84b76668d5a0bfb619704ce72c041",
@@ -655,7 +655,7 @@
         "domestic"
       ],
       "categoryOrders": {
-        "domestic": 3362
+        "domestic": 3375
       },
       "featuredSections": [],
       "thumbnailUrl": "",
@@ -699,7 +699,7 @@
         "domestic"
       ],
       "categoryOrders": {
-        "domestic": 3881
+        "domestic": 3894
       },
       "featuredSections": [],
       "thumbnailUrl": "http://www.kcna.kp/photo/57d1fcf0d651f003370e11ea355807ff49bcca96392a2deb59c64acf1dbfc346",
@@ -931,7 +931,7 @@
       ],
       "categoryOrders": {
         "foreign": 728,
-        "domestic": 3972
+        "domestic": 3985
       },
       "featuredSections": [],
       "thumbnailUrl": "http://www.kcna.kp/photo/57d1fcf0d651f003370e11ea355807fff4fee3252148679318c8cad208aca342",
@@ -1053,29 +1053,7 @@
         "domestic"
       ],
       "categoryOrders": {
-        "domestic": 4042
-      },
-      "featuredSections": [],
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "images": [],
-      "videos": []
-    },
-    "news:kcna:f649dd168e019ba5dc73c296": {
-      "id": "news:kcna:f649dd168e019ba5dc73c296",
-      "title": "까타르수상 가자지대로부터 이스라엘군의 완전철수를 요구",
-      "date": "2025-12-09",
-      "snippet": "(평양 12월 9일발 조선중앙통신)",
-      "body": "(평양 12월 9일발 조선중앙통신)\n\n까타르수상이 6일 한 연단에서 연설하면서 가자지대에서 이스라엘군이 완전철수할것을 요구하였다.\n\n그는 가자지대에서 항구적인 정화를 보장하자면 이스라엘군이 그곳에서 완전히 철수하고 팔레스티나인들의 이동의 자유를 보장하며 지역의 안정을 회복하여야 한다고 주장하였다.\n\n그는 항구적인 평화합의를 위한 즉시적인 노력을 기울이지 않을 경우 정화가 파기될수 있다고 경고하였다.\n\n외신들은 이와 같은 경고가 가자지대의 정화가 항시적인 파기위험속에 있다는것을 부각시켜주고있다고 전하고있다.(끝)",
-      "url": "http://www.kcna.kp/kp/article/detail/29745cf33199439165014f812d4e1b8b",
-      "mediaType": "article",
-      "sourceId": "kcna",
-      "sourceName": "조선중앙통신",
-      "categories": [
-        "international"
-      ],
-      "categoryOrders": {
-        "international": 2770
+        "domestic": 4055
       },
       "featuredSections": [],
       "thumbnailUrl": "",
