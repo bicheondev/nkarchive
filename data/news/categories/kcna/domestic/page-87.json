@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T00:00:00.000Z",
-  "version": "ae492a3a176d36ef",
+  "generatedAt": "2026-12-10T00:00:00.000Z",
+  "version": "61f1f89fb9731859",
   "source": {
     "id": "kcna",
     "name": "조선중앙통신"
@@ -8,9 +8,69 @@
   "section": "domestic",
   "page": 87,
   "pageSize": 5,
-  "totalItems": 4064,
-  "totalPages": 813,
+  "totalItems": 4055,
+  "totalPages": 811,
   "articles": [
+    {
+      "id": "news:kcna:de4caa329e3daf917bd88ae3",
+      "title": "보통강반의 가을풍경",
+      "date": "2026-10-30",
+      "snippet": "(평양 10월 30일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/385a4f0f589a8f2b34fc1f904a6b35ec",
+      "mediaType": "article",
+      "categories": [
+        "domestic"
+      ],
+      "categoryOrders": {
+        "domestic": 430
+      },
+      "featuredSections": [],
+      "hasImage": true,
+      "hasVideo": false,
+      "thumbnailUrl": "http://www.kcna.kp/photo/0e055e1f78d2513958769c999314b2dadd8e9e39f807de6ddcbbe3f52b235a61",
+      "cachedThumbnailUrl": "/data/news/assets/kcna/b4eeacd579887e8714f2d43aee5305083b92821bdecafb8eb1cbd25360ba5856.jpg",
+      "detailUrl": "/news/document?id=news%3Akcna%3Ade4caa329e3daf917bd88ae3"
+    },
+    {
+      "id": "news:kcna:322e27d26cf12a52a89f1e01",
+      "title": "2026년 10월 30일 신문개관",
+      "date": "2026-10-30",
+      "snippet": "(평양 10월 30일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/68f939ea53f6a07a2f3bec7f13d5920d",
+      "mediaType": "article",
+      "categories": [
+        "domestic"
+      ],
+      "categoryOrders": {
+        "domestic": 431
+      },
+      "featuredSections": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "thumbnailUrl": "",
+      "cachedThumbnailUrl": "",
+      "detailUrl": "/news/document?id=news%3Akcna%3A322e27d26cf12a52a89f1e01"
+    },
+    {
+      "id": "news:kcna:c2a26bc80e650f365b7925e7",
+      "title": "대규모온실농장들에서 생산성과 확대",
+      "date": "2026-10-30",
+      "snippet": "(평양 10월 30일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/b4402a751ea8fef5a5bc35a8b95bbbdc",
+      "mediaType": "article",
+      "categories": [
+        "domestic"
+      ],
+      "categoryOrders": {
+        "domestic": 432
+      },
+      "featuredSections": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "thumbnailUrl": "",
+      "cachedThumbnailUrl": "",
+      "detailUrl": "/news/document?id=news%3Akcna%3Ac2a26bc80e650f365b7925e7"
+    },
     {
       "id": "news:kcna:1d42187c00b5db3d5686303f",
       "title": "해주시에 체육촌이 일떠선다",
@@ -22,7 +82,7 @@
         "domestic"
       ],
       "categoryOrders": {
-        "domestic": 430
+        "domestic": 433
       },
       "featuredSections": [],
       "hasImage": false,
@@ -43,8 +103,8 @@
         "social"
       ],
       "categoryOrders": {
-        "domestic": 431,
-        "social": 61
+        "domestic": 434,
+        "social": 62
       },
       "featuredSections": [],
       "hasImage": false,
@@ -52,70 +112,6 @@
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
       "detailUrl": "/news/document?id=news%3Akcna%3A94e6f012aa57441a01d987b3"
-    },
-    {
-      "id": "news:kcna:89c9c91420cf0dbc73fd7d29",
-      "title": "스위스련방 외무상일행 도착",
-      "date": "2026-10-30",
-      "snippet": "(평양 10월 30일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/b98f569ca70ad15a45e248d4c6d11159",
-      "mediaType": "article",
-      "categories": [
-        "foreign",
-        "domestic"
-      ],
-      "categoryOrders": {
-        "foreign": 85,
-        "domestic": 432
-      },
-      "featuredSections": [],
-      "hasImage": true,
-      "hasVideo": false,
-      "thumbnailUrl": "http://www.kcna.kp/photo/0e055e1f78d2513958769c999314b2dae2768a94e3bf4ab2718d1872c3a5d437",
-      "cachedThumbnailUrl": "/data/news/assets/kcna/ed1ed9fb52c3f773f22e711e1704a1942a7280f516fe037443a6668362545349.jpg",
-      "detailUrl": "/news/document?id=news%3Akcna%3A89c9c91420cf0dbc73fd7d29"
-    },
-    {
-      "id": "news:kcna:c3cfb38e93ddd6da0a56a655",
-      "title": "우리 나라 외무상 체스꼬공화국 부수상 겸 외무상에게 축전",
-      "date": "2026-10-30",
-      "snippet": "(평양 10월 30일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/ce321eaa1f1f33c0c93b5eba56495a8b",
-      "mediaType": "article",
-      "categories": [
-        "foreign",
-        "domestic"
-      ],
-      "categoryOrders": {
-        "foreign": 86,
-        "domestic": 433
-      },
-      "featuredSections": [],
-      "hasImage": false,
-      "hasVideo": false,
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3Ac3cfb38e93ddd6da0a56a655"
-    },
-    {
-      "id": "news:kcna:873a11a657b60b4df81d4995",
-      "title": "보통강반의 가을풍경",
-      "date": "2026-10-29",
-      "snippet": "(평양 10월 29일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/5677708eeecb590ecb5e0f47a3311a39",
-      "mediaType": "article",
-      "categories": [
-        "domestic"
-      ],
-      "categoryOrders": {
-        "domestic": 434
-      },
-      "featuredSections": [],
-      "hasImage": false,
-      "hasVideo": false,
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3A873a11a657b60b4df81d4995"
     }
   ]
 }

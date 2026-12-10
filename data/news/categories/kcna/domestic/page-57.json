@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T00:00:00.000Z",
-  "version": "ae492a3a176d36ef",
+  "generatedAt": "2026-12-10T00:00:00.000Z",
+  "version": "61f1f89fb9731859",
   "source": {
     "id": "kcna",
     "name": "조선중앙통신"
@@ -8,9 +8,71 @@
   "section": "domestic",
   "page": 57,
   "pageSize": 5,
-  "totalItems": 4064,
-  "totalPages": 813,
+  "totalItems": 4055,
+  "totalPages": 811,
   "articles": [
+    {
+      "id": "news:kcna:066735682d7d19e1981465ba",
+      "title": "2026년 11월 11일 신문개관",
+      "date": "2026-11-11",
+      "snippet": "(평양 11월 11일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/69f3241b3c4c50ba01d5052731b8ffe1",
+      "mediaType": "article",
+      "categories": [
+        "domestic"
+      ],
+      "categoryOrders": {
+        "domestic": 280
+      },
+      "featuredSections": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "thumbnailUrl": "",
+      "cachedThumbnailUrl": "",
+      "detailUrl": "/news/document?id=news%3Akcna%3A066735682d7d19e1981465ba"
+    },
+    {
+      "id": "news:kcna:dad768e4f1f59cbeb3f21beb",
+      "title": "박태성 내각총리 여러 부문 사업 현지료해",
+      "date": "2026-11-11",
+      "snippet": "(평양 11월 11일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/c141598abbf77b28c62fe8173a93356d",
+      "mediaType": "article",
+      "categories": [
+        "important",
+        "domestic"
+      ],
+      "categoryOrders": {
+        "important": 21,
+        "domestic": 281
+      },
+      "featuredSections": [],
+      "hasImage": true,
+      "hasVideo": false,
+      "thumbnailUrl": "http://www.kcna.kp/photo/23d8225646ab33c5fab17c2d98e367c8ffe7789674489697d0c21fd33c6c7e52",
+      "cachedThumbnailUrl": "/data/news/assets/kcna/c05ba775c5a38e3011b5c96e52d62641c4ac2854f11750070089b95466c47cc9.jpg",
+      "detailUrl": "/news/document?id=news%3Akcna%3Adad768e4f1f59cbeb3f21beb"
+    },
+    {
+      "id": "news:kcna:57119b4487e05360a02b1e0a",
+      "title": "우리 나라의 비물질문화유산들--장담그기",
+      "date": "2026-11-11",
+      "snippet": "(평양 11월 11일발 조선중앙통신)",
+      "url": "http://www.kcna.kp/kp/article/detail/4f1528de0681096d4b2ad7817d947e4a",
+      "mediaType": "article",
+      "categories": [
+        "domestic"
+      ],
+      "categoryOrders": {
+        "domestic": 282
+      },
+      "featuredSections": [],
+      "hasImage": false,
+      "hasVideo": false,
+      "thumbnailUrl": "",
+      "cachedThumbnailUrl": "",
+      "detailUrl": "/news/document?id=news%3Akcna%3A57119b4487e05360a02b1e0a"
+    },
     {
       "id": "news:kcna:107a2639ed25cb0e3b4fe1ac",
       "title": "여러 단위에서 대중의 준법의식을 높여주기 위한 사업 활발",
@@ -23,8 +85,8 @@
         "social"
       ],
       "categoryOrders": {
-        "domestic": 280,
-        "social": 44
+        "domestic": 283,
+        "social": 45
       },
       "featuredSections": [],
       "hasImage": false,
@@ -48,7 +110,7 @@
       "categoryOrders": {
         "important": 22,
         "document": 4,
-        "domestic": 281
+        "domestic": 284
       },
       "featuredSections": [
         "document"
@@ -58,66 +120,6 @@
       "thumbnailUrl": "",
       "cachedThumbnailUrl": "",
       "detailUrl": "/news/document?id=news%3Akcna%3Afa99b21dcdbec8dea7a8fffe"
-    },
-    {
-      "id": "news:kcna:e6a7a4df864f53401a6bd971",
-      "title": "남포시안의 공장,기업소들에서 대중운동의 위력으로 설비관리를 개선",
-      "date": "2026-11-10",
-      "snippet": "(평양 11월 10일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/fa00e1d8167e9e679a10f23b447b43e8",
-      "mediaType": "article",
-      "categories": [
-        "domestic"
-      ],
-      "categoryOrders": {
-        "domestic": 282
-      },
-      "featuredSections": [],
-      "hasImage": false,
-      "hasVideo": false,
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3Ae6a7a4df864f53401a6bd971"
-    },
-    {
-      "id": "news:kcna:37a235913a7883bee69ad0c3",
-      "title": "《전국수산물가공제품전시회-2026》 페막",
-      "date": "2026-11-10",
-      "snippet": "(평양 11월 10일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/2ae68f0559f53deb1e2378c8af0080a4",
-      "mediaType": "article",
-      "categories": [
-        "domestic"
-      ],
-      "categoryOrders": {
-        "domestic": 283
-      },
-      "featuredSections": [],
-      "hasImage": false,
-      "hasVideo": false,
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3A37a235913a7883bee69ad0c3"
-    },
-    {
-      "id": "news:kcna:a1599d3102c9eac3109bb361",
-      "title": "평양고무공장 창립 80돐을 기념",
-      "date": "2026-11-10",
-      "snippet": "(평양 11월 10일발 조선중앙통신)",
-      "url": "http://www.kcna.kp/kp/article/detail/546056833a473974ed3f29f3d49dc89e",
-      "mediaType": "article",
-      "categories": [
-        "domestic"
-      ],
-      "categoryOrders": {
-        "domestic": 284
-      },
-      "featuredSections": [],
-      "hasImage": false,
-      "hasVideo": false,
-      "thumbnailUrl": "",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Akcna%3Aa1599d3102c9eac3109bb361"
     }
   ]
 }

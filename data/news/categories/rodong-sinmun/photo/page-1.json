@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T00:00:00.000Z",
-  "version": "ae492a3a176d36ef",
+  "generatedAt": "2026-12-10T00:00:00.000Z",
+  "version": "61f1f89fb9731859",
   "source": {
     "id": "rodong-sinmun",
     "name": "로동신문"
@@ -8,9 +8,31 @@
   "section": "photo",
   "page": 1,
   "pageSize": 5,
-  "totalItems": 58,
+  "totalItems": 59,
   "totalPages": 12,
   "articles": [
+    {
+      "id": "news:rodong-sinmun:d5c939756b6b9153b0ad65c8",
+      "title": "은반우에 넘쳐나는 행복의 웃음소리",
+      "date": "2026-12-10",
+      "snippet": "은반우에 넘쳐나는 행복의 웃음소리",
+      "url": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8xMC8yMS8yMDI2LTEyLTEwLTAwMS8yMDI2LTEyLTEwLTAwMS5qcGc==",
+      "mediaType": "article",
+      "categories": [
+        "photo"
+      ],
+      "categoryOrders": {
+        "photo": 0
+      },
+      "featuredSections": [
+        "photo"
+      ],
+      "hasImage": true,
+      "hasVideo": false,
+      "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8xMC8yMS8yMDI2LTEyLTEwLTAwMS8yMDI2LTEyLTEwLTAwMS5qcGc==",
+      "cachedThumbnailUrl": "",
+      "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Ad5c939756b6b9153b0ad65c8"
+    },
     {
       "id": "news:rodong-sinmun:9636f616686d858c924e5cd0",
       "title": "도자공예가의 긍지와 보람",
@@ -22,7 +44,7 @@
         "photo"
       ],
       "categoryOrders": {
-        "photo": 0
+        "photo": 1
       },
       "featuredSections": [
         "photo"
@@ -44,7 +66,7 @@
         "photo"
       ],
       "categoryOrders": {
-        "photo": 1
+        "photo": 2
       },
       "featuredSections": [
         "photo"
@@ -66,7 +88,7 @@
         "photo"
       ],
       "categoryOrders": {
-        "photo": 2
+        "photo": 3
       },
       "featuredSections": [
         "photo"
@@ -88,7 +110,7 @@
         "photo"
       ],
       "categoryOrders": {
-        "photo": 3
+        "photo": 4
       },
       "featuredSections": [
         "photo"
@@ -98,28 +120,6 @@
       "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMS8yMC8yMS8yMDI2LTExLTIwLTAxMi8yMDI2LTExLTIwLTAwMS5qcGc==",
       "cachedThumbnailUrl": "",
       "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A30fff625589f9a6437be115e"
-    },
-    {
-      "id": "news:rodong-sinmun:1468916a012d37acc7f38980",
-      "title": "보통강반의 이채로운 풍치",
-      "date": "2026-10-29",
-      "snippet": "보통강반의 이채로운 풍치",
-      "url": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMC8yOS8yMS8yMDI2LTEwLTI5LTAxMi8yMDI2LTEwLTI5LTAwMS5qcGc==",
-      "mediaType": "article",
-      "categories": [
-        "photo"
-      ],
-      "categoryOrders": {
-        "photo": 4
-      },
-      "featuredSections": [
-        "photo"
-      ],
-      "hasImage": true,
-      "hasVideo": false,
-      "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMC8yOS8yMS8yMDI2LTEwLTI5LTAxMi8yMDI2LTEwLTI5LTAwMS5qcGc==",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A1468916a012d37acc7f38980"
     }
   ]
 }
