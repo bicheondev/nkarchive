@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T00:00:00.000Z",
-  "version": "61f1f89fb9731859",
+  "generatedAt": "2026-12-18T00:00:00.000Z",
+  "version": "e26effd09145211d",
   "source": {
     "id": "rodong-sinmun",
     "name": "로동신문"
@@ -8,9 +8,31 @@
   "section": "photo",
   "page": 1,
   "pageSize": 5,
-  "totalItems": 59,
+  "totalItems": 60,
   "totalPages": 12,
   "articles": [
+    {
+      "id": "news:rodong-sinmun:b25e07144855677db1566816",
+      "title": "꽃펴나는 꿈과 희망",
+      "date": "2026-12-16",
+      "snippet": "꽃펴나는 꿈과 희망",
+      "url": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8xNi8yMS8yMDI2LTEyLTE2LTAxMS8yMDI2LTEyLTE2LTAwMS5qcGc==",
+      "mediaType": "article",
+      "categories": [
+        "photo"
+      ],
+      "categoryOrders": {
+        "photo": 0
+      },
+      "featuredSections": [
+        "photo"
+      ],
+      "hasImage": true,
+      "hasVideo": false,
+      "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8xNi8yMS8yMDI2LTEyLTE2LTAxMS8yMDI2LTEyLTE2LTAwMS5qcGc==",
+      "cachedThumbnailUrl": "",
+      "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Ab25e07144855677db1566816"
+    },
     {
       "id": "news:rodong-sinmun:d5c939756b6b9153b0ad65c8",
       "title": "은반우에 넘쳐나는 행복의 웃음소리",
@@ -22,7 +44,7 @@
         "photo"
       ],
       "categoryOrders": {
-        "photo": 0
+        "photo": 1
       },
       "featuredSections": [
         "photo"
@@ -44,7 +66,7 @@
         "photo"
       ],
       "categoryOrders": {
-        "photo": 1
+        "photo": 2
       },
       "featuredSections": [
         "photo"
@@ -66,7 +88,7 @@
         "photo"
       ],
       "categoryOrders": {
-        "photo": 2
+        "photo": 3
       },
       "featuredSections": [
         "photo"
@@ -88,7 +110,7 @@
         "photo"
       ],
       "categoryOrders": {
-        "photo": 3
+        "photo": 4
       },
       "featuredSections": [
         "photo"
@@ -98,28 +120,6 @@
       "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMS8yNy8yMS8yMDI2LTExLTI3LTA1NS8yMDI2LTExLTI3LTEwMS5qcGc==",
       "cachedThumbnailUrl": "",
       "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Add4dd8b470c7724787074532"
-    },
-    {
-      "id": "news:rodong-sinmun:30fff625589f9a6437be115e",
-      "title": "룡악산의 력사유적들",
-      "date": "2026-11-20",
-      "snippet": "룡악산의 력사유적들",
-      "url": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMS8yMC8yMS8yMDI2LTExLTIwLTAxMi8yMDI2LTExLTIwLTAwMS5qcGc==",
-      "mediaType": "article",
-      "categories": [
-        "photo"
-      ],
-      "categoryOrders": {
-        "photo": 4
-      },
-      "featuredSections": [
-        "photo"
-      ],
-      "hasImage": true,
-      "hasVideo": false,
-      "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMS8yMC8yMS8yMDI2LTExLTIwLTAxMi8yMDI2LTExLTIwLTAwMS5qcGc==",
-      "cachedThumbnailUrl": "",
-      "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A30fff625589f9a6437be115e"
     }
   ]
 }
