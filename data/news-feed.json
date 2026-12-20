@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T00:00:00.000Z",
-  "version": "297c4028350b4314",
+  "generatedAt": "2026-12-20T00:00:00.000Z",
+  "version": "8f14a54dd65e9335",
   "sources": {
     "kcna": {
       "id": "kcna",
@@ -1283,24 +1283,68 @@
     "rodong-sinmun": {
       "id": "rodong-sinmun",
       "name": "로동신문",
-      "totalItems": 940,
+      "totalItems": 959,
       "categoryCounts": {
-        "leadership": 206,
-        "important": 27,
+        "leadership": 208,
+        "important": 42,
         "photo": 60,
-        "anecdote": 344,
+        "anecdote": 345,
         "video": 8,
         "memory": 52,
-        "domestic": 237,
+        "domestic": 238,
         "social": 6
       },
       "articles": [
         {
-          "id": "news:rodong-sinmun:34372605fb2be1e50dc8946b",
-          "title": "위대한 김정일동지께서 우리 국가와 인민의 무궁한\n번영을 위해 쌓아올리신 업적은 불멸할것이다\n중앙추모대회에서 한 조선로동당 중앙위원회 정치국 상무위원회 위원이며\n당중앙위원회 비서인 리일환동지의 추모사",
-          "date": "2026-12-18",
-          "snippet": "위대한 김정일동지께서 우리 국가와 인민의 무궁한",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0xOC0wNDRAMkAxQEAwQDFA==",
+          "id": "news:rodong-sinmun:c794f1d4afb8b02b2c7e71c8",
+          "title": "당의 은정이 인민들에게 더 잘 가닿게 할 열의 안고\n대규모온실농장들에서 남새생산의 과학화, 집약화, 공업화수준 일층 제고",
+          "date": "2026-12-20",
+          "snippet": "당의 은정이 인민들에게 더 잘 가닿게 할 열의 안고",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0yMC0wNzJANEAxQEAwQDFA==",
+          "mediaType": "article",
+          "categories": [
+            "domestic"
+          ],
+          "categoryOrders": {
+            "domestic": 0
+          },
+          "featuredSections": [
+            "domestic"
+          ],
+          "hasImage": true,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/1f47bc211aaa5ab186431a3f9519fdce180c5c066d359b43aa10facab7c311ca.jpg",
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Ac794f1d4afb8b02b2c7e71c8"
+        },
+        {
+          "id": "news:rodong-sinmun:eb0c6d1b55be86233c6fb219",
+          "title": "조선로동당 중앙위원회 제9기 제3차전원회의 2일회의 진행",
+          "date": "2026-12-20",
+          "snippet": "조선로동당 중앙위원회 제9기 제3차전원회의 2일회의 진행",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0yMC0wMTNAMUAxQEAwQDFA==",
+          "mediaType": "article",
+          "categories": [
+            "leadership"
+          ],
+          "categoryOrders": {
+            "leadership": 0
+          },
+          "featuredSections": [
+            "leadership"
+          ],
+          "hasImage": true,
+          "hasVideo": false,
+          "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8yMC8xLzIwMjYtMTItMjAtMDEzLzIwMjYtMTItMjAtMDA0LmpwZw==",
+          "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/e4a49bd61ef6783dc1fd9d189c60bd423a79e13c493914afe463980777d8adb3.jpg",
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Aeb0c6d1b55be86233c6fb219"
+        },
+        {
+          "id": "news:rodong-sinmun:fac07df05030cdc034ef4249",
+          "title": "조국의 눈부신 변천상은 우리당 령도력의 힘있는 과시이다",
+          "date": "2026-12-20",
+          "snippet": "조국의 눈부신 변천상은 우리당 령도력의 힘있는 과시이다",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0yMC0wMTRAMkAxQEAwQDFA==",
           "mediaType": "article",
           "categories": [
             "important"
@@ -1315,58 +1359,14 @@
           "hasVideo": false,
           "thumbnailUrl": "",
           "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A34372605fb2be1e50dc8946b"
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Afac07df05030cdc034ef4249"
         },
         {
-          "id": "news:rodong-sinmun:347d582d875326adc49c937e",
-          "title": "위대한 령도자 김정일동지 서거 15돐 중앙추모대회 엄숙히 거행",
-          "date": "2026-12-18",
-          "snippet": "위대한 령도자 김정일동지 서거 15돐 중앙추모대회 엄숙히 거행",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0xOC0wNDJAMUAxQEAwQDFA==",
-          "mediaType": "article",
-          "categories": [
-            "leadership"
-          ],
-          "categoryOrders": {
-            "leadership": 0
-          },
-          "featuredSections": [
-            "leadership"
-          ],
-          "hasImage": true,
-          "hasVideo": false,
-          "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8xOC8xLzIwMjYtMTItMTgtMDQyLzIwMjYtMTItMTgtMDE2LmpwZw==",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A347d582d875326adc49c937e"
-        },
-        {
-          "id": "news:rodong-sinmun:4debd4a3374ce37110281ee4",
-          "title": "당결정의 완벽한 집행을 위하여 계속 과감히 전진\n인민경제 여러 부문과 단위에서",
-          "date": "2026-12-18",
-          "snippet": "당결정의 완벽한 집행을 위하여 계속 과감히 전진",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0xOC0wNTZANEAxQEAwQDFA==",
-          "mediaType": "article",
-          "categories": [
-            "domestic"
-          ],
-          "categoryOrders": {
-            "domestic": 0
-          },
-          "featuredSections": [
-            "domestic"
-          ],
-          "hasImage": true,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/a173a14b6c52c2a18581cc39d3c751f418c549f714c2236dbb464dde474e563d.jpg",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A4debd4a3374ce37110281ee4"
-        },
-        {
-          "id": "news:rodong-sinmun:0112abf86fe894d6ab8f3826",
-          "title": "위대한 령도자 김정일동지를 추모하여\n온 나라 전체 인민들과 인민군장병들 일제히 묵상",
-          "date": "2026-12-18",
-          "snippet": "위대한 령도자 김정일동지를 추모하여",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0xOC0wNDVAMkAxQEAwQDJA==",
+          "id": "news:rodong-sinmun:8a40a0173174c4e0e85afc70",
+          "title": "위대한 김정은동지의 혁명사상으로 철저히 무장하자!\n새시대 지방발전정책의 진수 [2면]",
+          "date": "2026-12-20",
+          "snippet": "위대한 김정은동지의 혁명사상으로 철저히 무장하자!",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0yMC0wMTVAMkAxQEAwQDJA==",
           "mediaType": "article",
           "categories": [
             "important"
@@ -1377,40 +1377,18 @@
           "featuredSections": [
             "important"
           ],
-          "hasImage": true,
+          "hasImage": false,
           "hasVideo": false,
           "thumbnailUrl": "",
-          "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/5929b194a719cf9ff41dfcddeedf542c51c2eaee2437b172ad101ba89ab76499.jpg",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A0112abf86fe894d6ab8f3826"
-        },
-        {
-          "id": "news:rodong-sinmun:ff20d2af2f2d995994d753d1",
-          "title": "경애하는 김정은동지께서 우리 당과 국가, 인민의 최대의 추모의 날에 즈음하여\n금수산태양궁전을 찾으시였다",
-          "date": "2026-12-18",
-          "snippet": "경애하는 김정은동지께서 우리 당과 국가, 인민의 최대의 추모의 날에 즈음하여",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0xOC0wNDNAMUAxQEAwQDJA==",
-          "mediaType": "article",
-          "categories": [
-            "leadership"
-          ],
-          "categoryOrders": {
-            "leadership": 1
-          },
-          "featuredSections": [
-            "leadership"
-          ],
-          "hasImage": true,
-          "hasVideo": false,
-          "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8xOC8xLzIwMjYtMTItMTgtMDQzLzIwMjYtMTItMTgtMDI0LmpwZw==",
           "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Aff20d2af2f2d995994d753d1"
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A8a40a0173174c4e0e85afc70"
         },
         {
-          "id": "news:rodong-sinmun:12607a23ba7ad73e4c586c7d",
-          "title": "위대한 수령 김일성동지와 위대한 령도자 김정일동지의 동상에\n일군들과 근로자들, 인민군장병들과 청소년학생들 꽃바구니 진정",
-          "date": "2026-12-18",
-          "snippet": "위대한 수령 김일성동지와 위대한 령도자 김정일동지의 동상에",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0xOC0wNDZAMkAxQEAwQDNA==",
+          "id": "news:rodong-sinmun:11b5743ef803e02955ac539f",
+          "title": "《혁명전우관》련속참관기\n사려깊은 사랑의 손길 [2면]",
+          "date": "2026-12-20",
+          "snippet": "《혁명전우관》련속참관기",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0yMC0wMTZAMkAxQEAwQDNA==",
           "mediaType": "article",
           "categories": [
             "important"
@@ -1425,14 +1403,14 @@
           "hasVideo": false,
           "thumbnailUrl": "",
           "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A12607a23ba7ad73e4c586c7d"
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A11b5743ef803e02955ac539f"
         },
         {
-          "id": "news:rodong-sinmun:35b8a309370fb71492c932d7",
-          "title": "위대한 수령 김일성동지와 위대한 령도자 김정일동지의 동상에\n해외동포조직, 단체들, 재중동포들이 꽃바구니를 보내여왔다",
-          "date": "2026-12-18",
-          "snippet": "위대한 수령 김일성동지와 위대한 령도자 김정일동지의 동상에",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0xOC0wNDdAMkAxQEAwQDRA==",
+          "id": "news:rodong-sinmun:f97c446b7be5d44fc4e08543",
+          "title": "위대한 령도자 김정일동지의 서거 15돐에 즈음하여\n재중조선인총련합회에서 추모행사 진행",
+          "date": "2026-12-20",
+          "snippet": "위대한 령도자 김정일동지의 서거 15돐에 즈음하여",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0yMC0wMTdAMkAxQEAwQDRA==",
           "mediaType": "article",
           "categories": [
             "important"
@@ -1447,14 +1425,14 @@
           "hasVideo": false,
           "thumbnailUrl": "",
           "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A35b8a309370fb71492c932d7"
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Af97c446b7be5d44fc4e08543"
         },
         {
-          "id": "news:rodong-sinmun:896ce26d78251df8a69173cf",
-          "title": "위대한 수령 김일성동지와 위대한 령도자 김정일동지의 동상에\n우리 나라 주재 여러 나라 대사관 성원들 꽃바구니 진정",
-          "date": "2026-12-18",
-          "snippet": "위대한 수령 김일성동지와 위대한 령도자 김정일동지의 동상에",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0xOC0wNDhAMkAxQEAwQDVA==",
+          "id": "news:rodong-sinmun:e6d2ac4404430de99b4f0faa",
+          "title": "《우리 원수님의 은덕으로 행복의 절정에 높이 올라섰습니다》\n경애하는 총비서동지를 모시고 성대히 진행된 신의주시남새종합가공공장과\n하단종합봉사소 준공식소식에 접한 신의주시인민들의 한결같은 목소리",
+          "date": "2026-12-20",
+          "snippet": "《우리 원수님의 은덕으로 행복의 절정에 높이 올라섰습니다》",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0yMC0wMThAMkAxQEAwQDVA==",
           "mediaType": "article",
           "categories": [
             "important"
@@ -1465,18 +1443,18 @@
           "featuredSections": [
             "important"
           ],
-          "hasImage": false,
+          "hasImage": true,
           "hasVideo": false,
           "thumbnailUrl": "",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A896ce26d78251df8a69173cf"
+          "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/bac6622588c98e8840010d637d65799b19fe2315b66aff178814647de38ad35e.jpg",
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Ae6d2ac4404430de99b4f0faa"
         },
         {
-          "id": "news:rodong-sinmun:186908f7cca1b94a18d28772",
-          "title": "위대한 령도자 김정일동지의 서거 15돐에 즈음하여 캄보쟈국왕과 대왕후가\n우리 나라 대사관에 대형꽃바구니들을 보내여왔다",
-          "date": "2026-12-18",
-          "snippet": "위대한 령도자 김정일동지의 서거 15돐에 즈음하여 캄보쟈국왕과 대왕후가",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0xOC0wNDlAMkAxQEAwQDZA==",
+          "id": "news:rodong-sinmun:f0189d6ca364dd7988499572",
+          "title": "당은 나의 어머니\n대를 이어 전해갈 이야기 [3면]",
+          "date": "2026-12-20",
+          "snippet": "당은 나의 어머니",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0yMC0wNjZAMkAxQEAwQDZA==",
           "mediaType": "article",
           "categories": [
             "important"
@@ -1491,124 +1469,14 @@
           "hasVideo": false,
           "thumbnailUrl": "",
           "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A186908f7cca1b94a18d28772"
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Af0189d6ca364dd7988499572"
         },
         {
-          "id": "news:rodong-sinmun:170811f7f8a184a9a95bbf60",
-          "title": "지방발전의 새시대가 펼친 로동자도시의 전변의 화폭\n대안구역 경공업공장과 종합봉사소 준공식 진행",
-          "date": "2026-12-17",
-          "snippet": "지방발전의 새시대가 펼친 로동자도시의 전변의 화폭",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0xNy0wMDhANEAxQEAwQDJA==",
-          "mediaType": "article",
-          "categories": [
-            "domestic"
-          ],
-          "categoryOrders": {
-            "domestic": 1
-          },
-          "featuredSections": [
-            "domestic"
-          ],
-          "hasImage": true,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/36a5e3b88c2f12b7aca77a41858235f4b132af1f13801858d16f5e16127c8023.jpg",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A170811f7f8a184a9a95bbf60"
-        },
-        {
-          "id": "news:rodong-sinmun:1e3bec41a7e0ae9bf59e4467",
-          "title": "경애하는 김정은동지께서 중요군수공업기업소를 현지지도하시였다",
-          "date": "2026-12-17",
-          "snippet": "경애하는 김정은동지께서 중요군수공업기업소를 현지지도하시였다",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0xNy0wNDBAMUAxQEAwQDNA==",
-          "mediaType": "article",
-          "categories": [
-            "leadership"
-          ],
-          "categoryOrders": {
-            "leadership": 2
-          },
-          "featuredSections": [
-            "leadership"
-          ],
-          "hasImage": true,
-          "hasVideo": false,
-          "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8xNy8xLzIwMjYtMTItMTctMDQwLzIwMjYtMTItMTctMDEwLmpwZw==",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A1e3bec41a7e0ae9bf59e4467"
-        },
-        {
-          "id": "news:rodong-sinmun:7acbcb0eff54a21ab2151af6",
-          "title": "지방발전정책실행의 세번째 준공계절이 안겨준 봉산군의 변천\n지역인민들 경공업공장과 종합봉사소준공을 의의깊게 맞이",
-          "date": "2026-12-17",
-          "snippet": "지방발전정책실행의 세번째 준공계절이 안겨준 봉산군의 변천",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0xNy0wMTBANEAxQEAwQDNA==",
-          "mediaType": "article",
-          "categories": [
-            "domestic"
-          ],
-          "categoryOrders": {
-            "domestic": 2
-          },
-          "featuredSections": [
-            "domestic"
-          ],
-          "hasImage": true,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/7d6c9f952b29561cf3e7293c180d682f77eb64dd494b0a6e6718dfa32cf70707.jpg",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A7acbcb0eff54a21ab2151af6"
-        },
-        {
-          "id": "news:rodong-sinmun:501782ce5b94f32c88429c56",
-          "title": "북변의 산골군에 솟아오른 번영과 문명의 재부\n화평군에서 경공업공장과 종합봉사소준공을 뜻깊게 기념",
-          "date": "2026-12-17",
-          "snippet": "북변의 산골군에 솟아오른 번영과 문명의 재부",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0xNy0wMTFANEAxQEAwQDRA==",
-          "mediaType": "article",
-          "categories": [
-            "domestic"
-          ],
-          "categoryOrders": {
-            "domestic": 3
-          },
-          "featuredSections": [
-            "domestic"
-          ],
-          "hasImage": true,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/1b6ac180fa3d7c3e655a3e22a3bda1e173a6cccda4636b8ee25b61d48e59c225.jpg",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A501782ce5b94f32c88429c56"
-        },
-        {
-          "id": "news:rodong-sinmun:445998c86957e2314135a513",
-          "title": "조국의 최남단에 위치한 개성시 판문구역에서 경공업공장과 종합봉사소 준공",
-          "date": "2026-12-17",
-          "snippet": "조국의 최남단에 위치한 개성시 판문구역에서 경공업공장과 종합봉사소 준공",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0xNy0wMTJANEAxQEAwQDVA==",
-          "mediaType": "article",
-          "categories": [
-            "domestic"
-          ],
-          "categoryOrders": {
-            "domestic": 4
-          },
-          "featuredSections": [
-            "domestic"
-          ],
-          "hasImage": true,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/ac4dab0e05c335bc94da530deb0fa36e75db430ca2c4bb522c3489a63616d261.jpg",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A445998c86957e2314135a513"
-        },
-        {
-          "id": "news:rodong-sinmun:1da0510dd3eb9fd333924caa",
-          "title": "위대한 애국헌신의 자욱 영원히 간직하리",
-          "date": "2026-12-16",
-          "snippet": "위대한 애국헌신의 자욱 영원히 간직하리",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0xNi0wMTRAM0AxQEAwQDFA==",
+          "id": "news:rodong-sinmun:5a5be683f89c533e33745166",
+          "title": "어머니당의 숭고한 리상이 안아온 변혁의 세월",
+          "date": "2026-12-19",
+          "snippet": "어머니당의 숭고한 리상이 안아온 변혁의 세월",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0xOS0wMTdAM0AxQEAwQDFA==",
           "mediaType": "article",
           "categories": [
             "anecdote"
@@ -1623,7 +1491,183 @@
           "hasVideo": false,
           "thumbnailUrl": "",
           "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A1da0510dd3eb9fd333924caa"
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A5a5be683f89c533e33745166"
+        },
+        {
+          "id": "news:rodong-sinmun:091423a9c8733fbb8e96f7c3",
+          "title": "조선로동당 중앙위원회 제9기 제3차전원회의 확대회의 소집",
+          "date": "2026-12-19",
+          "snippet": "조선로동당 중앙위원회 제9기 제3차전원회의 확대회의가 12월 18일 평양에서 소집되였다.",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0xOS0wMTRAMUAxQEAwQDJA==",
+          "mediaType": "article",
+          "categories": [
+            "leadership"
+          ],
+          "categoryOrders": {
+            "leadership": 1
+          },
+          "featuredSections": [
+            "leadership"
+          ],
+          "hasImage": true,
+          "hasVideo": false,
+          "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8xOS8xLzIwMjYtMTItMTktMDE0LzIwMjYtMTItMTktMDAxLmpwZw==",
+          "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/4dc4774baffd54bd254960b93cdfa17b256b7f42380fe913979149dce18be451.jpg",
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A091423a9c8733fbb8e96f7c3"
+        },
+        {
+          "id": "news:rodong-sinmun:4bfd84475e1009e60b91927e",
+          "title": "당결정의 완벽한 집행을 위하여 계속 과감히 전진\n인민경제 여러 부문과 단위에서",
+          "date": "2026-12-18",
+          "snippet": "당결정의 완벽한 집행을 위하여 계속 과감히 전진",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0xOC0wNTZANEAxQEAwQDJA==",
+          "mediaType": "article",
+          "categories": [
+            "domestic"
+          ],
+          "categoryOrders": {
+            "domestic": 1
+          },
+          "featuredSections": [
+            "domestic"
+          ],
+          "hasImage": true,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/a173a14b6c52c2a18581cc39d3c751f418c549f714c2236dbb464dde474e563d.jpg",
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A4bfd84475e1009e60b91927e"
+        },
+        {
+          "id": "news:rodong-sinmun:98e295f3837baa432ef6a846",
+          "title": "위대한 령도자 김정일동지 서거 15돐 중앙추모대회 엄숙히 거행",
+          "date": "2026-12-18",
+          "snippet": "위대한 령도자 김정일동지 서거 15돐 중앙추모대회 엄숙히 거행",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0xOC0wNDJAMUAxQEAwQDNA==",
+          "mediaType": "article",
+          "categories": [
+            "leadership"
+          ],
+          "categoryOrders": {
+            "leadership": 2
+          },
+          "featuredSections": [
+            "leadership"
+          ],
+          "hasImage": true,
+          "hasVideo": false,
+          "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8xOC8xLzIwMjYtMTItMTgtMDQyLzIwMjYtMTItMTgtMDE2LmpwZw==",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A98e295f3837baa432ef6a846"
+        },
+        {
+          "id": "news:rodong-sinmun:b96ffa48fd9c834635c3781d",
+          "title": "경애하는 김정은동지께서 우리 당과 국가, 인민의 최대의 추모의 날에 즈음하여\n금수산태양궁전을 찾으시였다",
+          "date": "2026-12-18",
+          "snippet": "경애하는 김정은동지께서 우리 당과 국가, 인민의 최대의 추모의 날에 즈음하여",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0xOC0wNDNAMUAxQEAwQDRA==",
+          "mediaType": "article",
+          "categories": [
+            "leadership"
+          ],
+          "categoryOrders": {
+            "leadership": 3
+          },
+          "featuredSections": [
+            "leadership"
+          ],
+          "hasImage": true,
+          "hasVideo": false,
+          "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8xOC8xLzIwMjYtMTItMTgtMDQzLzIwMjYtMTItMTgtMDI0LmpwZw==",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Ab96ffa48fd9c834635c3781d"
+        },
+        {
+          "id": "news:rodong-sinmun:62e301c9dd2ea2270693f93a",
+          "title": "지방발전의 새시대가 펼친 로동자도시의 전변의 화폭\n대안구역 경공업공장과 종합봉사소 준공식 진행",
+          "date": "2026-12-17",
+          "snippet": "지방발전의 새시대가 펼친 로동자도시의 전변의 화폭",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0xNy0wMDhANEAxQEAwQDNA==",
+          "mediaType": "article",
+          "categories": [
+            "domestic"
+          ],
+          "categoryOrders": {
+            "domestic": 2
+          },
+          "featuredSections": [
+            "domestic"
+          ],
+          "hasImage": true,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/36a5e3b88c2f12b7aca77a41858235f4b132af1f13801858d16f5e16127c8023.jpg",
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A62e301c9dd2ea2270693f93a"
+        },
+        {
+          "id": "news:rodong-sinmun:5240ee59781cfe4ef12d4758",
+          "title": "지방발전정책실행의 세번째 준공계절이 안겨준 봉산군의 변천\n지역인민들 경공업공장과 종합봉사소준공을 의의깊게 맞이",
+          "date": "2026-12-17",
+          "snippet": "지방발전정책실행의 세번째 준공계절이 안겨준 봉산군의 변천",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0xNy0wMTBANEAxQEAwQDRA==",
+          "mediaType": "article",
+          "categories": [
+            "domestic"
+          ],
+          "categoryOrders": {
+            "domestic": 3
+          },
+          "featuredSections": [
+            "domestic"
+          ],
+          "hasImage": true,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/7d6c9f952b29561cf3e7293c180d682f77eb64dd494b0a6e6718dfa32cf70707.jpg",
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A5240ee59781cfe4ef12d4758"
+        },
+        {
+          "id": "news:rodong-sinmun:3112261929e3cebccf188433",
+          "title": "경애하는 김정은동지께서 중요군수공업기업소를 현지지도하시였다",
+          "date": "2026-12-17",
+          "snippet": "경애하는 김정은동지께서 중요군수공업기업소를 현지지도하시였다",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0xNy0wNDBAMUAxQEAwQDVA==",
+          "mediaType": "article",
+          "categories": [
+            "leadership"
+          ],
+          "categoryOrders": {
+            "leadership": 4
+          },
+          "featuredSections": [
+            "leadership"
+          ],
+          "hasImage": true,
+          "hasVideo": false,
+          "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8xNy8xLzIwMjYtMTItMTctMDQwLzIwMjYtMTItMTctMDEwLmpwZw==",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A3112261929e3cebccf188433"
+        },
+        {
+          "id": "news:rodong-sinmun:bfe51e6f08bc5907a59a4464",
+          "title": "북변의 산골군에 솟아오른 번영과 문명의 재부\n화평군에서 경공업공장과 종합봉사소준공을 뜻깊게 기념",
+          "date": "2026-12-17",
+          "snippet": "북변의 산골군에 솟아오른 번영과 문명의 재부",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0xNy0wMTFANEAxQEAwQDVA==",
+          "mediaType": "article",
+          "categories": [
+            "domestic"
+          ],
+          "categoryOrders": {
+            "domestic": 4
+          },
+          "featuredSections": [
+            "domestic"
+          ],
+          "hasImage": true,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "/data/news/assets/rodong-sinmun/1b6ac180fa3d7c3e655a3e22a3bda1e173a6cccda4636b8ee25b61d48e59c225.jpg",
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Abfe51e6f08bc5907a59a4464"
         },
         {
           "id": "news:rodong-sinmun:b25e07144855677db1566816",
@@ -1648,33 +1692,11 @@
           "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Ab25e07144855677db1566816"
         },
         {
-          "id": "news:rodong-sinmun:8a4f27f990d51b44b6c27bbb",
-          "title": "신의주시남새종합가공공장과 하단종합봉사소 준공식 성대히 진행",
+          "id": "news:rodong-sinmun:109e12980d048ff539c631d6",
+          "title": "위대한 애국헌신의 자욱 영원히 간직하리",
           "date": "2026-12-16",
-          "snippet": "신의주시남새종합가공공장과 하단종합봉사소 준공식 성대히 진행",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0xNi0wMTNAMUAxQEAwQDRA==",
-          "mediaType": "article",
-          "categories": [
-            "leadership"
-          ],
-          "categoryOrders": {
-            "leadership": 3
-          },
-          "featuredSections": [
-            "leadership"
-          ],
-          "hasImage": true,
-          "hasVideo": false,
-          "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8xNi8xLzIwMjYtMTItMTYtMDEzLzIwMjYtMTItMTYtMDM1LmpwZw==",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A8a4f27f990d51b44b6c27bbb"
-        },
-        {
-          "id": "news:rodong-sinmun:bac265fb10be83817d91645a",
-          "title": "자애로운 그 미소 인민의 마음속에 영원합니다",
-          "date": "2026-12-15",
-          "snippet": "자애로운 그 미소 인민의 마음속에 영원합니다",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0xNS0wMTNAM0AxQEAwQDJA==",
+          "snippet": "위대한 애국헌신의 자욱 영원히 간직하리",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0xNi0wMTRAM0AxQEAwQDJA==",
           "mediaType": "article",
           "categories": [
             "anecdote"
@@ -1689,14 +1711,36 @@
           "hasVideo": false,
           "thumbnailUrl": "",
           "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Abac265fb10be83817d91645a"
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A109e12980d048ff539c631d6"
         },
         {
-          "id": "news:rodong-sinmun:f2b5f4573f4917605b487406",
-          "title": "인민을 위한 한평생의 갈피에서\n뜨겁게 터치신 진정",
+          "id": "news:rodong-sinmun:63f70b172f07885ab6a81795",
+          "title": "신의주시남새종합가공공장과 하단종합봉사소 준공식 성대히 진행",
+          "date": "2026-12-16",
+          "snippet": "신의주시남새종합가공공장과 하단종합봉사소 준공식 성대히 진행",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0xNi0wMTNAMUAxQEAwQDZA==",
+          "mediaType": "article",
+          "categories": [
+            "leadership"
+          ],
+          "categoryOrders": {
+            "leadership": 5
+          },
+          "featuredSections": [
+            "leadership"
+          ],
+          "hasImage": true,
+          "hasVideo": false,
+          "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8xNi8xLzIwMjYtMTItMTYtMDEzLzIwMjYtMTItMTYtMDM1LmpwZw==",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A63f70b172f07885ab6a81795"
+        },
+        {
+          "id": "news:rodong-sinmun:3d13b98b7830cc0e0dd3a2c0",
+          "title": "자애로운 그 미소 인민의 마음속에 영원합니다",
           "date": "2026-12-15",
-          "snippet": "인민을 위한 한평생의 갈피에서",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0xNS0wMTVAM0AxQEAwQDNA==",
+          "snippet": "자애로운 그 미소 인민의 마음속에 영원합니다",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0xNS0wMTNAM0AxQEAwQDNA==",
           "mediaType": "article",
           "categories": [
             "anecdote"
@@ -1711,7 +1755,29 @@
           "hasVideo": false,
           "thumbnailUrl": "",
           "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Af2b5f4573f4917605b487406"
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A3d13b98b7830cc0e0dd3a2c0"
+        },
+        {
+          "id": "news:rodong-sinmun:7fefad9238de9dce26c24f3c",
+          "title": "인민을 위한 한평생의 갈피에서\n뜨겁게 터치신 진정",
+          "date": "2026-12-15",
+          "snippet": "인민을 위한 한평생의 갈피에서",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0xNS0wMTVAM0AxQEAwQDRA==",
+          "mediaType": "article",
+          "categories": [
+            "anecdote"
+          ],
+          "categoryOrders": {
+            "anecdote": 3
+          },
+          "featuredSections": [
+            "anecdote"
+          ],
+          "hasImage": false,
+          "hasVideo": false,
+          "thumbnailUrl": "",
+          "cachedThumbnailUrl": "",
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A7fefad9238de9dce26c24f3c"
         },
         {
           "id": "news:rodong-sinmun:8a58213aa5555ff95f0c504a",
@@ -1758,55 +1824,11 @@
           "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Aaeccea9548ae1eb7f8553720"
         },
         {
-          "id": "news:rodong-sinmun:b26a64fb792e7b9969ffe2b0",
+          "id": "news:rodong-sinmun:d941de650d809648ee1d9408",
           "title": "위대한 조선로동당의 령도력을 힘있게 과시한 2026년\n혁명을 줄기찬 고조에로 이끄는 탁월한 예지의 빛발",
           "date": "2026-12-14",
           "snippet": "위대한 조선로동당의 령도력을 힘있게 과시한 2026년",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0xNC0wMTNAM0AxQEAwQDRA==",
-          "mediaType": "article",
-          "categories": [
-            "anecdote"
-          ],
-          "categoryOrders": {
-            "anecdote": 3
-          },
-          "featuredSections": [
-            "anecdote"
-          ],
-          "hasImage": false,
-          "hasVideo": false,
-          "thumbnailUrl": "",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Ab26a64fb792e7b9969ffe2b0"
-        },
-        {
-          "id": "news:rodong-sinmun:14268dd5ceaaccb6aaa6abd8",
-          "title": "경애하는 김정은동지께서\n황주군에 건설된 량곡가공종합공장을 현지지도하시였다",
-          "date": "2026-12-14",
-          "snippet": "경애하는 김정은동지께서",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0xNC0wMTJAMUAxQEAwQDVA==",
-          "mediaType": "article",
-          "categories": [
-            "leadership"
-          ],
-          "categoryOrders": {
-            "leadership": 4
-          },
-          "featuredSections": [
-            "leadership"
-          ],
-          "hasImage": true,
-          "hasVideo": false,
-          "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8xNC8xLzIwMjYtMTItMTQtMDEyLzIwMjYtMTItMTQtMDE0LmpwZw==",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A14268dd5ceaaccb6aaa6abd8"
-        },
-        {
-          "id": "news:rodong-sinmun:14e43568f52ce40e192247ae",
-          "title": "조국의 미래를 꽃피우시는 길에서\n기쁘게 여기신 소행",
-          "date": "2026-12-13",
-          "snippet": "조국의 미래를 꽃피우시는 길에서",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0xMy0wMTVAM0AxQEAwQDVA==",
+          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0xNC0wMTNAM0AxQEAwQDVA==",
           "mediaType": "article",
           "categories": [
             "anecdote"
@@ -1821,29 +1843,7 @@
           "hasVideo": false,
           "thumbnailUrl": "",
           "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3A14e43568f52ce40e192247ae"
-        },
-        {
-          "id": "news:rodong-sinmun:f71cae8bd1a405000342a1d8",
-          "title": "경애하는 김정은동지께서 식료설비종합공장을 현지지도하시였다",
-          "date": "2026-12-13",
-          "snippet": "경애하는 김정은동지께서 식료설비종합공장을 현지지도하시였다",
-          "url": "http://www.rodong.rep.kp/ko/index.php?MTJAMjAyNi0xMi0xMy0wMTNAMUAxQEAwQDZA==",
-          "mediaType": "article",
-          "categories": [
-            "leadership"
-          ],
-          "categoryOrders": {
-            "leadership": 5
-          },
-          "featuredSections": [
-            "leadership"
-          ],
-          "hasImage": true,
-          "hasVideo": false,
-          "thumbnailUrl": "http://www.rodong.rep.kp/ko/index.php?MkBAQEBwQDBAMjAyNi8xMi8xMy8xLzIwMjYtMTItMTMtMDEzLzIwMjYtMTItMTMtMDIyLmpwZw==",
-          "cachedThumbnailUrl": "",
-          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Af71cae8bd1a405000342a1d8"
+          "detailUrl": "/news/document?id=news%3Arodong-sinmun%3Ad941de650d809648ee1d9408"
         },
         {
           "id": "news:rodong-sinmun:d5c939756b6b9153b0ad65c8",
